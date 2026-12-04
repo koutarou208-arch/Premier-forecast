@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "as_of": "2026-12-04T00:48:08Z",
+  "as_of": "2026-12-04T15:32:16Z",
   "window_days": 90,
-  "geopolitical_escalation_index": 75.0,
+  "geopolitical_escalation_index": 74.4,
   "interpretation": "experimental state index only; not a probability of war or attribution confidence",
   "calibration_status": "experimental_unvalidated",
   "components": {
-    "top_quartile_event_severity": 35.4,
+    "top_quartile_event_severity": 34.9,
     "event_density": 100.0,
     "cross_border_breadth": 100.0,
     "response_intensity": 100.0,
-    "thirty_day_momentum": 72.2
+    "thirty_day_momentum": 69.8
   },
   "counts": {
-    "events": 252,
-    "recent_30d_events": 114,
-    "previous_30d_events": 79,
-    "physical_events": 34,
-    "critical_infrastructure_events": 57,
+    "events": 251,
+    "recent_30d_events": 113,
+    "previous_30d_events": 81,
+    "physical_events": 32,
+    "critical_infrastructure_events": 56,
     "reported_attribution_events": 6,
-    "unattributed_events": 239,
+    "unattributed_events": 238,
     "disputed_attribution_records": 0,
     "suspected_attribution_records": 8,
     "military_response_events": 10,
@@ -30,7 +30,7 @@
       "actor": "Russia",
       "event_count": 5,
       "first_seen": "2026-08-26T07:00:00Z",
-      "last_seen": "2026-12-04T00:48:08Z",
+      "last_seen": "2026-12-04T15:32:16Z",
       "max_event_score": 68.0,
       "modalities": [
         "airspace_violation",
@@ -63,7 +63,7 @@
       "actor": "Poland",
       "event_count": 2,
       "first_seen": "2026-11-20T04:31:10Z",
-      "last_seen": "2026-12-03T23:39:09Z",
+      "last_seen": "2026-12-04T15:32:16Z",
       "max_event_score": 68.0,
       "modalities": [
         "airspace_violation",
@@ -82,7 +82,7 @@
       "actor": "Ukraine",
       "event_count": 1,
       "first_seen": "2026-08-07T07:00:00Z",
-      "last_seen": "2026-12-04T00:48:08Z",
+      "last_seen": "2026-12-04T08:29:00Z",
       "max_event_score": 56.0,
       "modalities": [
         "airspace_violation",
@@ -107,8 +107,7 @@
         "air_intercept",
         "collective_statement",
         "investigation",
-        "military_alert",
-        "sanctions"
+        "military_alert"
       ]
     },
     {
