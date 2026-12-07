@@ -2,7 +2,7 @@
   "version": 1,
   "as_of": "2026-12-06T09:11:40Z",
   "window_days": 90,
-  "geopolitical_escalation_index": 74.4,
+  "geopolitical_escalation_index": 74.2,
   "interpretation": "experimental state index only; not a probability of war or attribution confidence",
   "calibration_status": "experimental_unvalidated",
   "components": {
@@ -10,16 +10,16 @@
     "event_density": 100.0,
     "cross_border_breadth": 100.0,
     "response_intensity": 100.0,
-    "thirty_day_momentum": 69.3
+    "thirty_day_momentum": 68.7
   },
   "counts": {
-    "events": 255,
-    "recent_30d_events": 115,
+    "events": 253,
+    "recent_30d_events": 114,
     "previous_30d_events": 83,
     "physical_events": 33,
     "critical_infrastructure_events": 56,
     "reported_attribution_events": 6,
-    "unattributed_events": 242,
+    "unattributed_events": 240,
     "disputed_attribution_records": 0,
     "suspected_attribution_records": 8,
     "military_response_events": 10,
