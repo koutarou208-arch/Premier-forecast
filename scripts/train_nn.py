@@ -248,12 +248,27 @@ def event_eval(rows, preds, windows, threshold):
         })
     return out
 
+def keep_previous_model(reason):
+    """Keep the last good model instead of failing the whole update."""
+    try:
+        previous = json.loads(OUT_JSON.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    if previous.get("version") != 6 or not previous.get("models") or not OUT_JS.exists():
+        return False
+    print(f"::warning title=Neural model kept from previous run::{reason}. Keeping the previously trained model.")
+    return True
+
 def main():
     bt = json.loads(BACKTEST.read_text(encoding="utf-8"))
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
     latest = load_latest()
+    if latest.get("market_score") is None and keep_previous_model("No current market score in this run (market data downloads failed)"):
+        return
     rows = [r for r in bt.get("series", []) if r.get("date") and r.get("coverage_pct",0) >= 55]
     if len(rows) < 500:
+        if keep_previous_model("Insufficient historical rows for NN training"):
+            return
         raise RuntimeError("Insufficient historical rows for NN training")
 
     X = np.stack([row_features(r) for r in rows])
@@ -264,6 +279,8 @@ def main():
     val_mask = (dates > TRAIN_END) & (dates <= VAL_END)
     test_mask = dates > VAL_END
     if np.sum(y[train_mask]) < 20 or np.sum(y[val_mask]) < 5 or np.sum(test_mask) < 50:
+        if keep_previous_model("Temporal split has insufficient positive/holdout observations"):
+            return
         raise RuntimeError("Temporal split has insufficient positive/holdout observations")
 
     models = []
