@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "as_of": "2026-12-15T09:00:08Z",
+  "as_of": "2026-12-15T16:14:16Z",
   "window_days": 90,
-  "geopolitical_escalation_index": 70.8,
+  "geopolitical_escalation_index": 70.5,
   "interpretation": "experimental state index only; not a probability of war or attribution confidence",
   "calibration_status": "experimental_unvalidated",
   "components": {
-    "top_quartile_event_severity": 34.3,
+    "top_quartile_event_severity": 34.2,
     "event_density": 100.0,
     "cross_border_breadth": 100.0,
     "response_intensity": 100.0,
-    "thirty_day_momentum": 52.6
+    "thirty_day_momentum": 51.0
   },
   "counts": {
-    "events": 264,
-    "recent_30d_events": 103,
-    "previous_30d_events": 98,
+    "events": 266,
+    "recent_30d_events": 102,
+    "previous_30d_events": 100,
     "physical_events": 33,
-    "critical_infrastructure_events": 56,
-    "reported_attribution_events": 6,
-    "unattributed_events": 250,
+    "critical_infrastructure_events": 57,
+    "reported_attribution_events": 5,
+    "unattributed_events": 253,
     "disputed_attribution_records": 0,
     "suspected_attribution_records": 9,
     "military_response_events": 11,
@@ -28,9 +28,9 @@
   "campaigns": [
     {
       "actor": "Russia",
-      "event_count": 5,
+      "event_count": 4,
       "first_seen": "2026-10-27T17:42:13Z",
-      "last_seen": "2026-12-15T09:00:08Z",
+      "last_seen": "2026-12-15T13:38:00Z",
       "max_event_score": 68.0,
       "modalities": [
         "airspace_violation",
@@ -81,7 +81,7 @@
       "actor": "Ukraine",
       "event_count": 1,
       "first_seen": "2026-08-07T07:00:00Z",
-      "last_seen": "2026-12-15T09:00:08Z",
+      "last_seen": "2026-12-15T13:38:00Z",
       "max_event_score": 56.0,
       "modalities": [
         "airspace_violation",
