@@ -4928,15 +4928,28 @@
   },
   {
     "day": "2026-09-30",
+    "kind": "actor_mention",
+    "key": "Russia",
+    "event_count": 1,
+    "physical_events": 0,
+    "critical_infrastructure_events": 0,
+    "attributed_events": 0,
+    "military_response_events": 0,
+    "explicit_threat_events": 0,
+    "avg_event_score": 10.0,
+    "max_event_score": 10.0
+  },
+  {
+    "day": "2026-09-30",
     "kind": "overall",
     "key": "geopolitical_hybrid",
-    "event_count": 1,
+    "event_count": 2,
     "physical_events": 0,
     "critical_infrastructure_events": 1,
     "attributed_events": 0,
     "military_response_events": 0,
     "explicit_threat_events": 0,
-    "avg_event_score": 38.0,
+    "avg_event_score": 24.0,
     "max_event_score": 38.0
   },
   {
@@ -9466,14 +9479,27 @@
   {
     "day": "2026-12-02",
     "kind": "actor_mention",
-    "key": "NATO",
-    "event_count": 2,
+    "key": "Germany",
+    "event_count": 1,
     "physical_events": 0,
     "critical_infrastructure_events": 0,
     "attributed_events": 0,
     "military_response_events": 0,
     "explicit_threat_events": 0,
-    "avg_event_score": 17.0,
+    "avg_event_score": 22.0,
+    "max_event_score": 22.0
+  },
+  {
+    "day": "2026-12-02",
+    "kind": "actor_mention",
+    "key": "NATO",
+    "event_count": 3,
+    "physical_events": 0,
+    "critical_infrastructure_events": 0,
+    "attributed_events": 0,
+    "military_response_events": 0,
+    "explicit_threat_events": 0,
+    "avg_event_score": 18.67,
     "max_event_score": 22.0
   },
   {
@@ -9558,13 +9584,13 @@
     "day": "2026-12-02",
     "kind": "overall",
     "key": "geopolitical_hybrid",
-    "event_count": 6,
+    "event_count": 7,
     "physical_events": 0,
     "critical_infrastructure_events": 0,
     "attributed_events": 0,
     "military_response_events": 0,
     "explicit_threat_events": 0,
-    "avg_event_score": 12.0,
+    "avg_event_score": 13.43,
     "max_event_score": 22.0
   },
   {
