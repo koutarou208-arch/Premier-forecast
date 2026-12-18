@@ -20,6 +20,12 @@ MARKET_KEYS = [
 ]
 MARKET_WEIGHT = sum(core.WEIGHTS[k] for k in MARKET_KEYS)
 
+# The neural model needs at least this many rows with enough market coverage.
+# When a refresh comes back thinner than this (for example because FRED
+# downloads failed), the last good backtest is kept instead of being replaced.
+MIN_USABLE_ROWS = 500
+MIN_USABLE_COVERAGE = 55
+
 # ICE BofA series on FRED are limited to a rolling three-year window from April 2026.
 # Historical validation therefore uses long-history public proxies for the three credit channels.
 PROXY_SERIES = {
@@ -133,6 +139,26 @@ def metric(series, threshold, frequency="daily"):
     if frequency == "monthly":
         return core.dynamic_metric(series, value, threshold, short=1, medium=3, lookback=60)
     return core.dynamic_metric(series, value, threshold, short=5, medium=20, lookback=1260)
+
+def keep_previous_backtest(usable, failures):
+    """Keep the last good backtest when this refresh is too thin to use."""
+    try:
+        previous = json.loads(OUT_JSON.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    prev_usable = sum(
+        1 for x in previous.get("series", [])
+        if x.get("coverage_pct", 0) >= MIN_USABLE_COVERAGE
+    )
+    if prev_usable < MIN_USABLE_ROWS:
+        return False
+    print(
+        f"::warning title=Backtest kept from previous run::Only {usable} usable rows "
+        f"this run (need {MIN_USABLE_ROWS}); {len(failures)} series failed to download. "
+        f"Keeping the previous backtest that ends {previous.get('range', {}).get('end')}."
+    )
+    print(json.dumps({"kept_previous": True, "usable_rows": usable, "failures": failures}, ensure_ascii=False))
+    return True
 
 def main():
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
@@ -336,6 +362,9 @@ def main():
         "failures": failures,
         "series": rows,
     }
+    usable = sum(1 for x in rows if x.get("coverage_pct", 0) >= MIN_USABLE_COVERAGE)
+    if usable < MIN_USABLE_ROWS and keep_previous_backtest(usable, failures):
+        return
     OUT_JSON.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     OUT_JS.write_text("window.__BACKTEST_DATA__ = " + json.dumps(result, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")
 
