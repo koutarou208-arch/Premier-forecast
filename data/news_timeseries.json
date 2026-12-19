@@ -1,403 +1,103 @@
 [
   {
-    "day": "2026-04-03",
-    "kind": "indicator",
-    "key": "bank_ai",
-    "article_count": 1,
-    "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.6972,
-    "max_relevance": 0.6972
-  },
-  {
-    "day": "2026-04-03",
-    "kind": "indicator",
-    "key": "banking_stress",
-    "article_count": 2,
-    "event_count": 2,
-    "publisher_count": 2,
-    "avg_relevance": 0.6234,
-    "max_relevance": 0.6972
-  },
-  {
-    "day": "2026-04-03",
-    "kind": "indicator",
-    "key": "energy",
-    "article_count": 1,
-    "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.5496,
-    "max_relevance": 0.5496
-  },
-  {
-    "day": "2026-04-03",
-    "kind": "indicator",
-    "key": "europe",
-    "article_count": 1,
-    "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.6972,
-    "max_relevance": 0.6972
-  },
-  {
-    "day": "2026-04-03",
-    "kind": "indicator",
-    "key": "funding_market",
-    "article_count": 2,
-    "event_count": 2,
-    "publisher_count": 2,
-    "avg_relevance": 0.6234,
-    "max_relevance": 0.6972
-  },
-  {
-    "day": "2026-04-03",
-    "kind": "indicator",
-    "key": "hy_credit",
-    "article_count": 2,
-    "event_count": 2,
-    "publisher_count": 2,
-    "avg_relevance": 0.6234,
-    "max_relevance": 0.6972
-  },
-  {
-    "day": "2026-04-03",
-    "kind": "indicator",
-    "key": "ig_credit",
-    "article_count": 2,
-    "event_count": 2,
-    "publisher_count": 2,
-    "avg_relevance": 0.6234,
-    "max_relevance": 0.6972
-  },
-  {
-    "day": "2026-04-03",
-    "kind": "indicator",
-    "key": "rates_liquidity",
-    "article_count": 1,
-    "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.5496,
-    "max_relevance": 0.5496
-  },
-  {
-    "day": "2026-04-03",
-    "kind": "topic",
-    "key": "banking",
-    "article_count": 1,
-    "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.6972,
-    "max_relevance": 0.6972
-  },
-  {
-    "day": "2026-04-03",
-    "kind": "topic",
-    "key": "energy_shock",
-    "article_count": 1,
-    "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.5496,
-    "max_relevance": 0.5496
-  },
-  {
-    "day": "2026-04-03",
-    "kind": "topic",
-    "key": "europe_sovereign",
-    "article_count": 1,
-    "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.6972,
-    "max_relevance": 0.6972
-  },
-  {
-    "day": "2026-04-03",
-    "kind": "topic",
-    "key": "funding_liquidity",
-    "article_count": 1,
-    "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.5496,
-    "max_relevance": 0.5496
-  },
-  {
-    "day": "2026-04-03",
-    "kind": "topic",
-    "key": "systemic_crisis",
-    "article_count": 2,
-    "event_count": 2,
-    "publisher_count": 2,
-    "avg_relevance": 0.6234,
-    "max_relevance": 0.6972
-  },
-  {
-    "day": "2026-04-05",
-    "kind": "indicator",
-    "key": "banking_stress",
-    "article_count": 1,
-    "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.7441,
-    "max_relevance": 0.7441
-  },
-  {
-    "day": "2026-04-05",
-    "kind": "indicator",
-    "key": "energy",
-    "article_count": 1,
-    "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.7441,
-    "max_relevance": 0.7441
-  },
-  {
-    "day": "2026-04-05",
-    "kind": "indicator",
-    "key": "funding_market",
-    "article_count": 1,
-    "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.7441,
-    "max_relevance": 0.7441
-  },
-  {
-    "day": "2026-04-05",
-    "kind": "indicator",
-    "key": "hy_credit",
-    "article_count": 1,
-    "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.7441,
-    "max_relevance": 0.7441
-  },
-  {
-    "day": "2026-04-05",
-    "kind": "indicator",
-    "key": "ig_credit",
-    "article_count": 1,
-    "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.7441,
-    "max_relevance": 0.7441
-  },
-  {
-    "day": "2026-04-05",
-    "kind": "topic",
-    "key": "energy_shock",
-    "article_count": 1,
-    "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.7441,
-    "max_relevance": 0.7441
-  },
-  {
-    "day": "2026-04-05",
-    "kind": "topic",
-    "key": "geopolitical_hybrid",
-    "article_count": 1,
-    "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.7441,
-    "max_relevance": 0.7441
-  },
-  {
-    "day": "2026-04-05",
-    "kind": "topic",
-    "key": "systemic_crisis",
-    "article_count": 1,
-    "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.7441,
-    "max_relevance": 0.7441
-  },
-  {
     "day": "2026-04-06",
     "kind": "indicator",
     "key": "bank_ai",
-    "article_count": 6,
-    "event_count": 4,
-    "publisher_count": 5,
-    "avg_relevance": 0.6184,
-    "max_relevance": 0.717
+    "article_count": 1,
+    "event_count": 1,
+    "publisher_count": 1,
+    "avg_relevance": 0.7021,
+    "max_relevance": 0.7021
   },
   {
     "day": "2026-04-06",
     "kind": "indicator",
     "key": "banking_stress",
-    "article_count": 4,
-    "event_count": 3,
-    "publisher_count": 4,
-    "avg_relevance": 0.6111,
-    "max_relevance": 0.7046
-  },
-  {
-    "day": "2026-04-06",
-    "kind": "indicator",
-    "key": "data_center",
-    "article_count": 3,
-    "event_count": 2,
-    "publisher_count": 2,
-    "avg_relevance": 0.6152,
-    "max_relevance": 0.717
-  },
-  {
-    "day": "2026-04-06",
-    "kind": "indicator",
-    "key": "energy",
-    "article_count": 4,
-    "event_count": 2,
-    "publisher_count": 4,
-    "avg_relevance": 0.5406,
-    "max_relevance": 0.58
+    "article_count": 1,
+    "event_count": 1,
+    "publisher_count": 1,
+    "avg_relevance": 0.7021,
+    "max_relevance": 0.7021
   },
   {
     "day": "2026-04-06",
     "kind": "indicator",
     "key": "funding_market",
-    "article_count": 6,
-    "event_count": 4,
-    "publisher_count": 5,
-    "avg_relevance": 0.6446,
-    "max_relevance": 0.717
+    "article_count": 1,
+    "event_count": 1,
+    "publisher_count": 1,
+    "avg_relevance": 0.7021,
+    "max_relevance": 0.7021
   },
   {
     "day": "2026-04-06",
     "kind": "indicator",
     "key": "hy_credit",
-    "article_count": 3,
-    "event_count": 3,
-    "publisher_count": 3,
-    "avg_relevance": 0.6672,
-    "max_relevance": 0.717
+    "article_count": 1,
+    "event_count": 1,
+    "publisher_count": 1,
+    "avg_relevance": 0.7021,
+    "max_relevance": 0.7021
   },
   {
     "day": "2026-04-06",
     "kind": "indicator",
     "key": "ig_credit",
-    "article_count": 3,
-    "event_count": 3,
-    "publisher_count": 3,
-    "avg_relevance": 0.6672,
-    "max_relevance": 0.717
+    "article_count": 1,
+    "event_count": 1,
+    "publisher_count": 1,
+    "avg_relevance": 0.7021,
+    "max_relevance": 0.7021
   },
   {
     "day": "2026-04-06",
     "kind": "indicator",
     "key": "leveraged_credit",
-    "article_count": 10,
-    "event_count": 6,
-    "publisher_count": 9,
-    "avg_relevance": 0.603,
-    "max_relevance": 0.717
+    "article_count": 1,
+    "event_count": 1,
+    "publisher_count": 1,
+    "avg_relevance": 0.7021,
+    "max_relevance": 0.7021
   },
   {
     "day": "2026-04-06",
     "kind": "indicator",
     "key": "private_credit",
-    "article_count": 9,
-    "event_count": 5,
-    "publisher_count": 8,
-    "avg_relevance": 0.5917,
-    "max_relevance": 0.717
-  },
-  {
-    "day": "2026-04-06",
-    "kind": "indicator",
-    "key": "rates_liquidity",
-    "article_count": 5,
-    "event_count": 3,
-    "publisher_count": 4,
-    "avg_relevance": 0.6011,
-    "max_relevance": 0.717
-  },
-  {
-    "day": "2026-04-06",
-    "kind": "topic",
-    "key": "ai_data_center",
-    "article_count": 3,
-    "event_count": 2,
-    "publisher_count": 2,
-    "avg_relevance": 0.6152,
-    "max_relevance": 0.717
+    "article_count": 1,
+    "event_count": 1,
+    "publisher_count": 1,
+    "avg_relevance": 0.7021,
+    "max_relevance": 0.7021
   },
   {
     "day": "2026-04-06",
     "kind": "topic",
     "key": "banking",
-    "article_count": 3,
-    "event_count": 2,
-    "publisher_count": 3,
-    "avg_relevance": 0.6215,
-    "max_relevance": 0.7046
-  },
-  {
-    "day": "2026-04-06",
-    "kind": "topic",
-    "key": "corporate_credit",
-    "article_count": 3,
-    "event_count": 3,
-    "publisher_count": 3,
-    "avg_relevance": 0.6672,
-    "max_relevance": 0.717
-  },
-  {
-    "day": "2026-04-06",
-    "kind": "topic",
-    "key": "energy_shock",
-    "article_count": 3,
-    "event_count": 1,
-    "publisher_count": 3,
-    "avg_relevance": 0.58,
-    "max_relevance": 0.58
-  },
-  {
-    "day": "2026-04-06",
-    "kind": "topic",
-    "key": "funding_liquidity",
-    "article_count": 4,
-    "event_count": 2,
-    "publisher_count": 3,
-    "avg_relevance": 0.6458,
-    "max_relevance": 0.717
-  },
-  {
-    "day": "2026-04-06",
-    "kind": "topic",
-    "key": "geopolitical_hybrid",
-    "article_count": 3,
-    "event_count": 1,
-    "publisher_count": 3,
-    "avg_relevance": 0.58,
-    "max_relevance": 0.58
-  },
-  {
-    "day": "2026-04-06",
-    "kind": "topic",
-    "key": "inflation_rates",
     "article_count": 1,
     "event_count": 1,
     "publisher_count": 1,
-    "avg_relevance": 0.4223,
-    "max_relevance": 0.4223
+    "avg_relevance": 0.7021,
+    "max_relevance": 0.7021
   },
   {
     "day": "2026-04-06",
     "kind": "topic",
     "key": "private_credit",
-    "article_count": 8,
-    "event_count": 5,
-    "publisher_count": 8,
-    "avg_relevance": 0.5761,
-    "max_relevance": 0.7062
+    "article_count": 1,
+    "event_count": 1,
+    "publisher_count": 1,
+    "avg_relevance": 0.7021,
+    "max_relevance": 0.7021
   },
   {
     "day": "2026-04-06",
     "kind": "topic",
     "key": "systemic_crisis",
-    "article_count": 2,
-    "event_count": 2,
-    "publisher_count": 2,
-    "avg_relevance": 0.6423,
-    "max_relevance": 0.7046
+    "article_count": 1,
+    "event_count": 1,
+    "publisher_count": 1,
+    "avg_relevance": 0.7021,
+    "max_relevance": 0.7021
   },
   {
     "day": "2026-04-07",
@@ -784,20 +484,20 @@
     "kind": "indicator",
     "key": "bank_ai",
     "article_count": 7,
-    "event_count": 4,
+    "event_count": 5,
     "publisher_count": 7,
-    "avg_relevance": 0.5687,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.5699,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-04-09",
     "kind": "indicator",
     "key": "banking_stress",
     "article_count": 10,
-    "event_count": 5,
+    "event_count": 6,
     "publisher_count": 10,
-    "avg_relevance": 0.5739,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.5747,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-04-09",
@@ -826,38 +526,38 @@
     "article_count": 4,
     "event_count": 3,
     "publisher_count": 4,
-    "avg_relevance": 0.6191,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.6211,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-04-09",
     "kind": "indicator",
     "key": "funding_market",
     "article_count": 12,
-    "event_count": 6,
+    "event_count": 7,
     "publisher_count": 12,
-    "avg_relevance": 0.5781,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.5788,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-04-09",
     "kind": "indicator",
     "key": "hy_credit",
     "article_count": 11,
-    "event_count": 5,
+    "event_count": 6,
     "publisher_count": 11,
-    "avg_relevance": 0.5745,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.5752,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-04-09",
     "kind": "indicator",
     "key": "ig_credit",
     "article_count": 11,
-    "event_count": 5,
+    "event_count": 6,
     "publisher_count": 11,
-    "avg_relevance": 0.5745,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.5752,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-04-09",
@@ -904,10 +604,10 @@
     "kind": "topic",
     "key": "banking",
     "article_count": 5,
-    "event_count": 3,
+    "event_count": 4,
     "publisher_count": 5,
-    "avg_relevance": 0.5642,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.5658,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-04-09",
@@ -936,8 +636,8 @@
     "article_count": 4,
     "event_count": 3,
     "publisher_count": 4,
-    "avg_relevance": 0.6191,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.6211,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-04-09",
@@ -984,10 +684,10 @@
     "kind": "topic",
     "key": "systemic_crisis",
     "article_count": 10,
-    "event_count": 5,
+    "event_count": 6,
     "publisher_count": 10,
-    "avg_relevance": 0.5739,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.5747,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-04-10",
@@ -1313,10 +1013,10 @@
     "day": "2026-04-13",
     "kind": "indicator",
     "key": "bank_ai",
-    "article_count": 2,
+    "article_count": 3,
     "event_count": 1,
-    "publisher_count": 2,
-    "avg_relevance": 0.734,
+    "publisher_count": 3,
+    "avg_relevance": 0.7333,
     "max_relevance": 0.7456
   },
   {
@@ -1324,9 +1024,9 @@
     "kind": "indicator",
     "key": "banking_stress",
     "article_count": 6,
-    "event_count": 3,
+    "event_count": 2,
     "publisher_count": 6,
-    "avg_relevance": 0.7052,
+    "avg_relevance": 0.713,
     "max_relevance": 0.7456
   },
   {
@@ -1344,9 +1044,9 @@
     "kind": "indicator",
     "key": "europe",
     "article_count": 6,
-    "event_count": 3,
+    "event_count": 2,
     "publisher_count": 6,
-    "avg_relevance": 0.6683,
+    "avg_relevance": 0.6761,
     "max_relevance": 0.7456
   },
   {
@@ -1354,9 +1054,9 @@
     "kind": "indicator",
     "key": "funding_market",
     "article_count": 7,
-    "event_count": 4,
+    "event_count": 3,
     "publisher_count": 7,
-    "avg_relevance": 0.6864,
+    "avg_relevance": 0.6931,
     "max_relevance": 0.7456
   },
   {
@@ -1364,9 +1064,9 @@
     "kind": "indicator",
     "key": "hy_credit",
     "article_count": 6,
-    "event_count": 3,
+    "event_count": 2,
     "publisher_count": 6,
-    "avg_relevance": 0.7052,
+    "avg_relevance": 0.713,
     "max_relevance": 0.7456
   },
   {
@@ -1374,30 +1074,20 @@
     "kind": "indicator",
     "key": "ig_credit",
     "article_count": 6,
-    "event_count": 3,
+    "event_count": 2,
     "publisher_count": 6,
-    "avg_relevance": 0.7052,
+    "avg_relevance": 0.713,
     "max_relevance": 0.7456
   },
   {
     "day": "2026-04-13",
     "kind": "indicator",
     "key": "leveraged_credit",
-    "article_count": 3,
-    "event_count": 2,
-    "publisher_count": 3,
-    "avg_relevance": 0.697,
-    "max_relevance": 0.7077
-  },
-  {
-    "day": "2026-04-13",
-    "kind": "indicator",
-    "key": "private_credit",
-    "article_count": 1,
+    "article_count": 2,
     "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.6848,
-    "max_relevance": 0.6848
+    "publisher_count": 2,
+    "avg_relevance": 0.7031,
+    "max_relevance": 0.7077
   },
   {
     "day": "2026-04-13",
@@ -1413,10 +1103,10 @@
     "day": "2026-04-13",
     "kind": "topic",
     "key": "banking",
-    "article_count": 2,
+    "article_count": 3,
     "event_count": 1,
-    "publisher_count": 2,
-    "avg_relevance": 0.734,
+    "publisher_count": 3,
+    "avg_relevance": 0.7333,
     "max_relevance": 0.7456
   },
   {
@@ -1444,9 +1134,9 @@
     "kind": "topic",
     "key": "europe_sovereign",
     "article_count": 6,
-    "event_count": 3,
+    "event_count": 2,
     "publisher_count": 6,
-    "avg_relevance": 0.6683,
+    "avg_relevance": 0.6761,
     "max_relevance": 0.7456
   },
   {
@@ -1482,21 +1172,11 @@
   {
     "day": "2026-04-13",
     "kind": "topic",
-    "key": "private_credit",
-    "article_count": 1,
-    "event_count": 1,
-    "publisher_count": 1,
-    "avg_relevance": 0.6848,
-    "max_relevance": 0.6848
-  },
-  {
-    "day": "2026-04-13",
-    "kind": "topic",
     "key": "systemic_crisis",
     "article_count": 6,
-    "event_count": 3,
+    "event_count": 2,
     "publisher_count": 6,
-    "avg_relevance": 0.7052,
+    "avg_relevance": 0.713,
     "max_relevance": 0.7456
   },
   {
@@ -2026,7 +1706,7 @@
     "article_count": 2,
     "event_count": 2,
     "publisher_count": 2,
-    "avg_relevance": 0.5127,
+    "avg_relevance": 0.5093,
     "max_relevance": 0.58
   },
   {
@@ -2046,8 +1726,8 @@
     "article_count": 1,
     "event_count": 1,
     "publisher_count": 1,
-    "avg_relevance": 0.4454,
-    "max_relevance": 0.4454
+    "avg_relevance": 0.4387,
+    "max_relevance": 0.4387
   },
   {
     "day": "2026-04-17",
@@ -2056,8 +1736,8 @@
     "article_count": 1,
     "event_count": 1,
     "publisher_count": 1,
-    "avg_relevance": 0.4454,
-    "max_relevance": 0.4454
+    "avg_relevance": 0.4387,
+    "max_relevance": 0.4387
   },
   {
     "day": "2026-04-17",
@@ -2066,7 +1746,7 @@
     "article_count": 5,
     "event_count": 3,
     "publisher_count": 5,
-    "avg_relevance": 0.5531,
+    "avg_relevance": 0.5517,
     "max_relevance": 0.58
   },
   {
@@ -2076,7 +1756,7 @@
     "article_count": 5,
     "event_count": 3,
     "publisher_count": 5,
-    "avg_relevance": 0.5531,
+    "avg_relevance": 0.5517,
     "max_relevance": 0.58
   },
   {
@@ -2096,8 +1776,8 @@
     "article_count": 1,
     "event_count": 1,
     "publisher_count": 1,
-    "avg_relevance": 0.4454,
-    "max_relevance": 0.4454
+    "avg_relevance": 0.4387,
+    "max_relevance": 0.4387
   },
   {
     "day": "2026-04-17",
@@ -2116,7 +1796,7 @@
     "article_count": 2,
     "event_count": 2,
     "publisher_count": 2,
-    "avg_relevance": 0.5127,
+    "avg_relevance": 0.5093,
     "max_relevance": 0.58
   },
   {
@@ -2146,7 +1826,7 @@
     "article_count": 5,
     "event_count": 3,
     "publisher_count": 5,
-    "avg_relevance": 0.5531,
+    "avg_relevance": 0.5517,
     "max_relevance": 0.58
   },
   {
@@ -2696,7 +2376,7 @@
     "article_count": 3,
     "event_count": 3,
     "publisher_count": 3,
-    "avg_relevance": 0.517,
+    "avg_relevance": 0.5166,
     "max_relevance": 0.58
   },
   {
@@ -2716,7 +2396,7 @@
     "article_count": 11,
     "event_count": 7,
     "publisher_count": 11,
-    "avg_relevance": 0.567,
+    "avg_relevance": 0.5669,
     "max_relevance": 0.6267
   },
   {
@@ -2726,7 +2406,7 @@
     "article_count": 11,
     "event_count": 7,
     "publisher_count": 11,
-    "avg_relevance": 0.567,
+    "avg_relevance": 0.5669,
     "max_relevance": 0.6267
   },
   {
@@ -2736,7 +2416,7 @@
     "article_count": 10,
     "event_count": 6,
     "publisher_count": 10,
-    "avg_relevance": 0.5611,
+    "avg_relevance": 0.561,
     "max_relevance": 0.58
   },
   {
@@ -2746,7 +2426,7 @@
     "article_count": 10,
     "event_count": 6,
     "publisher_count": 10,
-    "avg_relevance": 0.5611,
+    "avg_relevance": 0.561,
     "max_relevance": 0.58
   },
   {
@@ -2786,7 +2466,7 @@
     "article_count": 8,
     "event_count": 5,
     "publisher_count": 8,
-    "avg_relevance": 0.5564,
+    "avg_relevance": 0.5562,
     "max_relevance": 0.58
   },
   {
@@ -2806,7 +2486,7 @@
     "article_count": 3,
     "event_count": 3,
     "publisher_count": 3,
-    "avg_relevance": 0.517,
+    "avg_relevance": 0.5166,
     "max_relevance": 0.58
   },
   {
@@ -2846,7 +2526,7 @@
     "article_count": 10,
     "event_count": 6,
     "publisher_count": 10,
-    "avg_relevance": 0.5611,
+    "avg_relevance": 0.561,
     "max_relevance": 0.58
   },
   {
@@ -3086,7 +2766,7 @@
     "article_count": 7,
     "event_count": 5,
     "publisher_count": 7,
-    "avg_relevance": 0.5629,
+    "avg_relevance": 0.5635,
     "max_relevance": 0.6435
   },
   {
@@ -3106,8 +2786,8 @@
     "article_count": 4,
     "event_count": 2,
     "publisher_count": 4,
-    "avg_relevance": 0.5578,
-    "max_relevance": 0.5828
+    "avg_relevance": 0.5588,
+    "max_relevance": 0.583
   },
   {
     "day": "2026-04-24",
@@ -3126,7 +2806,7 @@
     "article_count": 11,
     "event_count": 7,
     "publisher_count": 10,
-    "avg_relevance": 0.5632,
+    "avg_relevance": 0.5636,
     "max_relevance": 0.6435
   },
   {
@@ -3136,7 +2816,7 @@
     "article_count": 10,
     "event_count": 6,
     "publisher_count": 9,
-    "avg_relevance": 0.5656,
+    "avg_relevance": 0.566,
     "max_relevance": 0.6435
   },
   {
@@ -3146,7 +2826,7 @@
     "article_count": 10,
     "event_count": 6,
     "publisher_count": 9,
-    "avg_relevance": 0.5656,
+    "avg_relevance": 0.566,
     "max_relevance": 0.6435
   },
   {
@@ -3216,8 +2896,8 @@
     "article_count": 4,
     "event_count": 2,
     "publisher_count": 4,
-    "avg_relevance": 0.5578,
-    "max_relevance": 0.5828
+    "avg_relevance": 0.5588,
+    "max_relevance": 0.583
   },
   {
     "day": "2026-04-24",
@@ -3246,8 +2926,8 @@
     "article_count": 5,
     "event_count": 3,
     "publisher_count": 5,
-    "avg_relevance": 0.5541,
-    "max_relevance": 0.5828
+    "avg_relevance": 0.5549,
+    "max_relevance": 0.583
   },
   {
     "day": "2026-04-24",
@@ -3266,7 +2946,7 @@
     "article_count": 5,
     "event_count": 3,
     "publisher_count": 5,
-    "avg_relevance": 0.5561,
+    "avg_relevance": 0.5569,
     "max_relevance": 0.6435
   },
   {
@@ -4936,8 +4616,8 @@
     "article_count": 5,
     "event_count": 2,
     "publisher_count": 4,
-    "avg_relevance": 0.569,
-    "max_relevance": 0.603
+    "avg_relevance": 0.5692,
+    "max_relevance": 0.6041
   },
   {
     "day": "2026-05-06",
@@ -4956,7 +4636,7 @@
     "article_count": 11,
     "event_count": 6,
     "publisher_count": 10,
-    "avg_relevance": 0.6058,
+    "avg_relevance": 0.6059,
     "max_relevance": 0.6831
   },
   {
@@ -4966,7 +4646,7 @@
     "article_count": 11,
     "event_count": 6,
     "publisher_count": 10,
-    "avg_relevance": 0.6058,
+    "avg_relevance": 0.6059,
     "max_relevance": 0.6831
   },
   {
@@ -4976,7 +4656,7 @@
     "article_count": 15,
     "event_count": 8,
     "publisher_count": 14,
-    "avg_relevance": 0.5794,
+    "avg_relevance": 0.5795,
     "max_relevance": 0.6751
   },
   {
@@ -4986,7 +4666,7 @@
     "article_count": 16,
     "event_count": 9,
     "publisher_count": 15,
-    "avg_relevance": 0.5789,
+    "avg_relevance": 0.579,
     "max_relevance": 0.6751
   },
   {
@@ -5026,7 +4706,7 @@
     "article_count": 8,
     "event_count": 4,
     "publisher_count": 7,
-    "avg_relevance": 0.6038,
+    "avg_relevance": 0.6039,
     "max_relevance": 0.6751
   },
   {
@@ -5046,8 +4726,8 @@
     "article_count": 5,
     "event_count": 2,
     "publisher_count": 4,
-    "avg_relevance": 0.569,
-    "max_relevance": 0.603
+    "avg_relevance": 0.5692,
+    "max_relevance": 0.6041
   },
   {
     "day": "2026-05-06",
@@ -5086,7 +4766,7 @@
     "article_count": 15,
     "event_count": 8,
     "publisher_count": 14,
-    "avg_relevance": 0.5794,
+    "avg_relevance": 0.5795,
     "max_relevance": 0.6751
   },
   {
@@ -6136,8 +5816,8 @@
     "article_count": 6,
     "event_count": 4,
     "publisher_count": 6,
-    "avg_relevance": 0.5407,
-    "max_relevance": 0.717
+    "avg_relevance": 0.5391,
+    "max_relevance": 0.7074
   },
   {
     "day": "2026-05-13",
@@ -6146,7 +5826,7 @@
     "article_count": 10,
     "event_count": 6,
     "publisher_count": 10,
-    "avg_relevance": 0.5618,
+    "avg_relevance": 0.5657,
     "max_relevance": 0.6622
   },
   {
@@ -6156,8 +5836,8 @@
     "article_count": 2,
     "event_count": 2,
     "publisher_count": 2,
-    "avg_relevance": 0.6635,
-    "max_relevance": 0.717
+    "avg_relevance": 0.6587,
+    "max_relevance": 0.7074
   },
   {
     "day": "2026-05-13",
@@ -6166,8 +5846,8 @@
     "article_count": 10,
     "event_count": 6,
     "publisher_count": 10,
-    "avg_relevance": 0.588,
-    "max_relevance": 0.717
+    "avg_relevance": 0.591,
+    "max_relevance": 0.7074
   },
   {
     "day": "2026-05-13",
@@ -6176,8 +5856,8 @@
     "article_count": 6,
     "event_count": 4,
     "publisher_count": 6,
-    "avg_relevance": 0.5407,
-    "max_relevance": 0.717
+    "avg_relevance": 0.5391,
+    "max_relevance": 0.7074
   },
   {
     "day": "2026-05-13",
@@ -6186,8 +5866,8 @@
     "article_count": 6,
     "event_count": 4,
     "publisher_count": 6,
-    "avg_relevance": 0.5407,
-    "max_relevance": 0.717
+    "avg_relevance": 0.5391,
+    "max_relevance": 0.7074
   },
   {
     "day": "2026-05-13",
@@ -6196,8 +5876,8 @@
     "article_count": 5,
     "event_count": 4,
     "publisher_count": 5,
-    "avg_relevance": 0.5095,
-    "max_relevance": 0.717
+    "avg_relevance": 0.5155,
+    "max_relevance": 0.7074
   },
   {
     "day": "2026-05-13",
@@ -6206,8 +5886,8 @@
     "article_count": 5,
     "event_count": 4,
     "publisher_count": 5,
-    "avg_relevance": 0.5095,
-    "max_relevance": 0.717
+    "avg_relevance": 0.5155,
+    "max_relevance": 0.7074
   },
   {
     "day": "2026-05-13",
@@ -6216,7 +5896,7 @@
     "article_count": 7,
     "event_count": 4,
     "publisher_count": 7,
-    "avg_relevance": 0.5722,
+    "avg_relevance": 0.5778,
     "max_relevance": 0.6622
   },
   {
@@ -6256,8 +5936,8 @@
     "article_count": 2,
     "event_count": 2,
     "publisher_count": 2,
-    "avg_relevance": 0.6635,
-    "max_relevance": 0.717
+    "avg_relevance": 0.6587,
+    "max_relevance": 0.7074
   },
   {
     "day": "2026-05-13",
@@ -6266,7 +5946,7 @@
     "article_count": 7,
     "event_count": 4,
     "publisher_count": 7,
-    "avg_relevance": 0.5722,
+    "avg_relevance": 0.5778,
     "max_relevance": 0.6622
   },
   {
@@ -6286,7 +5966,7 @@
     "article_count": 6,
     "event_count": 3,
     "publisher_count": 6,
-    "avg_relevance": 0.5667,
+    "avg_relevance": 0.5732,
     "max_relevance": 0.6622
   },
   {
@@ -6296,8 +5976,8 @@
     "article_count": 5,
     "event_count": 4,
     "publisher_count": 5,
-    "avg_relevance": 0.5095,
-    "max_relevance": 0.717
+    "avg_relevance": 0.5155,
+    "max_relevance": 0.7074
   },
   {
     "day": "2026-05-13",
@@ -6306,8 +5986,8 @@
     "article_count": 4,
     "event_count": 3,
     "publisher_count": 4,
-    "avg_relevance": 0.6201,
-    "max_relevance": 0.717
+    "avg_relevance": 0.6177,
+    "max_relevance": 0.7074
   },
   {
     "day": "2026-05-14",
@@ -10906,7 +10586,7 @@
     "article_count": 3,
     "event_count": 2,
     "publisher_count": 3,
-    "avg_relevance": 0.4477,
+    "avg_relevance": 0.4502,
     "max_relevance": 0.508
   },
   {
@@ -10946,7 +10626,7 @@
     "article_count": 5,
     "event_count": 3,
     "publisher_count": 5,
-    "avg_relevance": 0.5159,
+    "avg_relevance": 0.5174,
     "max_relevance": 0.5975
   },
   {
@@ -10956,7 +10636,7 @@
     "article_count": 5,
     "event_count": 3,
     "publisher_count": 5,
-    "avg_relevance": 0.5159,
+    "avg_relevance": 0.5174,
     "max_relevance": 0.5975
   },
   {
@@ -11016,7 +10696,7 @@
     "article_count": 3,
     "event_count": 2,
     "publisher_count": 3,
-    "avg_relevance": 0.4477,
+    "avg_relevance": 0.4502,
     "max_relevance": 0.508
   },
   {
@@ -11036,7 +10716,7 @@
     "article_count": 4,
     "event_count": 2,
     "publisher_count": 4,
-    "avg_relevance": 0.4548,
+    "avg_relevance": 0.4567,
     "max_relevance": 0.508
   },
   {
@@ -11056,7 +10736,7 @@
     "article_count": 5,
     "event_count": 3,
     "publisher_count": 5,
-    "avg_relevance": 0.5159,
+    "avg_relevance": 0.5174,
     "max_relevance": 0.5975
   },
   {
@@ -16816,7 +16496,7 @@
     "article_count": 9,
     "event_count": 4,
     "publisher_count": 9,
-    "avg_relevance": 0.6161,
+    "avg_relevance": 0.617,
     "max_relevance": 0.6563
   },
   {
@@ -16836,7 +16516,7 @@
     "article_count": 9,
     "event_count": 3,
     "publisher_count": 9,
-    "avg_relevance": 0.6019,
+    "avg_relevance": 0.6027,
     "max_relevance": 0.6397
   },
   {
@@ -16856,7 +16536,7 @@
     "article_count": 13,
     "event_count": 6,
     "publisher_count": 11,
-    "avg_relevance": 0.613,
+    "avg_relevance": 0.6136,
     "max_relevance": 0.6645
   },
   {
@@ -16866,7 +16546,7 @@
     "article_count": 12,
     "event_count": 6,
     "publisher_count": 11,
-    "avg_relevance": 0.6027,
+    "avg_relevance": 0.6033,
     "max_relevance": 0.6563
   },
   {
@@ -16876,7 +16556,7 @@
     "article_count": 12,
     "event_count": 6,
     "publisher_count": 11,
-    "avg_relevance": 0.6027,
+    "avg_relevance": 0.6033,
     "max_relevance": 0.6563
   },
   {
@@ -16946,7 +16626,7 @@
     "article_count": 8,
     "event_count": 2,
     "publisher_count": 8,
-    "avg_relevance": 0.6012,
+    "avg_relevance": 0.6021,
     "max_relevance": 0.6397
   },
   {
@@ -16976,7 +16656,7 @@
     "article_count": 8,
     "event_count": 3,
     "publisher_count": 8,
-    "avg_relevance": 0.5621,
+    "avg_relevance": 0.563,
     "max_relevance": 0.6104
   },
   {
@@ -17006,7 +16686,7 @@
     "article_count": 9,
     "event_count": 4,
     "publisher_count": 9,
-    "avg_relevance": 0.6161,
+    "avg_relevance": 0.617,
     "max_relevance": 0.6563
   },
   {
@@ -17716,7 +17396,7 @@
     "article_count": 16,
     "event_count": 6,
     "publisher_count": 14,
-    "avg_relevance": 0.6284,
+    "avg_relevance": 0.628,
     "max_relevance": 0.6991
   },
   {
@@ -17736,7 +17416,7 @@
     "article_count": 14,
     "event_count": 5,
     "publisher_count": 12,
-    "avg_relevance": 0.6353,
+    "avg_relevance": 0.6349,
     "max_relevance": 0.6991
   },
   {
@@ -17796,7 +17476,7 @@
     "article_count": 8,
     "event_count": 3,
     "publisher_count": 8,
-    "avg_relevance": 0.6572,
+    "avg_relevance": 0.6564,
     "max_relevance": 0.6991
   },
   {
@@ -17806,7 +17486,7 @@
     "article_count": 14,
     "event_count": 5,
     "publisher_count": 12,
-    "avg_relevance": 0.6353,
+    "avg_relevance": 0.6349,
     "max_relevance": 0.6991
   },
   {
@@ -17826,7 +17506,7 @@
     "article_count": 14,
     "event_count": 5,
     "publisher_count": 12,
-    "avg_relevance": 0.6353,
+    "avg_relevance": 0.6349,
     "max_relevance": 0.6991
   },
   {
@@ -17886,7 +17566,7 @@
     "article_count": 6,
     "event_count": 3,
     "publisher_count": 6,
-    "avg_relevance": 0.6148,
+    "avg_relevance": 0.6137,
     "max_relevance": 0.68
   },
   {
@@ -17906,7 +17586,7 @@
     "article_count": 4,
     "event_count": 1,
     "publisher_count": 4,
-    "avg_relevance": 0.6748,
+    "avg_relevance": 0.6732,
     "max_relevance": 0.6991
   },
   {
@@ -18776,8 +18456,8 @@
     "article_count": 4,
     "event_count": 4,
     "publisher_count": 2,
-    "avg_relevance": 0.4663,
-    "max_relevance": 0.6217
+    "avg_relevance": 0.4678,
+    "max_relevance": 0.6276
   },
   {
     "day": "2026-08-04",
@@ -18786,7 +18466,7 @@
     "article_count": 5,
     "event_count": 5,
     "publisher_count": 3,
-    "avg_relevance": 0.5032,
+    "avg_relevance": 0.5044,
     "max_relevance": 0.6506
   },
   {
@@ -18796,8 +18476,8 @@
     "article_count": 1,
     "event_count": 1,
     "publisher_count": 1,
-    "avg_relevance": 0.6217,
-    "max_relevance": 0.6217
+    "avg_relevance": 0.6276,
+    "max_relevance": 0.6276
   },
   {
     "day": "2026-08-04",
@@ -18806,7 +18486,7 @@
     "article_count": 5,
     "event_count": 5,
     "publisher_count": 5,
-    "avg_relevance": 0.5877,
+    "avg_relevance": 0.5889,
     "max_relevance": 0.6506
   },
   {
@@ -18826,7 +18506,7 @@
     "article_count": 4,
     "event_count": 4,
     "publisher_count": 4,
-    "avg_relevance": 0.6222,
+    "avg_relevance": 0.6237,
     "max_relevance": 0.6506
   },
   {
@@ -18836,7 +18516,7 @@
     "article_count": 4,
     "event_count": 4,
     "publisher_count": 3,
-    "avg_relevance": 0.5166,
+    "avg_relevance": 0.518,
     "max_relevance": 0.6506
   },
   {
@@ -18846,7 +18526,7 @@
     "article_count": 4,
     "event_count": 4,
     "publisher_count": 3,
-    "avg_relevance": 0.5166,
+    "avg_relevance": 0.518,
     "max_relevance": 0.6506
   },
   {
@@ -18866,8 +18546,8 @@
     "article_count": 5,
     "event_count": 5,
     "publisher_count": 3,
-    "avg_relevance": 0.4891,
-    "max_relevance": 0.6217
+    "avg_relevance": 0.4902,
+    "max_relevance": 0.6276
   },
   {
     "day": "2026-08-04",
@@ -18876,7 +18556,7 @@
     "article_count": 5,
     "event_count": 5,
     "publisher_count": 5,
-    "avg_relevance": 0.5877,
+    "avg_relevance": 0.5889,
     "max_relevance": 0.6506
   },
   {
@@ -18886,8 +18566,8 @@
     "article_count": 1,
     "event_count": 1,
     "publisher_count": 1,
-    "avg_relevance": 0.6217,
-    "max_relevance": 0.6217
+    "avg_relevance": 0.6276,
+    "max_relevance": 0.6276
   },
   {
     "day": "2026-08-04",
@@ -18956,7 +18636,7 @@
     "article_count": 4,
     "event_count": 4,
     "publisher_count": 4,
-    "avg_relevance": 0.5755,
+    "avg_relevance": 0.577,
     "max_relevance": 0.6506
   },
   {
@@ -18976,7 +18656,7 @@
     "article_count": 2,
     "event_count": 2,
     "publisher_count": 2,
-    "avg_relevance": 0.6361,
+    "avg_relevance": 0.6391,
     "max_relevance": 0.6506
   },
   {
@@ -19376,7 +19056,7 @@
     "article_count": 3,
     "event_count": 3,
     "publisher_count": 3,
-    "avg_relevance": 0.591,
+    "avg_relevance": 0.5935,
     "max_relevance": 0.6414
   },
   {
@@ -19396,7 +19076,7 @@
     "article_count": 3,
     "event_count": 3,
     "publisher_count": 3,
-    "avg_relevance": 0.591,
+    "avg_relevance": 0.5935,
     "max_relevance": 0.6414
   },
   {
@@ -19416,7 +19096,7 @@
     "article_count": 6,
     "event_count": 4,
     "publisher_count": 6,
-    "avg_relevance": 0.5874,
+    "avg_relevance": 0.5886,
     "max_relevance": 0.6459
   },
   {
@@ -19466,7 +19146,7 @@
     "article_count": 3,
     "event_count": 3,
     "publisher_count": 3,
-    "avg_relevance": 0.591,
+    "avg_relevance": 0.5935,
     "max_relevance": 0.6414
   },
   {
@@ -19476,7 +19156,7 @@
     "article_count": 3,
     "event_count": 3,
     "publisher_count": 3,
-    "avg_relevance": 0.591,
+    "avg_relevance": 0.5935,
     "max_relevance": 0.6414
   },
   {
@@ -19506,7 +19186,7 @@
     "article_count": 6,
     "event_count": 4,
     "publisher_count": 6,
-    "avg_relevance": 0.5874,
+    "avg_relevance": 0.5886,
     "max_relevance": 0.6459
   },
   {
@@ -19516,7 +19196,7 @@
     "article_count": 5,
     "event_count": 3,
     "publisher_count": 5,
-    "avg_relevance": 0.5765,
+    "avg_relevance": 0.5822,
     "max_relevance": 0.6459
   },
   {
@@ -19546,7 +19226,7 @@
     "article_count": 2,
     "event_count": 1,
     "publisher_count": 2,
-    "avg_relevance": 0.5584,
+    "avg_relevance": 0.5621,
     "max_relevance": 0.5651
   },
   {
@@ -19556,7 +19236,7 @@
     "article_count": 2,
     "event_count": 1,
     "publisher_count": 2,
-    "avg_relevance": 0.5584,
+    "avg_relevance": 0.5621,
     "max_relevance": 0.5651
   },
   {
@@ -19576,7 +19256,7 @@
     "article_count": 2,
     "event_count": 1,
     "publisher_count": 2,
-    "avg_relevance": 0.5584,
+    "avg_relevance": 0.5621,
     "max_relevance": 0.5651
   },
   {
@@ -19596,7 +19276,7 @@
     "article_count": 2,
     "event_count": 1,
     "publisher_count": 2,
-    "avg_relevance": 0.5584,
+    "avg_relevance": 0.5621,
     "max_relevance": 0.5651
   },
   {
@@ -19616,7 +19296,7 @@
     "article_count": 2,
     "event_count": 1,
     "publisher_count": 2,
-    "avg_relevance": 0.5584,
+    "avg_relevance": 0.5621,
     "max_relevance": 0.5651
   },
   {
@@ -19636,7 +19316,7 @@
     "article_count": 2,
     "event_count": 1,
     "publisher_count": 2,
-    "avg_relevance": 0.5584,
+    "avg_relevance": 0.5621,
     "max_relevance": 0.5651
   },
   {
@@ -19653,10 +19333,10 @@
     "day": "2026-08-08",
     "kind": "topic",
     "key": "geopolitical_hybrid",
-    "article_count": 2,
+    "article_count": 1,
     "event_count": 1,
-    "publisher_count": 2,
-    "avg_relevance": 0.5584,
+    "publisher_count": 1,
+    "avg_relevance": 0.5651,
     "max_relevance": 0.5651
   },
   {
@@ -21366,7 +21046,7 @@
     "article_count": 9,
     "event_count": 5,
     "publisher_count": 9,
-    "avg_relevance": 0.5841,
+    "avg_relevance": 0.5839,
     "max_relevance": 0.7571
   },
   {
@@ -21386,7 +21066,7 @@
     "article_count": 7,
     "event_count": 3,
     "publisher_count": 7,
-    "avg_relevance": 0.5656,
+    "avg_relevance": 0.5653,
     "max_relevance": 0.6473
   },
   {
@@ -21394,9 +21074,9 @@
     "kind": "indicator",
     "key": "energy",
     "article_count": 9,
-    "event_count": 3,
+    "event_count": 4,
     "publisher_count": 9,
-    "avg_relevance": 0.596,
+    "avg_relevance": 0.5958,
     "max_relevance": 0.7571
   },
   {
@@ -21456,7 +21136,7 @@
     "article_count": 7,
     "event_count": 3,
     "publisher_count": 7,
-    "avg_relevance": 0.5656,
+    "avg_relevance": 0.5653,
     "max_relevance": 0.6473
   },
   {
@@ -21476,7 +21156,7 @@
     "article_count": 7,
     "event_count": 3,
     "publisher_count": 7,
-    "avg_relevance": 0.5656,
+    "avg_relevance": 0.5653,
     "max_relevance": 0.6473
   },
   {
@@ -21504,9 +21184,9 @@
     "kind": "topic",
     "key": "energy_shock",
     "article_count": 9,
-    "event_count": 3,
+    "event_count": 4,
     "publisher_count": 9,
-    "avg_relevance": 0.596,
+    "avg_relevance": 0.5958,
     "max_relevance": 0.7571
   },
   {
@@ -21534,9 +21214,9 @@
     "kind": "topic",
     "key": "geopolitical_hybrid",
     "article_count": 8,
-    "event_count": 5,
+    "event_count": 6,
     "publisher_count": 8,
-    "avg_relevance": 0.4806,
+    "avg_relevance": 0.4804,
     "max_relevance": 0.5853
   },
   {
@@ -25126,7 +24806,7 @@
     "article_count": 6,
     "event_count": 3,
     "publisher_count": 5,
-    "avg_relevance": 0.4781,
+    "avg_relevance": 0.4769,
     "max_relevance": 0.58
   },
   {
@@ -25136,7 +24816,7 @@
     "article_count": 4,
     "event_count": 2,
     "publisher_count": 4,
-    "avg_relevance": 0.5198,
+    "avg_relevance": 0.5181,
     "max_relevance": 0.5798
   },
   {
@@ -25226,7 +24906,7 @@
     "article_count": 6,
     "event_count": 3,
     "publisher_count": 5,
-    "avg_relevance": 0.4781,
+    "avg_relevance": 0.4769,
     "max_relevance": 0.58
   },
   {
@@ -25236,7 +24916,7 @@
     "article_count": 4,
     "event_count": 2,
     "publisher_count": 4,
-    "avg_relevance": 0.5198,
+    "avg_relevance": 0.5181,
     "max_relevance": 0.5798
   },
   {
@@ -25256,7 +24936,7 @@
     "article_count": 3,
     "event_count": 1,
     "publisher_count": 3,
-    "avg_relevance": 0.4998,
+    "avg_relevance": 0.4975,
     "max_relevance": 0.5092
   },
   {
@@ -25306,7 +24986,7 @@
     "article_count": 22,
     "event_count": 11,
     "publisher_count": 18,
-    "avg_relevance": 0.5539,
+    "avg_relevance": 0.5542,
     "max_relevance": 0.6906
   },
   {
@@ -25316,7 +24996,7 @@
     "article_count": 19,
     "event_count": 5,
     "publisher_count": 17,
-    "avg_relevance": 0.5602,
+    "avg_relevance": 0.5606,
     "max_relevance": 0.5955
   },
   {
@@ -25416,7 +25096,7 @@
     "article_count": 21,
     "event_count": 11,
     "publisher_count": 17,
-    "avg_relevance": 0.5527,
+    "avg_relevance": 0.553,
     "max_relevance": 0.6906
   },
   {
@@ -25426,7 +25106,7 @@
     "article_count": 19,
     "event_count": 5,
     "publisher_count": 17,
-    "avg_relevance": 0.5602,
+    "avg_relevance": 0.5606,
     "max_relevance": 0.5955
   },
   {
@@ -25446,7 +25126,7 @@
     "article_count": 26,
     "event_count": 10,
     "publisher_count": 21,
-    "avg_relevance": 0.5466,
+    "avg_relevance": 0.5468,
     "max_relevance": 0.5955
   },
   {
@@ -26096,8 +25776,8 @@
     "article_count": 12,
     "event_count": 4,
     "publisher_count": 12,
-    "avg_relevance": 0.5662,
-    "max_relevance": 0.5998
+    "avg_relevance": 0.5643,
+    "max_relevance": 0.5985
   },
   {
     "day": "2026-09-15",
@@ -26106,7 +25786,7 @@
     "article_count": 15,
     "event_count": 4,
     "publisher_count": 14,
-    "avg_relevance": 0.5795,
+    "avg_relevance": 0.578,
     "max_relevance": 0.6744
   },
   {
@@ -26206,8 +25886,8 @@
     "article_count": 11,
     "event_count": 3,
     "publisher_count": 11,
-    "avg_relevance": 0.565,
-    "max_relevance": 0.5998
+    "avg_relevance": 0.5629,
+    "max_relevance": 0.5985
   },
   {
     "day": "2026-09-15",
@@ -26216,7 +25896,7 @@
     "article_count": 15,
     "event_count": 4,
     "publisher_count": 14,
-    "avg_relevance": 0.5795,
+    "avg_relevance": 0.578,
     "max_relevance": 0.6744
   },
   {
@@ -26236,8 +25916,8 @@
     "article_count": 14,
     "event_count": 3,
     "publisher_count": 13,
-    "avg_relevance": 0.5682,
-    "max_relevance": 0.5998
+    "avg_relevance": 0.5666,
+    "max_relevance": 0.5985
   },
   {
     "day": "2026-09-15",
@@ -26456,8 +26136,8 @@
     "article_count": 3,
     "event_count": 3,
     "publisher_count": 3,
-    "avg_relevance": 0.5223,
-    "max_relevance": 0.5741
+    "avg_relevance": 0.5111,
+    "max_relevance": 0.5534
   },
   {
     "day": "2026-09-17",
@@ -26466,7 +26146,7 @@
     "article_count": 9,
     "event_count": 6,
     "publisher_count": 9,
-    "avg_relevance": 0.5789,
+    "avg_relevance": 0.5752,
     "max_relevance": 0.659
   },
   {
@@ -26476,8 +26156,8 @@
     "article_count": 2,
     "event_count": 2,
     "publisher_count": 2,
-    "avg_relevance": 0.5068,
-    "max_relevance": 0.5741
+    "avg_relevance": 0.4899,
+    "max_relevance": 0.5404
   },
   {
     "day": "2026-09-17",
@@ -26486,7 +26166,7 @@
     "article_count": 27,
     "event_count": 13,
     "publisher_count": 25,
-    "avg_relevance": 0.5555,
+    "avg_relevance": 0.5542,
     "max_relevance": 0.659
   },
   {
@@ -26503,30 +26183,30 @@
     "day": "2026-09-17",
     "kind": "indicator",
     "key": "funding_market",
-    "article_count": 14,
-    "event_count": 9,
-    "publisher_count": 13,
-    "avg_relevance": 0.5658,
+    "article_count": 15,
+    "event_count": 10,
+    "publisher_count": 14,
+    "avg_relevance": 0.5641,
     "max_relevance": 0.659
   },
   {
     "day": "2026-09-17",
     "kind": "indicator",
     "key": "hy_credit",
-    "article_count": 8,
-    "event_count": 5,
-    "publisher_count": 8,
-    "avg_relevance": 0.5795,
+    "article_count": 9,
+    "event_count": 6,
+    "publisher_count": 9,
+    "avg_relevance": 0.5752,
     "max_relevance": 0.659
   },
   {
     "day": "2026-09-17",
     "kind": "indicator",
     "key": "ig_credit",
-    "article_count": 8,
-    "event_count": 5,
-    "publisher_count": 8,
-    "avg_relevance": 0.5795,
+    "article_count": 9,
+    "event_count": 6,
+    "publisher_count": 9,
+    "avg_relevance": 0.5752,
     "max_relevance": 0.659
   },
   {
@@ -26546,8 +26226,8 @@
     "article_count": 2,
     "event_count": 2,
     "publisher_count": 2,
-    "avg_relevance": 0.5068,
-    "max_relevance": 0.5741
+    "avg_relevance": 0.4899,
+    "max_relevance": 0.5404
   },
   {
     "day": "2026-09-17",
@@ -26556,7 +26236,7 @@
     "article_count": 11,
     "event_count": 8,
     "publisher_count": 10,
-    "avg_relevance": 0.5593,
+    "avg_relevance": 0.5563,
     "max_relevance": 0.6199
   },
   {
@@ -26566,18 +26246,18 @@
     "article_count": 2,
     "event_count": 2,
     "publisher_count": 2,
-    "avg_relevance": 0.5068,
-    "max_relevance": 0.5741
+    "avg_relevance": 0.4899,
+    "max_relevance": 0.5404
   },
   {
     "day": "2026-09-17",
     "kind": "topic",
     "key": "banking",
-    "article_count": 2,
-    "event_count": 2,
-    "publisher_count": 2,
-    "avg_relevance": 0.5637,
-    "max_relevance": 0.5741
+    "article_count": 1,
+    "event_count": 1,
+    "publisher_count": 1,
+    "avg_relevance": 0.5534,
+    "max_relevance": 0.5534
   },
   {
     "day": "2026-09-17",
@@ -26636,17 +26316,17 @@
     "article_count": 9,
     "event_count": 7,
     "publisher_count": 8,
-    "avg_relevance": 0.5618,
+    "avg_relevance": 0.558,
     "max_relevance": 0.6199
   },
   {
     "day": "2026-09-17",
     "kind": "topic",
     "key": "systemic_crisis",
-    "article_count": 8,
-    "event_count": 5,
-    "publisher_count": 8,
-    "avg_relevance": 0.5795,
+    "article_count": 9,
+    "event_count": 6,
+    "publisher_count": 9,
+    "avg_relevance": 0.5752,
     "max_relevance": 0.659
   },
   {
@@ -26896,7 +26576,7 @@
     "article_count": 14,
     "event_count": 4,
     "publisher_count": 13,
-    "avg_relevance": 0.5644,
+    "avg_relevance": 0.5633,
     "max_relevance": 0.6221
   },
   {
@@ -26996,7 +26676,7 @@
     "article_count": 14,
     "event_count": 4,
     "publisher_count": 13,
-    "avg_relevance": 0.5644,
+    "avg_relevance": 0.5633,
     "max_relevance": 0.6221
   },
   {
@@ -27023,10 +26703,10 @@
     "day": "2026-09-19",
     "kind": "topic",
     "key": "geopolitical_hybrid",
-    "article_count": 23,
-    "event_count": 7,
+    "article_count": 22,
+    "event_count": 6,
     "publisher_count": 21,
-    "avg_relevance": 0.5432,
+    "avg_relevance": 0.5492,
     "max_relevance": 0.6221
   },
   {
@@ -27237,7 +26917,7 @@
     "event_count": 3,
     "publisher_count": 10,
     "avg_relevance": 0.5622,
-    "max_relevance": 0.5822
+    "max_relevance": 0.5823
   },
   {
     "day": "2026-09-20",
@@ -27506,7 +27186,7 @@
     "article_count": 12,
     "event_count": 9,
     "publisher_count": 12,
-    "avg_relevance": 0.4592,
+    "avg_relevance": 0.4593,
     "max_relevance": 0.58
   },
   {
@@ -27616,7 +27296,7 @@
     "article_count": 12,
     "event_count": 9,
     "publisher_count": 12,
-    "avg_relevance": 0.4592,
+    "avg_relevance": 0.4593,
     "max_relevance": 0.58
   },
   {
@@ -28043,10 +27723,10 @@
     "day": "2026-09-24",
     "kind": "topic",
     "key": "geopolitical_hybrid",
-    "article_count": 35,
-    "event_count": 15,
-    "publisher_count": 31,
-    "avg_relevance": 0.5228,
+    "article_count": 34,
+    "event_count": 14,
+    "publisher_count": 30,
+    "avg_relevance": 0.5211,
     "max_relevance": 0.58
   },
   {
@@ -28713,10 +28393,10 @@
     "day": "2026-09-28",
     "kind": "indicator",
     "key": "funding_market",
-    "article_count": 6,
-    "event_count": 3,
-    "publisher_count": 5,
-    "avg_relevance": 0.5997,
+    "article_count": 7,
+    "event_count": 4,
+    "publisher_count": 6,
+    "avg_relevance": 0.5969,
     "max_relevance": 0.6465
   },
   {
@@ -28813,9 +28493,9 @@
     "day": "2026-09-28",
     "kind": "topic",
     "key": "funding_liquidity",
-    "article_count": 2,
-    "event_count": 1,
-    "publisher_count": 2,
+    "article_count": 3,
+    "event_count": 2,
+    "publisher_count": 3,
     "avg_relevance": 0.58,
     "max_relevance": 0.58
   },
@@ -29033,10 +28713,10 @@
     "day": "2026-09-29",
     "kind": "topic",
     "key": "geopolitical_hybrid",
-    "article_count": 16,
+    "article_count": 17,
     "event_count": 4,
-    "publisher_count": 10,
-    "avg_relevance": 0.5277,
+    "publisher_count": 11,
+    "avg_relevance": 0.5308,
     "max_relevance": 0.58
   },
   {
@@ -29076,7 +28756,7 @@
     "article_count": 10,
     "event_count": 5,
     "publisher_count": 8,
-    "avg_relevance": 0.5641,
+    "avg_relevance": 0.5653,
     "max_relevance": 0.7075
   },
   {
@@ -29096,7 +28776,7 @@
     "article_count": 7,
     "event_count": 3,
     "publisher_count": 6,
-    "avg_relevance": 0.5984,
+    "avg_relevance": 0.6001,
     "max_relevance": 0.7075
   },
   {
@@ -29104,9 +28784,9 @@
     "kind": "indicator",
     "key": "energy",
     "article_count": 22,
-    "event_count": 12,
+    "event_count": 11,
     "publisher_count": 20,
-    "avg_relevance": 0.536,
+    "avg_relevance": 0.5359,
     "max_relevance": 0.7092
   },
   {
@@ -29114,9 +28794,9 @@
     "kind": "indicator",
     "key": "europe",
     "article_count": 13,
-    "event_count": 6,
+    "event_count": 5,
     "publisher_count": 13,
-    "avg_relevance": 0.5217,
+    "avg_relevance": 0.5215,
     "max_relevance": 0.7092
   },
   {
@@ -29133,20 +28813,20 @@
     "day": "2026-09-30",
     "kind": "indicator",
     "key": "hy_credit",
-    "article_count": 9,
-    "event_count": 6,
+    "article_count": 10,
+    "event_count": 7,
     "publisher_count": 9,
-    "avg_relevance": 0.6231,
+    "avg_relevance": 0.6064,
     "max_relevance": 0.7092
   },
   {
     "day": "2026-09-30",
     "kind": "indicator",
     "key": "ig_credit",
-    "article_count": 9,
-    "event_count": 6,
+    "article_count": 10,
+    "event_count": 7,
     "publisher_count": 9,
-    "avg_relevance": 0.6231,
+    "avg_relevance": 0.6064,
     "max_relevance": 0.7092
   },
   {
@@ -29156,7 +28836,7 @@
     "article_count": 9,
     "event_count": 5,
     "publisher_count": 8,
-    "avg_relevance": 0.5815,
+    "avg_relevance": 0.5828,
     "max_relevance": 0.7075
   },
   {
@@ -29166,7 +28846,7 @@
     "article_count": 9,
     "event_count": 5,
     "publisher_count": 8,
-    "avg_relevance": 0.5815,
+    "avg_relevance": 0.5828,
     "max_relevance": 0.7075
   },
   {
@@ -29186,7 +28866,7 @@
     "article_count": 7,
     "event_count": 3,
     "publisher_count": 6,
-    "avg_relevance": 0.5984,
+    "avg_relevance": 0.6001,
     "max_relevance": 0.7075
   },
   {
@@ -29203,10 +28883,10 @@
     "day": "2026-09-30",
     "kind": "topic",
     "key": "corporate_credit",
-    "article_count": 4,
-    "event_count": 3,
-    "publisher_count": 4,
-    "avg_relevance": 0.6071,
+    "article_count": 5,
+    "event_count": 4,
+    "publisher_count": 5,
+    "avg_relevance": 0.5771,
     "max_relevance": 0.7075
   },
   {
@@ -29214,9 +28894,9 @@
     "kind": "topic",
     "key": "energy_shock",
     "article_count": 19,
-    "event_count": 9,
+    "event_count": 8,
     "publisher_count": 17,
-    "avg_relevance": 0.5423,
+    "avg_relevance": 0.5422,
     "max_relevance": 0.7092
   },
   {
@@ -29224,9 +28904,9 @@
     "kind": "topic",
     "key": "europe_sovereign",
     "article_count": 13,
-    "event_count": 6,
+    "event_count": 5,
     "publisher_count": 13,
-    "avg_relevance": 0.5217,
+    "avg_relevance": 0.5215,
     "max_relevance": 0.7092
   },
   {
@@ -29244,9 +28924,9 @@
     "kind": "topic",
     "key": "geopolitical_hybrid",
     "article_count": 18,
-    "event_count": 10,
+    "event_count": 9,
     "publisher_count": 17,
-    "avg_relevance": 0.5055,
+    "avg_relevance": 0.5054,
     "max_relevance": 0.5896
   },
   {
@@ -29266,7 +28946,7 @@
     "article_count": 8,
     "event_count": 5,
     "publisher_count": 7,
-    "avg_relevance": 0.5657,
+    "avg_relevance": 0.5672,
     "max_relevance": 0.6596
   },
   {
@@ -30033,20 +29713,20 @@
     "day": "2026-10-05",
     "kind": "indicator",
     "key": "energy",
-    "article_count": 19,
+    "article_count": 20,
     "event_count": 12,
-    "publisher_count": 18,
-    "avg_relevance": 0.5631,
+    "publisher_count": 19,
+    "avg_relevance": 0.5575,
     "max_relevance": 0.689
   },
   {
     "day": "2026-10-05",
     "kind": "indicator",
     "key": "europe",
-    "article_count": 10,
+    "article_count": 11,
     "event_count": 4,
-    "publisher_count": 10,
-    "avg_relevance": 0.5943,
+    "publisher_count": 11,
+    "avg_relevance": 0.5813,
     "max_relevance": 0.6995
   },
   {
@@ -30143,20 +29823,20 @@
     "day": "2026-10-05",
     "kind": "topic",
     "key": "energy_shock",
-    "article_count": 13,
+    "article_count": 14,
     "event_count": 7,
-    "publisher_count": 12,
-    "avg_relevance": 0.5649,
+    "publisher_count": 13,
+    "avg_relevance": 0.5568,
     "max_relevance": 0.689
   },
   {
     "day": "2026-10-05",
     "kind": "topic",
     "key": "europe_sovereign",
-    "article_count": 10,
+    "article_count": 11,
     "event_count": 4,
-    "publisher_count": 10,
-    "avg_relevance": 0.5943,
+    "publisher_count": 11,
+    "avg_relevance": 0.5813,
     "max_relevance": 0.6995
   },
   {
@@ -30173,10 +29853,10 @@
     "day": "2026-10-05",
     "kind": "topic",
     "key": "geopolitical_hybrid",
-    "article_count": 9,
+    "article_count": 10,
     "event_count": 5,
-    "publisher_count": 9,
-    "avg_relevance": 0.5029,
+    "publisher_count": 10,
+    "avg_relevance": 0.4977,
     "max_relevance": 0.5912
   },
   {
@@ -30824,20 +30504,20 @@
     "kind": "indicator",
     "key": "bank_ai",
     "article_count": 8,
-    "event_count": 4,
+    "event_count": 5,
     "publisher_count": 8,
-    "avg_relevance": 0.6531,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.6521,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-09",
     "kind": "indicator",
     "key": "banking_stress",
     "article_count": 14,
-    "event_count": 7,
+    "event_count": 8,
     "publisher_count": 13,
-    "avg_relevance": 0.6505,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.65,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-09",
@@ -30854,9 +30534,9 @@
     "kind": "indicator",
     "key": "energy",
     "article_count": 20,
-    "event_count": 10,
+    "event_count": 11,
     "publisher_count": 17,
-    "avg_relevance": 0.6016,
+    "avg_relevance": 0.604,
     "max_relevance": 0.7286
   },
   {
@@ -30864,59 +30544,59 @@
     "kind": "indicator",
     "key": "europe",
     "article_count": 12,
-    "event_count": 6,
+    "event_count": 7,
     "publisher_count": 12,
-    "avg_relevance": 0.6436,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.6429,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-09",
     "kind": "indicator",
     "key": "funding_market",
-    "article_count": 20,
-    "event_count": 12,
+    "article_count": 21,
+    "event_count": 14,
     "publisher_count": 17,
-    "avg_relevance": 0.6293,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.6328,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-09",
     "kind": "indicator",
     "key": "hy_credit",
     "article_count": 16,
-    "event_count": 8,
+    "event_count": 9,
     "publisher_count": 15,
-    "avg_relevance": 0.6522,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.6517,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-09",
     "kind": "indicator",
     "key": "ig_credit",
     "article_count": 16,
-    "event_count": 8,
+    "event_count": 9,
     "publisher_count": 15,
-    "avg_relevance": 0.6522,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.6517,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-09",
     "kind": "indicator",
     "key": "leveraged_credit",
-    "article_count": 7,
-    "event_count": 6,
-    "publisher_count": 7,
-    "avg_relevance": 0.6118,
+    "article_count": 6,
+    "event_count": 5,
+    "publisher_count": 6,
+    "avg_relevance": 0.6033,
     "max_relevance": 0.7027
   },
   {
     "day": "2026-10-09",
     "kind": "indicator",
     "key": "private_credit",
-    "article_count": 8,
-    "event_count": 6,
-    "publisher_count": 8,
-    "avg_relevance": 0.624,
+    "article_count": 7,
+    "event_count": 5,
+    "publisher_count": 7,
+    "avg_relevance": 0.6185,
     "max_relevance": 0.7027
   },
   {
@@ -30924,9 +30604,9 @@
     "kind": "indicator",
     "key": "rates_liquidity",
     "article_count": 17,
-    "event_count": 12,
+    "event_count": 13,
     "publisher_count": 16,
-    "avg_relevance": 0.6132,
+    "avg_relevance": 0.616,
     "max_relevance": 0.7286
   },
   {
@@ -30944,10 +30624,10 @@
     "kind": "topic",
     "key": "banking",
     "article_count": 5,
-    "event_count": 3,
+    "event_count": 4,
     "publisher_count": 5,
-    "avg_relevance": 0.6579,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.6563,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-09",
@@ -30964,30 +30644,30 @@
     "kind": "topic",
     "key": "energy_shock",
     "article_count": 12,
-    "event_count": 5,
+    "event_count": 6,
     "publisher_count": 10,
-    "avg_relevance": 0.5814,
-    "max_relevance": 0.6628
+    "avg_relevance": 0.5854,
+    "max_relevance": 0.7103
   },
   {
     "day": "2026-10-09",
     "kind": "topic",
     "key": "europe_sovereign",
     "article_count": 12,
-    "event_count": 6,
+    "event_count": 7,
     "publisher_count": 12,
-    "avg_relevance": 0.6436,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.6429,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-09",
     "kind": "topic",
     "key": "funding_liquidity",
-    "article_count": 9,
-    "event_count": 9,
-    "publisher_count": 9,
-    "avg_relevance": 0.5868,
-    "max_relevance": 0.6422
+    "article_count": 10,
+    "event_count": 10,
+    "publisher_count": 10,
+    "avg_relevance": 0.5992,
+    "max_relevance": 0.7103
   },
   {
     "day": "2026-10-09",
@@ -31004,19 +30684,19 @@
     "kind": "topic",
     "key": "inflation_rates",
     "article_count": 12,
-    "event_count": 8,
+    "event_count": 9,
     "publisher_count": 12,
-    "avg_relevance": 0.6219,
+    "avg_relevance": 0.6258,
     "max_relevance": 0.7286
   },
   {
     "day": "2026-10-09",
     "kind": "topic",
     "key": "private_credit",
-    "article_count": 4,
-    "event_count": 4,
-    "publisher_count": 4,
-    "avg_relevance": 0.6191,
+    "article_count": 3,
+    "event_count": 3,
+    "publisher_count": 3,
+    "avg_relevance": 0.6046,
     "max_relevance": 0.7027
   },
   {
@@ -31024,10 +30704,10 @@
     "kind": "topic",
     "key": "systemic_crisis",
     "article_count": 13,
-    "event_count": 6,
+    "event_count": 7,
     "publisher_count": 12,
-    "avg_relevance": 0.656,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.6554,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-10",
@@ -32294,9 +31974,9 @@
     "kind": "indicator",
     "key": "bank_ai",
     "article_count": 15,
-    "event_count": 8,
+    "event_count": 9,
     "publisher_count": 12,
-    "avg_relevance": 0.5697,
+    "avg_relevance": 0.5692,
     "max_relevance": 0.7641
   },
   {
@@ -32304,10 +31984,10 @@
     "kind": "indicator",
     "key": "banking_stress",
     "article_count": 12,
-    "event_count": 7,
+    "event_count": 8,
     "publisher_count": 9,
-    "avg_relevance": 0.5677,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5671,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-16",
@@ -32334,9 +32014,9 @@
     "kind": "indicator",
     "key": "europe",
     "article_count": 10,
-    "event_count": 5,
+    "event_count": 6,
     "publisher_count": 10,
-    "avg_relevance": 0.5771,
+    "avg_relevance": 0.5763,
     "max_relevance": 0.7641
   },
   {
@@ -32344,30 +32024,30 @@
     "kind": "indicator",
     "key": "funding_market",
     "article_count": 19,
-    "event_count": 9,
+    "event_count": 10,
     "publisher_count": 15,
-    "avg_relevance": 0.5772,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5768,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-16",
     "kind": "indicator",
     "key": "hy_credit",
     "article_count": 13,
-    "event_count": 7,
+    "event_count": 8,
     "publisher_count": 10,
-    "avg_relevance": 0.5707,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5701,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-16",
     "kind": "indicator",
     "key": "ig_credit",
     "article_count": 13,
-    "event_count": 7,
+    "event_count": 8,
     "publisher_count": 10,
-    "avg_relevance": 0.5707,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5701,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-16",
@@ -32416,8 +32096,8 @@
     "article_count": 4,
     "event_count": 4,
     "publisher_count": 4,
-    "avg_relevance": 0.5745,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5725,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-16",
@@ -32444,9 +32124,9 @@
     "kind": "topic",
     "key": "europe_sovereign",
     "article_count": 10,
-    "event_count": 5,
+    "event_count": 6,
     "publisher_count": 10,
-    "avg_relevance": 0.5771,
+    "avg_relevance": 0.5763,
     "max_relevance": 0.7641
   },
   {
@@ -32494,10 +32174,10 @@
     "kind": "topic",
     "key": "systemic_crisis",
     "article_count": 11,
-    "event_count": 6,
+    "event_count": 7,
     "publisher_count": 8,
-    "avg_relevance": 0.5856,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5849,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-17",
@@ -32726,7 +32406,7 @@
     "article_count": 9,
     "event_count": 7,
     "publisher_count": 9,
-    "avg_relevance": 0.6025,
+    "avg_relevance": 0.6026,
     "max_relevance": 0.7449
   },
   {
@@ -32756,7 +32436,7 @@
     "article_count": 6,
     "event_count": 4,
     "publisher_count": 6,
-    "avg_relevance": 0.6329,
+    "avg_relevance": 0.6332,
     "max_relevance": 0.7449
   },
   {
@@ -32766,7 +32446,7 @@
     "article_count": 11,
     "event_count": 8,
     "publisher_count": 11,
-    "avg_relevance": 0.5925,
+    "avg_relevance": 0.5926,
     "max_relevance": 0.7449
   },
   {
@@ -32776,7 +32456,7 @@
     "article_count": 9,
     "event_count": 7,
     "publisher_count": 9,
-    "avg_relevance": 0.6025,
+    "avg_relevance": 0.6026,
     "max_relevance": 0.7449
   },
   {
@@ -32786,7 +32466,7 @@
     "article_count": 9,
     "event_count": 7,
     "publisher_count": 9,
-    "avg_relevance": 0.6025,
+    "avg_relevance": 0.6026,
     "max_relevance": 0.7449
   },
   {
@@ -32796,8 +32476,8 @@
     "article_count": 2,
     "event_count": 2,
     "publisher_count": 2,
-    "avg_relevance": 0.6223,
-    "max_relevance": 0.6339
+    "avg_relevance": 0.6184,
+    "max_relevance": 0.6261
   },
   {
     "day": "2026-10-18",
@@ -32846,8 +32526,8 @@
     "article_count": 2,
     "event_count": 2,
     "publisher_count": 2,
-    "avg_relevance": 0.6223,
-    "max_relevance": 0.6339
+    "avg_relevance": 0.6184,
+    "max_relevance": 0.6261
   },
   {
     "day": "2026-10-18",
@@ -32866,7 +32546,7 @@
     "article_count": 6,
     "event_count": 4,
     "publisher_count": 6,
-    "avg_relevance": 0.6329,
+    "avg_relevance": 0.6332,
     "max_relevance": 0.7449
   },
   {
@@ -32886,8 +32566,8 @@
     "article_count": 11,
     "event_count": 8,
     "publisher_count": 9,
-    "avg_relevance": 0.4968,
-    "max_relevance": 0.7305
+    "avg_relevance": 0.4976,
+    "max_relevance": 0.74
   },
   {
     "day": "2026-10-18",
@@ -32906,7 +32586,7 @@
     "article_count": 9,
     "event_count": 7,
     "publisher_count": 9,
-    "avg_relevance": 0.6025,
+    "avg_relevance": 0.6026,
     "max_relevance": 0.7449
   },
   {
@@ -32926,7 +32606,7 @@
     "article_count": 11,
     "event_count": 7,
     "publisher_count": 11,
-    "avg_relevance": 0.6157,
+    "avg_relevance": 0.6164,
     "max_relevance": 0.71
   },
   {
@@ -32956,7 +32636,7 @@
     "article_count": 9,
     "event_count": 3,
     "publisher_count": 9,
-    "avg_relevance": 0.578,
+    "avg_relevance": 0.5789,
     "max_relevance": 0.71
   },
   {
@@ -32966,7 +32646,7 @@
     "article_count": 14,
     "event_count": 7,
     "publisher_count": 13,
-    "avg_relevance": 0.6081,
+    "avg_relevance": 0.6086,
     "max_relevance": 0.71
   },
   {
@@ -32976,7 +32656,7 @@
     "article_count": 15,
     "event_count": 7,
     "publisher_count": 14,
-    "avg_relevance": 0.6058,
+    "avg_relevance": 0.6063,
     "max_relevance": 0.71
   },
   {
@@ -32986,7 +32666,7 @@
     "article_count": 15,
     "event_count": 7,
     "publisher_count": 14,
-    "avg_relevance": 0.6058,
+    "avg_relevance": 0.6063,
     "max_relevance": 0.71
   },
   {
@@ -32996,8 +32676,8 @@
     "article_count": 8,
     "event_count": 4,
     "publisher_count": 7,
-    "avg_relevance": 0.5835,
-    "max_relevance": 0.6261
+    "avg_relevance": 0.5845,
+    "max_relevance": 0.6339
   },
   {
     "day": "2026-10-19",
@@ -33046,8 +32726,8 @@
     "article_count": 7,
     "event_count": 4,
     "publisher_count": 6,
-    "avg_relevance": 0.584,
-    "max_relevance": 0.6261
+    "avg_relevance": 0.5852,
+    "max_relevance": 0.6339
   },
   {
     "day": "2026-10-19",
@@ -33066,7 +32746,7 @@
     "article_count": 9,
     "event_count": 3,
     "publisher_count": 9,
-    "avg_relevance": 0.578,
+    "avg_relevance": 0.5789,
     "max_relevance": 0.71
   },
   {
@@ -33116,7 +32796,7 @@
     "article_count": 10,
     "event_count": 6,
     "publisher_count": 10,
-    "avg_relevance": 0.6202,
+    "avg_relevance": 0.621,
     "max_relevance": 0.71
   },
   {
@@ -33754,20 +33434,20 @@
     "kind": "indicator",
     "key": "bank_ai",
     "article_count": 9,
-    "event_count": 7,
+    "event_count": 8,
     "publisher_count": 9,
-    "avg_relevance": 0.5759,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5751,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-23",
     "kind": "indicator",
     "key": "banking_stress",
     "article_count": 12,
-    "event_count": 10,
+    "event_count": 11,
     "publisher_count": 12,
-    "avg_relevance": 0.5917,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5911,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-23",
@@ -33794,40 +33474,40 @@
     "kind": "indicator",
     "key": "europe",
     "article_count": 14,
-    "event_count": 7,
+    "event_count": 8,
     "publisher_count": 14,
-    "avg_relevance": 0.5898,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5892,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-23",
     "kind": "indicator",
     "key": "funding_market",
     "article_count": 21,
-    "event_count": 11,
+    "event_count": 12,
     "publisher_count": 20,
-    "avg_relevance": 0.5933,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5929,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-23",
     "kind": "indicator",
     "key": "hy_credit",
     "article_count": 14,
-    "event_count": 12,
+    "event_count": 13,
     "publisher_count": 14,
-    "avg_relevance": 0.569,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5685,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-23",
     "kind": "indicator",
     "key": "ig_credit",
     "article_count": 14,
-    "event_count": 12,
+    "event_count": 13,
     "publisher_count": 14,
-    "avg_relevance": 0.569,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5685,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-23",
@@ -33874,10 +33554,10 @@
     "kind": "topic",
     "key": "banking",
     "article_count": 6,
-    "event_count": 5,
+    "event_count": 6,
     "publisher_count": 6,
-    "avg_relevance": 0.5722,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5709,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-23",
@@ -33904,10 +33584,10 @@
     "kind": "topic",
     "key": "europe_sovereign",
     "article_count": 14,
-    "event_count": 7,
+    "event_count": 8,
     "publisher_count": 14,
-    "avg_relevance": 0.5898,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5892,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-23",
@@ -33954,10 +33634,10 @@
     "kind": "topic",
     "key": "systemic_crisis",
     "article_count": 9,
-    "event_count": 7,
+    "event_count": 8,
     "publisher_count": 9,
-    "avg_relevance": 0.6147,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.6138,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-24",
@@ -33994,7 +33674,7 @@
     "kind": "indicator",
     "key": "energy",
     "article_count": 14,
-    "event_count": 10,
+    "event_count": 11,
     "publisher_count": 13,
     "avg_relevance": 0.5713,
     "max_relevance": 0.6763
@@ -34014,7 +33694,7 @@
     "kind": "indicator",
     "key": "funding_market",
     "article_count": 10,
-    "event_count": 8,
+    "event_count": 9,
     "publisher_count": 9,
     "avg_relevance": 0.5954,
     "max_relevance": 0.7528
@@ -34064,7 +33744,7 @@
     "kind": "indicator",
     "key": "rates_liquidity",
     "article_count": 8,
-    "event_count": 7,
+    "event_count": 8,
     "publisher_count": 7,
     "avg_relevance": 0.5666,
     "max_relevance": 0.6509
@@ -34104,7 +33784,7 @@
     "kind": "topic",
     "key": "energy_shock",
     "article_count": 12,
-    "event_count": 8,
+    "event_count": 9,
     "publisher_count": 12,
     "avg_relevance": 0.5744,
     "max_relevance": 0.6763
@@ -34124,7 +33804,7 @@
     "kind": "topic",
     "key": "funding_liquidity",
     "article_count": 6,
-    "event_count": 5,
+    "event_count": 6,
     "publisher_count": 5,
     "avg_relevance": 0.5736,
     "max_relevance": 0.6509
@@ -34144,7 +33824,7 @@
     "kind": "topic",
     "key": "inflation_rates",
     "article_count": 7,
-    "event_count": 6,
+    "event_count": 7,
     "publisher_count": 6,
     "avg_relevance": 0.5647,
     "max_relevance": 0.6509
@@ -34386,7 +34066,7 @@
     "article_count": 13,
     "event_count": 10,
     "publisher_count": 12,
-    "avg_relevance": 0.5459,
+    "avg_relevance": 0.5483,
     "max_relevance": 0.6799
   },
   {
@@ -34396,7 +34076,7 @@
     "article_count": 25,
     "event_count": 13,
     "publisher_count": 21,
-    "avg_relevance": 0.5841,
+    "avg_relevance": 0.5853,
     "max_relevance": 0.7251
   },
   {
@@ -34406,7 +34086,7 @@
     "article_count": 11,
     "event_count": 8,
     "publisher_count": 10,
-    "avg_relevance": 0.5467,
+    "avg_relevance": 0.5496,
     "max_relevance": 0.6799
   },
   {
@@ -34416,7 +34096,7 @@
     "article_count": 32,
     "event_count": 15,
     "publisher_count": 30,
-    "avg_relevance": 0.57,
+    "avg_relevance": 0.5699,
     "max_relevance": 0.7251
   },
   {
@@ -34436,7 +34116,7 @@
     "article_count": 38,
     "event_count": 19,
     "publisher_count": 31,
-    "avg_relevance": 0.5664,
+    "avg_relevance": 0.5671,
     "max_relevance": 0.7251
   },
   {
@@ -34446,7 +34126,7 @@
     "article_count": 29,
     "event_count": 15,
     "publisher_count": 24,
-    "avg_relevance": 0.5739,
+    "avg_relevance": 0.5749,
     "max_relevance": 0.7251
   },
   {
@@ -34456,7 +34136,7 @@
     "article_count": 29,
     "event_count": 15,
     "publisher_count": 24,
-    "avg_relevance": 0.5739,
+    "avg_relevance": 0.5749,
     "max_relevance": 0.7251
   },
   {
@@ -34466,7 +34146,7 @@
     "article_count": 14,
     "event_count": 11,
     "publisher_count": 14,
-    "avg_relevance": 0.5181,
+    "avg_relevance": 0.5204,
     "max_relevance": 0.645
   },
   {
@@ -34476,7 +34156,7 @@
     "article_count": 21,
     "event_count": 16,
     "publisher_count": 19,
-    "avg_relevance": 0.5262,
+    "avg_relevance": 0.5277,
     "max_relevance": 0.6799
   },
   {
@@ -34486,7 +34166,7 @@
     "article_count": 27,
     "event_count": 13,
     "publisher_count": 24,
-    "avg_relevance": 0.5811,
+    "avg_relevance": 0.581,
     "max_relevance": 0.7251
   },
   {
@@ -34496,7 +34176,7 @@
     "article_count": 11,
     "event_count": 8,
     "publisher_count": 10,
-    "avg_relevance": 0.5467,
+    "avg_relevance": 0.5496,
     "max_relevance": 0.6799
   },
   {
@@ -34526,7 +34206,7 @@
     "article_count": 30,
     "event_count": 13,
     "publisher_count": 28,
-    "avg_relevance": 0.575,
+    "avg_relevance": 0.5749,
     "max_relevance": 0.7251
   },
   {
@@ -34546,7 +34226,7 @@
     "article_count": 23,
     "event_count": 11,
     "publisher_count": 20,
-    "avg_relevance": 0.5812,
+    "avg_relevance": 0.5811,
     "max_relevance": 0.7251
   },
   {
@@ -34556,7 +34236,7 @@
     "article_count": 23,
     "event_count": 16,
     "publisher_count": 23,
-    "avg_relevance": 0.4711,
+    "avg_relevance": 0.471,
     "max_relevance": 0.58
   },
   {
@@ -34576,7 +34256,7 @@
     "article_count": 14,
     "event_count": 11,
     "publisher_count": 14,
-    "avg_relevance": 0.5181,
+    "avg_relevance": 0.5204,
     "max_relevance": 0.645
   },
   {
@@ -34586,7 +34266,7 @@
     "article_count": 24,
     "event_count": 12,
     "publisher_count": 20,
-    "avg_relevance": 0.5842,
+    "avg_relevance": 0.5855,
     "max_relevance": 0.7251
   },
   {
@@ -35226,8 +34906,8 @@
     "article_count": 8,
     "event_count": 7,
     "publisher_count": 8,
-    "avg_relevance": 0.5406,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5396,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-30",
@@ -35236,8 +34916,8 @@
     "article_count": 7,
     "event_count": 7,
     "publisher_count": 7,
-    "avg_relevance": 0.5744,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5733,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-30",
@@ -35254,10 +34934,10 @@
     "kind": "indicator",
     "key": "energy",
     "article_count": 33,
-    "event_count": 18,
+    "event_count": 19,
     "publisher_count": 29,
-    "avg_relevance": 0.5424,
-    "max_relevance": 0.6628
+    "avg_relevance": 0.544,
+    "max_relevance": 0.7103
   },
   {
     "day": "2026-10-30",
@@ -35266,18 +34946,18 @@
     "article_count": 23,
     "event_count": 10,
     "publisher_count": 22,
-    "avg_relevance": 0.5129,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5126,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-30",
     "kind": "indicator",
     "key": "funding_market",
-    "article_count": 25,
-    "event_count": 17,
+    "article_count": 26,
+    "event_count": 18,
     "publisher_count": 23,
-    "avg_relevance": 0.5622,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5678,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-30",
@@ -35286,8 +34966,8 @@
     "article_count": 8,
     "event_count": 8,
     "publisher_count": 8,
-    "avg_relevance": 0.5809,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.58,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-30",
@@ -35296,38 +34976,38 @@
     "article_count": 8,
     "event_count": 8,
     "publisher_count": 8,
-    "avg_relevance": 0.5809,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.58,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-30",
     "kind": "indicator",
     "key": "leveraged_credit",
-    "article_count": 8,
-    "event_count": 7,
-    "publisher_count": 8,
-    "avg_relevance": 0.5443,
-    "max_relevance": 0.6628
+    "article_count": 7,
+    "event_count": 6,
+    "publisher_count": 7,
+    "avg_relevance": 0.5273,
+    "max_relevance": 0.6248
   },
   {
     "day": "2026-10-30",
     "kind": "indicator",
     "key": "private_credit",
-    "article_count": 11,
-    "event_count": 10,
-    "publisher_count": 11,
-    "avg_relevance": 0.5247,
-    "max_relevance": 0.6628
+    "article_count": 10,
+    "event_count": 9,
+    "publisher_count": 10,
+    "avg_relevance": 0.5108,
+    "max_relevance": 0.6248
   },
   {
     "day": "2026-10-30",
     "kind": "indicator",
     "key": "rates_liquidity",
     "article_count": 25,
-    "event_count": 15,
+    "event_count": 16,
     "publisher_count": 23,
-    "avg_relevance": 0.5565,
-    "max_relevance": 0.6628
+    "avg_relevance": 0.5586,
+    "max_relevance": 0.7103
   },
   {
     "day": "2026-10-30",
@@ -35346,8 +35026,8 @@
     "article_count": 2,
     "event_count": 2,
     "publisher_count": 2,
-    "avg_relevance": 0.6035,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5996,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-30",
@@ -35364,10 +35044,10 @@
     "kind": "topic",
     "key": "energy_shock",
     "article_count": 30,
-    "event_count": 15,
+    "event_count": 16,
     "publisher_count": 26,
-    "avg_relevance": 0.5473,
-    "max_relevance": 0.6628
+    "avg_relevance": 0.549,
+    "max_relevance": 0.7103
   },
   {
     "day": "2026-10-30",
@@ -35376,18 +35056,18 @@
     "article_count": 23,
     "event_count": 10,
     "publisher_count": 22,
-    "avg_relevance": 0.5129,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5126,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-30",
     "kind": "topic",
     "key": "funding_liquidity",
-    "article_count": 21,
-    "event_count": 14,
-    "publisher_count": 20,
-    "avg_relevance": 0.5551,
-    "max_relevance": 0.636
+    "article_count": 22,
+    "event_count": 15,
+    "publisher_count": 21,
+    "avg_relevance": 0.5623,
+    "max_relevance": 0.7103
   },
   {
     "day": "2026-10-30",
@@ -35404,20 +35084,20 @@
     "kind": "topic",
     "key": "inflation_rates",
     "article_count": 16,
-    "event_count": 9,
+    "event_count": 10,
     "publisher_count": 14,
-    "avg_relevance": 0.553,
-    "max_relevance": 0.6628
+    "avg_relevance": 0.5562,
+    "max_relevance": 0.7103
   },
   {
     "day": "2026-10-30",
     "kind": "topic",
     "key": "private_credit",
-    "article_count": 8,
-    "event_count": 7,
-    "publisher_count": 8,
-    "avg_relevance": 0.5443,
-    "max_relevance": 0.6628
+    "article_count": 7,
+    "event_count": 6,
+    "publisher_count": 7,
+    "avg_relevance": 0.5273,
+    "max_relevance": 0.6248
   },
   {
     "day": "2026-10-30",
@@ -35426,8 +35106,8 @@
     "article_count": 6,
     "event_count": 6,
     "publisher_count": 6,
-    "avg_relevance": 0.5931,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5918,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-10-31",
@@ -36053,20 +35733,20 @@
     "day": "2026-11-03",
     "kind": "indicator",
     "key": "energy",
-    "article_count": 32,
+    "article_count": 33,
     "event_count": 21,
-    "publisher_count": 27,
-    "avg_relevance": 0.5431,
+    "publisher_count": 28,
+    "avg_relevance": 0.5441,
     "max_relevance": 0.6326
   },
   {
     "day": "2026-11-03",
     "kind": "indicator",
     "key": "europe",
-    "article_count": 5,
+    "article_count": 6,
     "event_count": 4,
-    "publisher_count": 5,
-    "avg_relevance": 0.5402,
+    "publisher_count": 6,
+    "avg_relevance": 0.5468,
     "max_relevance": 0.58
   },
   {
@@ -36076,7 +35756,7 @@
     "article_count": 20,
     "event_count": 12,
     "publisher_count": 18,
-    "avg_relevance": 0.5678,
+    "avg_relevance": 0.5677,
     "max_relevance": 0.6326
   },
   {
@@ -36126,7 +35806,7 @@
     "article_count": 17,
     "event_count": 12,
     "publisher_count": 15,
-    "avg_relevance": 0.5562,
+    "avg_relevance": 0.5561,
     "max_relevance": 0.6326
   },
   {
@@ -36163,20 +35843,20 @@
     "day": "2026-11-03",
     "kind": "topic",
     "key": "energy_shock",
-    "article_count": 28,
+    "article_count": 29,
     "event_count": 17,
-    "publisher_count": 23,
-    "avg_relevance": 0.5429,
+    "publisher_count": 24,
+    "avg_relevance": 0.5441,
     "max_relevance": 0.627
   },
   {
     "day": "2026-11-03",
     "kind": "topic",
     "key": "europe_sovereign",
-    "article_count": 5,
+    "article_count": 6,
     "event_count": 4,
-    "publisher_count": 5,
-    "avg_relevance": 0.5402,
+    "publisher_count": 6,
+    "avg_relevance": 0.5468,
     "max_relevance": 0.58
   },
   {
@@ -36186,17 +35866,17 @@
     "article_count": 14,
     "event_count": 9,
     "publisher_count": 12,
-    "avg_relevance": 0.5631,
+    "avg_relevance": 0.5629,
     "max_relevance": 0.627
   },
   {
     "day": "2026-11-03",
     "kind": "topic",
     "key": "geopolitical_hybrid",
-    "article_count": 10,
+    "article_count": 11,
     "event_count": 7,
-    "publisher_count": 9,
-    "avg_relevance": 0.4868,
+    "publisher_count": 10,
+    "avg_relevance": 0.4953,
     "max_relevance": 0.58
   },
   {
@@ -36206,7 +35886,7 @@
     "article_count": 13,
     "event_count": 10,
     "publisher_count": 11,
-    "avg_relevance": 0.5511,
+    "avg_relevance": 0.5509,
     "max_relevance": 0.6326
   },
   {
@@ -36474,7 +36154,7 @@
     "kind": "indicator",
     "key": "energy",
     "article_count": 30,
-    "event_count": 21,
+    "event_count": 20,
     "publisher_count": 23,
     "avg_relevance": 0.5482,
     "max_relevance": 0.6793
@@ -36484,7 +36164,7 @@
     "kind": "indicator",
     "key": "europe",
     "article_count": 11,
-    "event_count": 10,
+    "event_count": 9,
     "publisher_count": 10,
     "avg_relevance": 0.5457,
     "max_relevance": 0.6636
@@ -36584,7 +36264,7 @@
     "kind": "topic",
     "key": "energy_shock",
     "article_count": 22,
-    "event_count": 14,
+    "event_count": 13,
     "publisher_count": 17,
     "avg_relevance": 0.5535,
     "max_relevance": 0.6793
@@ -36594,7 +36274,7 @@
     "kind": "topic",
     "key": "europe_sovereign",
     "article_count": 11,
-    "event_count": 10,
+    "event_count": 9,
     "publisher_count": 10,
     "avg_relevance": 0.5457,
     "max_relevance": 0.6636
@@ -36614,7 +36294,7 @@
     "kind": "topic",
     "key": "geopolitical_hybrid",
     "article_count": 13,
-    "event_count": 11,
+    "event_count": 10,
     "publisher_count": 13,
     "avg_relevance": 0.5085,
     "max_relevance": 0.6363
@@ -36654,9 +36334,9 @@
     "kind": "indicator",
     "key": "bank_ai",
     "article_count": 26,
-    "event_count": 12,
+    "event_count": 13,
     "publisher_count": 13,
-    "avg_relevance": 0.595,
+    "avg_relevance": 0.5947,
     "max_relevance": 0.7528
   },
   {
@@ -36666,7 +36346,7 @@
     "article_count": 17,
     "event_count": 12,
     "publisher_count": 14,
-    "avg_relevance": 0.5873,
+    "avg_relevance": 0.5869,
     "max_relevance": 0.7528
   },
   {
@@ -36684,29 +36364,29 @@
     "kind": "indicator",
     "key": "energy",
     "article_count": 16,
-    "event_count": 10,
+    "event_count": 9,
     "publisher_count": 15,
-    "avg_relevance": 0.5823,
-    "max_relevance": 0.7103
+    "avg_relevance": 0.5794,
+    "max_relevance": 0.6628
   },
   {
     "day": "2026-11-06",
     "kind": "indicator",
     "key": "europe",
     "article_count": 24,
-    "event_count": 11,
+    "event_count": 12,
     "publisher_count": 20,
-    "avg_relevance": 0.5836,
+    "avg_relevance": 0.5833,
     "max_relevance": 0.7528
   },
   {
     "day": "2026-11-06",
     "kind": "indicator",
     "key": "funding_market",
-    "article_count": 19,
-    "event_count": 13,
+    "article_count": 18,
+    "event_count": 12,
     "publisher_count": 16,
-    "avg_relevance": 0.6057,
+    "avg_relevance": 0.5995,
     "max_relevance": 0.7528
   },
   {
@@ -36716,7 +36396,7 @@
     "article_count": 16,
     "event_count": 11,
     "publisher_count": 14,
-    "avg_relevance": 0.6034,
+    "avg_relevance": 0.6029,
     "max_relevance": 0.7528
   },
   {
@@ -36726,27 +36406,27 @@
     "article_count": 16,
     "event_count": 11,
     "publisher_count": 14,
-    "avg_relevance": 0.6034,
+    "avg_relevance": 0.6029,
     "max_relevance": 0.7528
   },
   {
     "day": "2026-11-06",
     "kind": "indicator",
     "key": "leveraged_credit",
-    "article_count": 21,
-    "event_count": 13,
-    "publisher_count": 12,
-    "avg_relevance": 0.582,
+    "article_count": 22,
+    "event_count": 14,
+    "publisher_count": 13,
+    "avg_relevance": 0.5857,
     "max_relevance": 0.7402
   },
   {
     "day": "2026-11-06",
     "kind": "indicator",
     "key": "private_credit",
-    "article_count": 23,
-    "event_count": 11,
-    "publisher_count": 11,
-    "avg_relevance": 0.5838,
+    "article_count": 24,
+    "event_count": 12,
+    "publisher_count": 12,
+    "avg_relevance": 0.5871,
     "max_relevance": 0.7402
   },
   {
@@ -36754,9 +36434,9 @@
     "kind": "indicator",
     "key": "rates_liquidity",
     "article_count": 14,
-    "event_count": 9,
+    "event_count": 8,
     "publisher_count": 12,
-    "avg_relevance": 0.5966,
+    "avg_relevance": 0.5932,
     "max_relevance": 0.7333
   },
   {
@@ -36774,9 +36454,9 @@
     "kind": "topic",
     "key": "banking",
     "article_count": 11,
-    "event_count": 7,
+    "event_count": 8,
     "publisher_count": 9,
-    "avg_relevance": 0.597,
+    "avg_relevance": 0.5963,
     "max_relevance": 0.7528
   },
   {
@@ -36794,29 +36474,29 @@
     "kind": "topic",
     "key": "energy_shock",
     "article_count": 10,
-    "event_count": 5,
+    "event_count": 4,
     "publisher_count": 9,
-    "avg_relevance": 0.581,
-    "max_relevance": 0.7103
+    "avg_relevance": 0.5763,
+    "max_relevance": 0.6628
   },
   {
     "day": "2026-11-06",
     "kind": "topic",
     "key": "europe_sovereign",
     "article_count": 24,
-    "event_count": 11,
+    "event_count": 12,
     "publisher_count": 20,
-    "avg_relevance": 0.5836,
+    "avg_relevance": 0.5833,
     "max_relevance": 0.7528
   },
   {
     "day": "2026-11-06",
     "kind": "topic",
     "key": "funding_liquidity",
-    "article_count": 12,
-    "event_count": 8,
-    "publisher_count": 10,
-    "avg_relevance": 0.5992,
+    "article_count": 11,
+    "event_count": 7,
+    "publisher_count": 9,
+    "avg_relevance": 0.5891,
     "max_relevance": 0.7333
   },
   {
@@ -36834,19 +36514,19 @@
     "kind": "topic",
     "key": "inflation_rates",
     "article_count": 8,
-    "event_count": 7,
+    "event_count": 6,
     "publisher_count": 8,
-    "avg_relevance": 0.6039,
-    "max_relevance": 0.7103
+    "avg_relevance": 0.598,
+    "max_relevance": 0.6628
   },
   {
     "day": "2026-11-06",
     "kind": "topic",
     "key": "private_credit",
-    "article_count": 17,
-    "event_count": 10,
-    "publisher_count": 9,
-    "avg_relevance": 0.5873,
+    "article_count": 18,
+    "event_count": 11,
+    "publisher_count": 10,
+    "avg_relevance": 0.5915,
     "max_relevance": 0.7402
   },
   {
@@ -36856,7 +36536,7 @@
     "article_count": 10,
     "event_count": 8,
     "publisher_count": 10,
-    "avg_relevance": 0.6075,
+    "avg_relevance": 0.6068,
     "max_relevance": 0.7528
   },
   {
@@ -37284,7 +36964,7 @@
     "kind": "indicator",
     "key": "banking_stress",
     "article_count": 21,
-    "event_count": 13,
+    "event_count": 14,
     "publisher_count": 20,
     "avg_relevance": 0.5528,
     "max_relevance": 0.6991
@@ -37324,7 +37004,7 @@
     "kind": "indicator",
     "key": "funding_market",
     "article_count": 27,
-    "event_count": 16,
+    "event_count": 17,
     "publisher_count": 24,
     "avg_relevance": 0.5686,
     "max_relevance": 0.6991
@@ -37334,7 +37014,7 @@
     "kind": "indicator",
     "key": "hy_credit",
     "article_count": 22,
-    "event_count": 12,
+    "event_count": 13,
     "publisher_count": 20,
     "avg_relevance": 0.5646,
     "max_relevance": 0.6991
@@ -37344,7 +37024,7 @@
     "kind": "indicator",
     "key": "ig_credit",
     "article_count": 22,
-    "event_count": 12,
+    "event_count": 13,
     "publisher_count": 20,
     "avg_relevance": 0.5646,
     "max_relevance": 0.6991
@@ -37374,7 +37054,7 @@
     "kind": "indicator",
     "key": "rates_liquidity",
     "article_count": 19,
-    "event_count": 12,
+    "event_count": 13,
     "publisher_count": 16,
     "avg_relevance": 0.5639,
     "max_relevance": 0.6904
@@ -37434,7 +37114,7 @@
     "kind": "topic",
     "key": "funding_liquidity",
     "article_count": 14,
-    "event_count": 9,
+    "event_count": 10,
     "publisher_count": 13,
     "avg_relevance": 0.551,
     "max_relevance": 0.6545
@@ -37474,7 +37154,7 @@
     "kind": "topic",
     "key": "systemic_crisis",
     "article_count": 16,
-    "event_count": 9,
+    "event_count": 10,
     "publisher_count": 15,
     "avg_relevance": 0.5736,
     "max_relevance": 0.6991
@@ -38116,7 +37796,7 @@
     "article_count": 9,
     "event_count": 7,
     "publisher_count": 9,
-    "avg_relevance": 0.5764,
+    "avg_relevance": 0.5762,
     "max_relevance": 0.6814
   },
   {
@@ -38126,7 +37806,7 @@
     "article_count": 14,
     "event_count": 10,
     "publisher_count": 13,
-    "avg_relevance": 0.563,
+    "avg_relevance": 0.5628,
     "max_relevance": 0.6814
   },
   {
@@ -38136,7 +37816,7 @@
     "article_count": 6,
     "event_count": 4,
     "publisher_count": 6,
-    "avg_relevance": 0.5903,
+    "avg_relevance": 0.5899,
     "max_relevance": 0.6814
   },
   {
@@ -38144,10 +37824,10 @@
     "kind": "indicator",
     "key": "energy",
     "article_count": 45,
-    "event_count": 26,
+    "event_count": 25,
     "publisher_count": 31,
-    "avg_relevance": 0.5292,
-    "max_relevance": 0.7103
+    "avg_relevance": 0.5281,
+    "max_relevance": 0.6924
   },
   {
     "day": "2026-11-13",
@@ -38163,11 +37843,11 @@
     "day": "2026-11-13",
     "kind": "indicator",
     "key": "funding_market",
-    "article_count": 33,
-    "event_count": 23,
-    "publisher_count": 28,
-    "avg_relevance": 0.5429,
-    "max_relevance": 0.7103
+    "article_count": 32,
+    "event_count": 22,
+    "publisher_count": 27,
+    "avg_relevance": 0.5376,
+    "max_relevance": 0.6814
   },
   {
     "day": "2026-11-13",
@@ -38176,7 +37856,7 @@
     "article_count": 20,
     "event_count": 14,
     "publisher_count": 18,
-    "avg_relevance": 0.5597,
+    "avg_relevance": 0.5596,
     "max_relevance": 0.6814
   },
   {
@@ -38186,27 +37866,27 @@
     "article_count": 20,
     "event_count": 14,
     "publisher_count": 18,
-    "avg_relevance": 0.5597,
+    "avg_relevance": 0.5596,
     "max_relevance": 0.6814
   },
   {
     "day": "2026-11-13",
     "kind": "indicator",
     "key": "leveraged_credit",
-    "article_count": 12,
-    "event_count": 10,
-    "publisher_count": 12,
-    "avg_relevance": 0.5351,
-    "max_relevance": 0.6062
+    "article_count": 13,
+    "event_count": 11,
+    "publisher_count": 13,
+    "avg_relevance": 0.5449,
+    "max_relevance": 0.6628
   },
   {
     "day": "2026-11-13",
     "kind": "indicator",
     "key": "private_credit",
-    "article_count": 11,
-    "event_count": 8,
-    "publisher_count": 10,
-    "avg_relevance": 0.569,
+    "article_count": 12,
+    "event_count": 9,
+    "publisher_count": 11,
+    "avg_relevance": 0.5766,
     "max_relevance": 0.6814
   },
   {
@@ -38214,10 +37894,10 @@
     "kind": "indicator",
     "key": "rates_liquidity",
     "article_count": 29,
-    "event_count": 20,
+    "event_count": 19,
     "publisher_count": 25,
-    "avg_relevance": 0.539,
-    "max_relevance": 0.7103
+    "avg_relevance": 0.5374,
+    "max_relevance": 0.6628
   },
   {
     "day": "2026-11-13",
@@ -38226,7 +37906,7 @@
     "article_count": 6,
     "event_count": 4,
     "publisher_count": 6,
-    "avg_relevance": 0.5903,
+    "avg_relevance": 0.5899,
     "max_relevance": 0.6814
   },
   {
@@ -38254,10 +37934,10 @@
     "kind": "topic",
     "key": "energy_shock",
     "article_count": 34,
-    "event_count": 17,
+    "event_count": 16,
     "publisher_count": 21,
-    "avg_relevance": 0.5311,
-    "max_relevance": 0.7103
+    "avg_relevance": 0.5296,
+    "max_relevance": 0.6924
   },
   {
     "day": "2026-11-13",
@@ -38273,11 +37953,11 @@
     "day": "2026-11-13",
     "kind": "topic",
     "key": "funding_liquidity",
-    "article_count": 26,
-    "event_count": 17,
-    "publisher_count": 22,
-    "avg_relevance": 0.5341,
-    "max_relevance": 0.7103
+    "article_count": 25,
+    "event_count": 16,
+    "publisher_count": 21,
+    "avg_relevance": 0.5271,
+    "max_relevance": 0.6413
   },
   {
     "day": "2026-11-13",
@@ -38294,20 +37974,20 @@
     "kind": "topic",
     "key": "inflation_rates",
     "article_count": 22,
-    "event_count": 17,
+    "event_count": 16,
     "publisher_count": 20,
-    "avg_relevance": 0.5333,
-    "max_relevance": 0.7103
+    "avg_relevance": 0.5311,
+    "max_relevance": 0.6628
   },
   {
     "day": "2026-11-13",
     "kind": "topic",
     "key": "private_credit",
-    "article_count": 7,
-    "event_count": 6,
-    "publisher_count": 7,
-    "avg_relevance": 0.5576,
-    "max_relevance": 0.6062
+    "article_count": 8,
+    "event_count": 7,
+    "publisher_count": 8,
+    "avg_relevance": 0.5707,
+    "max_relevance": 0.6628
   },
   {
     "day": "2026-11-13",
@@ -38316,7 +37996,7 @@
     "article_count": 13,
     "event_count": 9,
     "publisher_count": 12,
-    "avg_relevance": 0.5633,
+    "avg_relevance": 0.5632,
     "max_relevance": 0.6814
   },
   {
@@ -39546,8 +39226,8 @@
     "article_count": 16,
     "event_count": 10,
     "publisher_count": 15,
-    "avg_relevance": 0.5729,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.5734,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-11-20",
@@ -39556,8 +39236,8 @@
     "article_count": 23,
     "event_count": 15,
     "publisher_count": 21,
-    "avg_relevance": 0.5957,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.596,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-11-20",
@@ -39574,30 +39254,30 @@
     "kind": "indicator",
     "key": "energy",
     "article_count": 46,
-    "event_count": 21,
+    "event_count": 22,
     "publisher_count": 40,
-    "avg_relevance": 0.5559,
-    "max_relevance": 0.6729
+    "avg_relevance": 0.5569,
+    "max_relevance": 0.7103
   },
   {
     "day": "2026-11-20",
     "kind": "indicator",
     "key": "europe",
     "article_count": 17,
-    "event_count": 7,
+    "event_count": 6,
     "publisher_count": 16,
-    "avg_relevance": 0.5527,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.5531,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-11-20",
     "kind": "indicator",
     "key": "funding_market",
-    "article_count": 39,
-    "event_count": 22,
+    "article_count": 40,
+    "event_count": 23,
     "publisher_count": 35,
-    "avg_relevance": 0.585,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.5883,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-11-20",
@@ -39606,8 +39286,8 @@
     "article_count": 20,
     "event_count": 14,
     "publisher_count": 19,
-    "avg_relevance": 0.6085,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.6089,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-11-20",
@@ -39616,27 +39296,27 @@
     "article_count": 20,
     "event_count": 14,
     "publisher_count": 19,
-    "avg_relevance": 0.6085,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.6089,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-11-20",
     "kind": "indicator",
     "key": "leveraged_credit",
-    "article_count": 13,
-    "event_count": 10,
-    "publisher_count": 13,
-    "avg_relevance": 0.5568,
+    "article_count": 12,
+    "event_count": 9,
+    "publisher_count": 12,
+    "avg_relevance": 0.5479,
     "max_relevance": 0.7074
   },
   {
     "day": "2026-11-20",
     "kind": "indicator",
     "key": "private_credit",
-    "article_count": 16,
-    "event_count": 11,
-    "publisher_count": 16,
-    "avg_relevance": 0.5622,
+    "article_count": 15,
+    "event_count": 10,
+    "publisher_count": 15,
+    "avg_relevance": 0.5555,
     "max_relevance": 0.7074
   },
   {
@@ -39644,10 +39324,10 @@
     "kind": "indicator",
     "key": "rates_liquidity",
     "article_count": 31,
-    "event_count": 20,
+    "event_count": 21,
     "publisher_count": 27,
-    "avg_relevance": 0.5689,
-    "max_relevance": 0.6729
+    "avg_relevance": 0.5704,
+    "max_relevance": 0.7103
   },
   {
     "day": "2026-11-20",
@@ -39666,8 +39346,8 @@
     "article_count": 13,
     "event_count": 9,
     "publisher_count": 12,
-    "avg_relevance": 0.5746,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.5752,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-11-20",
@@ -39684,30 +39364,30 @@
     "kind": "topic",
     "key": "energy_shock",
     "article_count": 36,
-    "event_count": 14,
+    "event_count": 15,
     "publisher_count": 31,
-    "avg_relevance": 0.5626,
-    "max_relevance": 0.6729
+    "avg_relevance": 0.5639,
+    "max_relevance": 0.7103
   },
   {
     "day": "2026-11-20",
     "kind": "topic",
     "key": "europe_sovereign",
     "article_count": 17,
-    "event_count": 7,
+    "event_count": 6,
     "publisher_count": 16,
-    "avg_relevance": 0.5527,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.5531,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-11-20",
     "kind": "topic",
     "key": "funding_liquidity",
-    "article_count": 25,
-    "event_count": 17,
-    "publisher_count": 22,
-    "avg_relevance": 0.5663,
-    "max_relevance": 0.6729
+    "article_count": 26,
+    "event_count": 18,
+    "publisher_count": 23,
+    "avg_relevance": 0.5718,
+    "max_relevance": 0.7103
   },
   {
     "day": "2026-11-20",
@@ -39724,19 +39404,19 @@
     "kind": "topic",
     "key": "inflation_rates",
     "article_count": 22,
-    "event_count": 14,
+    "event_count": 15,
     "publisher_count": 20,
-    "avg_relevance": 0.5608,
-    "max_relevance": 0.6729
+    "avg_relevance": 0.563,
+    "max_relevance": 0.7103
   },
   {
     "day": "2026-11-20",
     "kind": "topic",
     "key": "private_credit",
-    "article_count": 13,
-    "event_count": 10,
-    "publisher_count": 13,
-    "avg_relevance": 0.5568,
+    "article_count": 12,
+    "event_count": 9,
+    "publisher_count": 12,
+    "avg_relevance": 0.5479,
     "max_relevance": 0.7074
   },
   {
@@ -39746,8 +39426,8 @@
     "article_count": 18,
     "event_count": 12,
     "publisher_count": 17,
-    "avg_relevance": 0.6185,
-    "max_relevance": 0.7366
+    "avg_relevance": 0.6189,
+    "max_relevance": 0.7445
   },
   {
     "day": "2026-11-21",
@@ -40166,7 +39846,7 @@
     "article_count": 31,
     "event_count": 14,
     "publisher_count": 26,
-    "avg_relevance": 0.5486,
+    "avg_relevance": 0.5487,
     "max_relevance": 0.6862
   },
   {
@@ -40176,7 +39856,7 @@
     "article_count": 23,
     "event_count": 12,
     "publisher_count": 20,
-    "avg_relevance": 0.5194,
+    "avg_relevance": 0.5195,
     "max_relevance": 0.6429
   },
   {
@@ -40186,7 +39866,7 @@
     "article_count": 28,
     "event_count": 15,
     "publisher_count": 26,
-    "avg_relevance": 0.5692,
+    "avg_relevance": 0.5693,
     "max_relevance": 0.6862
   },
   {
@@ -40236,7 +39916,7 @@
     "article_count": 25,
     "event_count": 14,
     "publisher_count": 23,
-    "avg_relevance": 0.5511,
+    "avg_relevance": 0.5512,
     "max_relevance": 0.6456
   },
   {
@@ -40286,7 +39966,7 @@
     "article_count": 23,
     "event_count": 12,
     "publisher_count": 20,
-    "avg_relevance": 0.5194,
+    "avg_relevance": 0.5195,
     "max_relevance": 0.6429
   },
   {
@@ -40296,7 +39976,7 @@
     "article_count": 22,
     "event_count": 12,
     "publisher_count": 20,
-    "avg_relevance": 0.5494,
+    "avg_relevance": 0.5495,
     "max_relevance": 0.6403
   },
   {
@@ -40316,7 +39996,7 @@
     "article_count": 14,
     "event_count": 7,
     "publisher_count": 13,
-    "avg_relevance": 0.5658,
+    "avg_relevance": 0.566,
     "max_relevance": 0.6456
   },
   {
@@ -40434,7 +40114,7 @@
     "kind": "indicator",
     "key": "private_credit",
     "article_count": 9,
-    "event_count": 8,
+    "event_count": 9,
     "publisher_count": 9,
     "avg_relevance": 0.5121,
     "max_relevance": 0.6129
@@ -40534,7 +40214,7 @@
     "kind": "topic",
     "key": "private_credit",
     "article_count": 9,
-    "event_count": 8,
+    "event_count": 9,
     "publisher_count": 9,
     "avg_relevance": 0.5121,
     "max_relevance": 0.6129
@@ -40794,7 +40474,7 @@
     "kind": "indicator",
     "key": "energy",
     "article_count": 40,
-    "event_count": 18,
+    "event_count": 17,
     "publisher_count": 34,
     "avg_relevance": 0.5388,
     "max_relevance": 0.6381
@@ -40814,7 +40494,7 @@
     "kind": "indicator",
     "key": "funding_market",
     "article_count": 23,
-    "event_count": 14,
+    "event_count": 13,
     "publisher_count": 19,
     "avg_relevance": 0.5735,
     "max_relevance": 0.7612
@@ -40864,7 +40544,7 @@
     "kind": "indicator",
     "key": "rates_liquidity",
     "article_count": 18,
-    "event_count": 12,
+    "event_count": 11,
     "publisher_count": 15,
     "avg_relevance": 0.5784,
     "max_relevance": 0.7612
@@ -40904,7 +40584,7 @@
     "kind": "topic",
     "key": "energy_shock",
     "article_count": 36,
-    "event_count": 15,
+    "event_count": 14,
     "publisher_count": 30,
     "avg_relevance": 0.536,
     "max_relevance": 0.6381
@@ -40924,7 +40604,7 @@
     "kind": "topic",
     "key": "funding_liquidity",
     "article_count": 17,
-    "event_count": 12,
+    "event_count": 11,
     "publisher_count": 14,
     "avg_relevance": 0.578,
     "max_relevance": 0.7612
@@ -40944,7 +40624,7 @@
     "kind": "topic",
     "key": "inflation_rates",
     "article_count": 11,
-    "event_count": 8,
+    "event_count": 7,
     "publisher_count": 9,
     "avg_relevance": 0.5891,
     "max_relevance": 0.6381
@@ -41004,7 +40684,7 @@
     "kind": "indicator",
     "key": "energy",
     "article_count": 34,
-    "event_count": 15,
+    "event_count": 14,
     "publisher_count": 27,
     "avg_relevance": 0.5472,
     "max_relevance": 0.6998
@@ -41024,7 +40704,7 @@
     "kind": "indicator",
     "key": "funding_market",
     "article_count": 34,
-    "event_count": 17,
+    "event_count": 16,
     "publisher_count": 28,
     "avg_relevance": 0.5858,
     "max_relevance": 0.7612
@@ -41074,7 +40754,7 @@
     "kind": "indicator",
     "key": "rates_liquidity",
     "article_count": 27,
-    "event_count": 12,
+    "event_count": 11,
     "publisher_count": 21,
     "avg_relevance": 0.5826,
     "max_relevance": 0.7612
@@ -41134,7 +40814,7 @@
     "kind": "topic",
     "key": "funding_liquidity",
     "article_count": 25,
-    "event_count": 12,
+    "event_count": 11,
     "publisher_count": 21,
     "avg_relevance": 0.5828,
     "max_relevance": 0.7612
@@ -41154,7 +40834,7 @@
     "kind": "topic",
     "key": "inflation_rates",
     "article_count": 13,
-    "event_count": 9,
+    "event_count": 8,
     "publisher_count": 10,
     "avg_relevance": 0.5472,
     "max_relevance": 0.6052
@@ -42454,10 +42134,10 @@
     "kind": "indicator",
     "key": "energy",
     "article_count": 23,
-    "event_count": 12,
+    "event_count": 11,
     "publisher_count": 16,
-    "avg_relevance": 0.5574,
-    "max_relevance": 0.7103
+    "avg_relevance": 0.5554,
+    "max_relevance": 0.6628
   },
   {
     "day": "2026-12-04",
@@ -42473,10 +42153,10 @@
     "day": "2026-12-04",
     "kind": "indicator",
     "key": "funding_market",
-    "article_count": 12,
-    "event_count": 10,
-    "publisher_count": 11,
-    "avg_relevance": 0.5973,
+    "article_count": 11,
+    "event_count": 9,
+    "publisher_count": 10,
+    "avg_relevance": 0.587,
     "max_relevance": 0.7212
   },
   {
@@ -42503,20 +42183,20 @@
     "day": "2026-12-04",
     "kind": "indicator",
     "key": "leveraged_credit",
-    "article_count": 6,
-    "event_count": 5,
-    "publisher_count": 6,
-    "avg_relevance": 0.5754,
+    "article_count": 7,
+    "event_count": 6,
+    "publisher_count": 7,
+    "avg_relevance": 0.5879,
     "max_relevance": 0.7212
   },
   {
     "day": "2026-12-04",
     "kind": "indicator",
     "key": "private_credit",
-    "article_count": 7,
-    "event_count": 5,
-    "publisher_count": 7,
-    "avg_relevance": 0.583,
+    "article_count": 8,
+    "event_count": 6,
+    "publisher_count": 8,
+    "avg_relevance": 0.593,
     "max_relevance": 0.7212
   },
   {
@@ -42524,10 +42204,10 @@
     "kind": "indicator",
     "key": "rates_liquidity",
     "article_count": 13,
-    "event_count": 11,
+    "event_count": 10,
     "publisher_count": 12,
-    "avg_relevance": 0.5776,
-    "max_relevance": 0.7103
+    "avg_relevance": 0.5739,
+    "max_relevance": 0.6628
   },
   {
     "day": "2026-12-04",
@@ -42564,10 +42244,10 @@
     "kind": "topic",
     "key": "energy_shock",
     "article_count": 20,
-    "event_count": 10,
+    "event_count": 9,
     "publisher_count": 14,
-    "avg_relevance": 0.5565,
-    "max_relevance": 0.7103
+    "avg_relevance": 0.5541,
+    "max_relevance": 0.6628
   },
   {
     "day": "2026-12-04",
@@ -42583,11 +42263,11 @@
     "day": "2026-12-04",
     "kind": "topic",
     "key": "funding_liquidity",
-    "article_count": 9,
-    "event_count": 8,
-    "publisher_count": 9,
-    "avg_relevance": 0.582,
-    "max_relevance": 0.7103
+    "article_count": 8,
+    "event_count": 7,
+    "publisher_count": 8,
+    "avg_relevance": 0.5659,
+    "max_relevance": 0.6573
   },
   {
     "day": "2026-12-04",
@@ -42604,19 +42284,19 @@
     "kind": "topic",
     "key": "inflation_rates",
     "article_count": 8,
-    "event_count": 6,
+    "event_count": 5,
     "publisher_count": 7,
-    "avg_relevance": 0.5988,
-    "max_relevance": 0.7103
+    "avg_relevance": 0.5929,
+    "max_relevance": 0.6628
   },
   {
     "day": "2026-12-04",
     "kind": "topic",
     "key": "private_credit",
-    "article_count": 6,
-    "event_count": 5,
-    "publisher_count": 6,
-    "avg_relevance": 0.5754,
+    "article_count": 7,
+    "event_count": 6,
+    "publisher_count": 7,
+    "avg_relevance": 0.5879,
     "max_relevance": 0.7212
   },
   {
@@ -43046,7 +42726,7 @@
     "article_count": 20,
     "event_count": 7,
     "publisher_count": 15,
-    "avg_relevance": 0.5438,
+    "avg_relevance": 0.5426,
     "max_relevance": 0.6134
   },
   {
@@ -43126,7 +42806,7 @@
     "article_count": 19,
     "event_count": 6,
     "publisher_count": 14,
-    "avg_relevance": 0.5406,
+    "avg_relevance": 0.5393,
     "max_relevance": 0.6134
   },
   {
@@ -43153,10 +42833,10 @@
     "day": "2026-12-07",
     "kind": "topic",
     "key": "geopolitical_hybrid",
-    "article_count": 5,
+    "article_count": 4,
     "event_count": 4,
-    "publisher_count": 5,
-    "avg_relevance": 0.5769,
+    "publisher_count": 4,
+    "avg_relevance": 0.5911,
     "max_relevance": 0.6025
   },
   {
@@ -43423,10 +43103,10 @@
     "day": "2026-12-09",
     "kind": "indicator",
     "key": "europe",
-    "article_count": 12,
+    "article_count": 13,
     "event_count": 5,
-    "publisher_count": 12,
-    "avg_relevance": 0.59,
+    "publisher_count": 13,
+    "avg_relevance": 0.5842,
     "max_relevance": 0.752
   },
   {
@@ -43533,10 +43213,10 @@
     "day": "2026-12-09",
     "kind": "topic",
     "key": "europe_sovereign",
-    "article_count": 12,
+    "article_count": 13,
     "event_count": 5,
-    "publisher_count": 12,
-    "avg_relevance": 0.59,
+    "publisher_count": 13,
+    "avg_relevance": 0.5842,
     "max_relevance": 0.752
   },
   {
@@ -43553,10 +43233,10 @@
     "day": "2026-12-09",
     "kind": "topic",
     "key": "geopolitical_hybrid",
-    "article_count": 11,
+    "article_count": 12,
     "event_count": 7,
-    "publisher_count": 11,
-    "avg_relevance": 0.5479,
+    "publisher_count": 12,
+    "avg_relevance": 0.5452,
     "max_relevance": 0.622
   },
   {
@@ -43596,7 +43276,7 @@
     "article_count": 14,
     "event_count": 4,
     "publisher_count": 11,
-    "avg_relevance": 0.6566,
+    "avg_relevance": 0.6565,
     "max_relevance": 0.7466
   },
   {
@@ -43616,7 +43296,7 @@
     "article_count": 13,
     "event_count": 3,
     "publisher_count": 10,
-    "avg_relevance": 0.6655,
+    "avg_relevance": 0.6653,
     "max_relevance": 0.7466
   },
   {
@@ -43656,7 +43336,7 @@
     "article_count": 19,
     "event_count": 10,
     "publisher_count": 16,
-    "avg_relevance": 0.6375,
+    "avg_relevance": 0.6374,
     "max_relevance": 0.7466
   },
   {
@@ -43666,7 +43346,7 @@
     "article_count": 19,
     "event_count": 10,
     "publisher_count": 16,
-    "avg_relevance": 0.6375,
+    "avg_relevance": 0.6374,
     "max_relevance": 0.7466
   },
   {
@@ -43676,7 +43356,7 @@
     "article_count": 6,
     "event_count": 3,
     "publisher_count": 5,
-    "avg_relevance": 0.6355,
+    "avg_relevance": 0.6352,
     "max_relevance": 0.6897
   },
   {
@@ -43686,7 +43366,7 @@
     "article_count": 13,
     "event_count": 3,
     "publisher_count": 10,
-    "avg_relevance": 0.6655,
+    "avg_relevance": 0.6653,
     "max_relevance": 0.7466
   },
   {
@@ -43706,7 +43386,7 @@
     "article_count": 13,
     "event_count": 3,
     "publisher_count": 10,
-    "avg_relevance": 0.6655,
+    "avg_relevance": 0.6653,
     "max_relevance": 0.7466
   },
   {
@@ -43726,7 +43406,7 @@
     "article_count": 5,
     "event_count": 3,
     "publisher_count": 5,
-    "avg_relevance": 0.6417,
+    "avg_relevance": 0.6414,
     "max_relevance": 0.6897
   },
   {
@@ -43796,7 +43476,7 @@
     "article_count": 18,
     "event_count": 10,
     "publisher_count": 16,
-    "avg_relevance": 0.6378,
+    "avg_relevance": 0.6377,
     "max_relevance": 0.7466
   },
   {
@@ -43806,8 +43486,8 @@
     "article_count": 14,
     "event_count": 5,
     "publisher_count": 14,
-    "avg_relevance": 0.599,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.5985,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-12-11",
@@ -43816,8 +43496,8 @@
     "article_count": 13,
     "event_count": 5,
     "publisher_count": 12,
-    "avg_relevance": 0.6056,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.605,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-12-11",
@@ -43834,9 +43514,9 @@
     "kind": "indicator",
     "key": "energy",
     "article_count": 24,
-    "event_count": 11,
+    "event_count": 10,
     "publisher_count": 20,
-    "avg_relevance": 0.5309,
+    "avg_relevance": 0.5289,
     "max_relevance": 0.7575
   },
   {
@@ -43846,17 +43526,17 @@
     "article_count": 3,
     "event_count": 2,
     "publisher_count": 3,
-    "avg_relevance": 0.6439,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.6412,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-12-11",
     "kind": "indicator",
     "key": "funding_market",
-    "article_count": 21,
-    "event_count": 11,
+    "article_count": 20,
+    "event_count": 10,
     "publisher_count": 18,
-    "avg_relevance": 0.5979,
+    "avg_relevance": 0.5919,
     "max_relevance": 0.7575
   },
   {
@@ -43866,8 +43546,8 @@
     "article_count": 15,
     "event_count": 5,
     "publisher_count": 14,
-    "avg_relevance": 0.61,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.6094,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-12-11",
@@ -43876,27 +43556,27 @@
     "article_count": 15,
     "event_count": 5,
     "publisher_count": 14,
-    "avg_relevance": 0.61,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.6094,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-12-11",
     "kind": "indicator",
     "key": "leveraged_credit",
-    "article_count": 8,
-    "event_count": 3,
-    "publisher_count": 8,
-    "avg_relevance": 0.5975,
+    "article_count": 9,
+    "event_count": 4,
+    "publisher_count": 9,
+    "avg_relevance": 0.6048,
     "max_relevance": 0.666
   },
   {
     "day": "2026-12-11",
     "kind": "indicator",
     "key": "private_credit",
-    "article_count": 13,
-    "event_count": 4,
-    "publisher_count": 13,
-    "avg_relevance": 0.5878,
+    "article_count": 14,
+    "event_count": 5,
+    "publisher_count": 14,
+    "avg_relevance": 0.5932,
     "max_relevance": 0.666
   },
   {
@@ -43904,9 +43584,9 @@
     "kind": "indicator",
     "key": "rates_liquidity",
     "article_count": 16,
-    "event_count": 10,
+    "event_count": 9,
     "publisher_count": 16,
-    "avg_relevance": 0.5875,
+    "avg_relevance": 0.5846,
     "max_relevance": 0.7575
   },
   {
@@ -43926,8 +43606,8 @@
     "article_count": 2,
     "event_count": 2,
     "publisher_count": 2,
-    "avg_relevance": 0.6623,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.6583,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-12-11",
@@ -43944,9 +43624,9 @@
     "kind": "topic",
     "key": "energy_shock",
     "article_count": 24,
-    "event_count": 11,
+    "event_count": 10,
     "publisher_count": 20,
-    "avg_relevance": 0.5309,
+    "avg_relevance": 0.5289,
     "max_relevance": 0.7575
   },
   {
@@ -43956,17 +43636,17 @@
     "article_count": 3,
     "event_count": 2,
     "publisher_count": 3,
-    "avg_relevance": 0.6439,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.6412,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-12-11",
     "kind": "topic",
     "key": "funding_liquidity",
-    "article_count": 14,
-    "event_count": 8,
-    "publisher_count": 14,
-    "avg_relevance": 0.5885,
+    "article_count": 13,
+    "event_count": 7,
+    "publisher_count": 13,
+    "avg_relevance": 0.5791,
     "max_relevance": 0.7575
   },
   {
@@ -43984,20 +43664,20 @@
     "kind": "topic",
     "key": "inflation_rates",
     "article_count": 9,
-    "event_count": 7,
+    "event_count": 6,
     "publisher_count": 9,
-    "avg_relevance": 0.5913,
+    "avg_relevance": 0.586,
     "max_relevance": 0.7575
   },
   {
     "day": "2026-12-11",
     "kind": "topic",
     "key": "private_credit",
-    "article_count": 7,
-    "event_count": 3,
-    "publisher_count": 7,
-    "avg_relevance": 0.5878,
-    "max_relevance": 0.656
+    "article_count": 8,
+    "event_count": 4,
+    "publisher_count": 8,
+    "avg_relevance": 0.5971,
+    "max_relevance": 0.6628
   },
   {
     "day": "2026-12-11",
@@ -44006,8 +43686,8 @@
     "article_count": 12,
     "event_count": 4,
     "publisher_count": 11,
-    "avg_relevance": 0.6077,
-    "max_relevance": 0.7445
+    "avg_relevance": 0.6071,
+    "max_relevance": 0.7366
   },
   {
     "day": "2026-12-12",
@@ -44976,7 +44656,7 @@
     "article_count": 6,
     "event_count": 4,
     "publisher_count": 6,
-    "avg_relevance": 0.5781,
+    "avg_relevance": 0.5823,
     "max_relevance": 0.6812
   },
   {
@@ -44996,7 +44676,7 @@
     "article_count": 4,
     "event_count": 2,
     "publisher_count": 4,
-    "avg_relevance": 0.6362,
+    "avg_relevance": 0.6425,
     "max_relevance": 0.6812
   },
   {
@@ -45006,7 +44686,7 @@
     "article_count": 31,
     "event_count": 12,
     "publisher_count": 25,
-    "avg_relevance": 0.5231,
+    "avg_relevance": 0.5239,
     "max_relevance": 0.6162
   },
   {
@@ -45026,7 +44706,7 @@
     "article_count": 21,
     "event_count": 11,
     "publisher_count": 18,
-    "avg_relevance": 0.5638,
+    "avg_relevance": 0.565,
     "max_relevance": 0.6812
   },
   {
@@ -45066,7 +44746,7 @@
     "article_count": 7,
     "event_count": 5,
     "publisher_count": 5,
-    "avg_relevance": 0.5457,
+    "avg_relevance": 0.5493,
     "max_relevance": 0.6812
   },
   {
@@ -45076,8 +44756,8 @@
     "article_count": 15,
     "event_count": 8,
     "publisher_count": 13,
-    "avg_relevance": 0.5497,
-    "max_relevance": 0.6037
+    "avg_relevance": 0.5514,
+    "max_relevance": 0.6052
   },
   {
     "day": "2026-12-17",
@@ -45086,7 +44766,7 @@
     "article_count": 4,
     "event_count": 2,
     "publisher_count": 4,
-    "avg_relevance": 0.6362,
+    "avg_relevance": 0.6425,
     "max_relevance": 0.6812
   },
   {
@@ -45136,8 +44816,8 @@
     "article_count": 14,
     "event_count": 8,
     "publisher_count": 12,
-    "avg_relevance": 0.5498,
-    "max_relevance": 0.6037
+    "avg_relevance": 0.5516,
+    "max_relevance": 0.6052
   },
   {
     "day": "2026-12-17",
@@ -45156,8 +44836,8 @@
     "article_count": 14,
     "event_count": 7,
     "publisher_count": 12,
-    "avg_relevance": 0.5475,
-    "max_relevance": 0.6037
+    "avg_relevance": 0.5493,
+    "max_relevance": 0.6052
   },
   {
     "day": "2026-12-17",
@@ -45196,37 +44876,37 @@
     "article_count": 6,
     "event_count": 5,
     "publisher_count": 6,
-    "avg_relevance": 0.6376,
+    "avg_relevance": 0.6438,
     "max_relevance": 0.7116
   },
   {
     "day": "2026-12-18",
     "kind": "indicator",
     "key": "energy",
-    "article_count": 19,
+    "article_count": 20,
     "event_count": 9,
-    "publisher_count": 13,
-    "avg_relevance": 0.5332,
-    "max_relevance": 0.6677
+    "publisher_count": 14,
+    "avg_relevance": 0.5323,
+    "max_relevance": 0.7052
   },
   {
     "day": "2026-12-18",
     "kind": "indicator",
     "key": "europe",
-    "article_count": 14,
+    "article_count": 16,
     "event_count": 6,
-    "publisher_count": 13,
-    "avg_relevance": 0.5473,
+    "publisher_count": 15,
+    "avg_relevance": 0.5409,
     "max_relevance": 0.6388
   },
   {
     "day": "2026-12-18",
     "kind": "indicator",
     "key": "funding_market",
-    "article_count": 15,
-    "event_count": 10,
-    "publisher_count": 14,
-    "avg_relevance": 0.59,
+    "article_count": 14,
+    "event_count": 9,
+    "publisher_count": 13,
+    "avg_relevance": 0.5934,
     "max_relevance": 0.7116
   },
   {
@@ -45236,7 +44916,7 @@
     "article_count": 7,
     "event_count": 5,
     "publisher_count": 7,
-    "avg_relevance": 0.6348,
+    "avg_relevance": 0.6402,
     "max_relevance": 0.7116
   },
   {
@@ -45246,7 +44926,7 @@
     "article_count": 7,
     "event_count": 5,
     "publisher_count": 7,
-    "avg_relevance": 0.6348,
+    "avg_relevance": 0.6402,
     "max_relevance": 0.7116
   },
   {
@@ -45263,10 +44943,10 @@
     "day": "2026-12-18",
     "kind": "indicator",
     "key": "rates_liquidity",
-    "article_count": 13,
-    "event_count": 9,
-    "publisher_count": 11,
-    "avg_relevance": 0.5695,
+    "article_count": 12,
+    "event_count": 8,
+    "publisher_count": 10,
+    "avg_relevance": 0.5686,
     "max_relevance": 0.7116
   },
   {
@@ -45293,30 +44973,30 @@
     "day": "2026-12-18",
     "kind": "topic",
     "key": "energy_shock",
-    "article_count": 18,
+    "article_count": 19,
     "event_count": 8,
-    "publisher_count": 12,
-    "avg_relevance": 0.5325,
-    "max_relevance": 0.6677
+    "publisher_count": 13,
+    "avg_relevance": 0.5316,
+    "max_relevance": 0.7052
   },
   {
     "day": "2026-12-18",
     "kind": "topic",
     "key": "europe_sovereign",
-    "article_count": 14,
+    "article_count": 16,
     "event_count": 6,
-    "publisher_count": 13,
-    "avg_relevance": 0.5473,
+    "publisher_count": 15,
+    "avg_relevance": 0.5409,
     "max_relevance": 0.6388
   },
   {
     "day": "2026-12-18",
     "kind": "topic",
     "key": "funding_liquidity",
-    "article_count": 11,
-    "event_count": 7,
-    "publisher_count": 10,
-    "avg_relevance": 0.577,
+    "article_count": 10,
+    "event_count": 6,
+    "publisher_count": 9,
+    "avg_relevance": 0.5767,
     "max_relevance": 0.7116
   },
   {
@@ -45324,10 +45004,10 @@
     "kind": "topic",
     "key": "geopolitical_hybrid",
     "article_count": 25,
-    "event_count": 10,
+    "event_count": 9,
     "publisher_count": 20,
-    "avg_relevance": 0.5081,
-    "max_relevance": 0.6677
+    "avg_relevance": 0.5065,
+    "max_relevance": 0.7052
   },
   {
     "day": "2026-12-18",
@@ -45346,7 +45026,7 @@
     "article_count": 6,
     "event_count": 5,
     "publisher_count": 6,
-    "avg_relevance": 0.6376,
+    "avg_relevance": 0.6438,
     "max_relevance": 0.7116
   },
   {
@@ -45356,38 +45036,38 @@
     "article_count": 2,
     "event_count": 2,
     "publisher_count": 2,
-    "avg_relevance": 0.5333,
-    "max_relevance": 0.5431
+    "avg_relevance": 0.5457,
+    "max_relevance": 0.5651
   },
   {
     "day": "2026-12-19",
     "kind": "indicator",
     "key": "energy",
-    "article_count": 3,
-    "event_count": 3,
-    "publisher_count": 3,
-    "avg_relevance": 0.54,
-    "max_relevance": 0.58
+    "article_count": 8,
+    "event_count": 6,
+    "publisher_count": 8,
+    "avg_relevance": 0.5177,
+    "max_relevance": 0.6195
   },
   {
     "day": "2026-12-19",
     "kind": "indicator",
     "key": "europe",
-    "article_count": 3,
-    "event_count": 2,
-    "publisher_count": 2,
-    "avg_relevance": 0.4872,
-    "max_relevance": 0.5236
+    "article_count": 5,
+    "event_count": 3,
+    "publisher_count": 3,
+    "avg_relevance": 0.5028,
+    "max_relevance": 0.5263
   },
   {
     "day": "2026-12-19",
     "kind": "indicator",
     "key": "funding_market",
-    "article_count": 2,
-    "event_count": 2,
-    "publisher_count": 2,
-    "avg_relevance": 0.5333,
-    "max_relevance": 0.5431
+    "article_count": 3,
+    "event_count": 3,
+    "publisher_count": 3,
+    "avg_relevance": 0.5208,
+    "max_relevance": 0.5651
   },
   {
     "day": "2026-12-19",
@@ -45396,8 +45076,8 @@
     "article_count": 2,
     "event_count": 2,
     "publisher_count": 2,
-    "avg_relevance": 0.5333,
-    "max_relevance": 0.5431
+    "avg_relevance": 0.5457,
+    "max_relevance": 0.5651
   },
   {
     "day": "2026-12-19",
@@ -45406,38 +45086,68 @@
     "article_count": 2,
     "event_count": 2,
     "publisher_count": 2,
-    "avg_relevance": 0.5333,
-    "max_relevance": 0.5431
+    "avg_relevance": 0.5457,
+    "max_relevance": 0.5651
+  },
+  {
+    "day": "2026-12-19",
+    "kind": "indicator",
+    "key": "rates_liquidity",
+    "article_count": 2,
+    "event_count": 2,
+    "publisher_count": 2,
+    "avg_relevance": 0.5453,
+    "max_relevance": 0.6195
   },
   {
     "day": "2026-12-19",
     "kind": "topic",
     "key": "energy_shock",
-    "article_count": 3,
-    "event_count": 3,
-    "publisher_count": 3,
-    "avg_relevance": 0.54,
-    "max_relevance": 0.58
+    "article_count": 8,
+    "event_count": 6,
+    "publisher_count": 8,
+    "avg_relevance": 0.5177,
+    "max_relevance": 0.6195
   },
   {
     "day": "2026-12-19",
     "kind": "topic",
     "key": "europe_sovereign",
-    "article_count": 3,
-    "event_count": 2,
-    "publisher_count": 2,
-    "avg_relevance": 0.4872,
-    "max_relevance": 0.5236
+    "article_count": 5,
+    "event_count": 3,
+    "publisher_count": 3,
+    "avg_relevance": 0.5028,
+    "max_relevance": 0.5263
+  },
+  {
+    "day": "2026-12-19",
+    "kind": "topic",
+    "key": "funding_liquidity",
+    "article_count": 1,
+    "event_count": 1,
+    "publisher_count": 1,
+    "avg_relevance": 0.4711,
+    "max_relevance": 0.4711
   },
   {
     "day": "2026-12-19",
     "kind": "topic",
     "key": "geopolitical_hybrid",
-    "article_count": 5,
-    "event_count": 4,
-    "publisher_count": 4,
-    "avg_relevance": 0.519,
-    "max_relevance": 0.5903
+    "article_count": 11,
+    "event_count": 7,
+    "publisher_count": 9,
+    "avg_relevance": 0.531,
+    "max_relevance": 0.6195
+  },
+  {
+    "day": "2026-12-19",
+    "kind": "topic",
+    "key": "inflation_rates",
+    "article_count": 2,
+    "event_count": 2,
+    "publisher_count": 2,
+    "avg_relevance": 0.5453,
+    "max_relevance": 0.6195
   },
   {
     "day": "2026-12-19",
@@ -45446,7 +45156,7 @@
     "article_count": 2,
     "event_count": 2,
     "publisher_count": 2,
-    "avg_relevance": 0.5333,
-    "max_relevance": 0.5431
+    "avg_relevance": 0.5457,
+    "max_relevance": 0.5651
   }
 ]
