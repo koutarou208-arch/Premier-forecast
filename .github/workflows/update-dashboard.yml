@@ -10,6 +10,8 @@ on:
       - main
     paths:
       - "scripts/update_data.py"
+      - "scripts/fred_data.py"
+      - "scripts/test_dashboard_data.py"
       - "scripts/backtest.py"
       - "scripts/train_nn.py"
       - "data/manual.json"
@@ -36,7 +38,7 @@ jobs:
 
       - name: Install runtime dependencies
         run: |
-          python3 -m pip install --disable-pip-version-check --quiet numpy
+          python3 -m pip install --disable-pip-version-check --quiet numpy "requests>=2.32,<3"
           python3 -m pip install --disable-pip-version-check --quiet -r requirements-mcp.txt
 
       - name: Validate Python syntax
@@ -46,6 +48,9 @@ jobs:
           python3 -m py_compile scripts/train_nn.py
           python3 -m py_compile mcp_server.py
           python3 -m py_compile scripts/test_mcp_data.py
+
+      - name: Test market data handling
+        run: python3 scripts/test_dashboard_data.py
 
       - name: Refresh v6 market data
         run: python3 scripts/update_data.py
@@ -70,9 +75,9 @@ jobs:
           payload = json.loads(m.group(1))
           assert payload["version"] == 6
           assert 0 <= payload["coverage_pct"] <= 100
-          assert 0 <= payload["market_coverage_pct"] <= 100
+          assert 80 <= payload["market_coverage_pct"] <= 100
           assert payload["score"] is None or 0 <= payload["score"] <= 100
-          assert payload["market_score"] is None or 0 <= payload["market_score"] <= 100
+          assert 0 <= payload["market_score"] <= 100
           ids = {x["id"] for x in payload["indicators"]}
           assert {"funding_market","banking_stress","leveraged_credit"}.issubset(ids)
 

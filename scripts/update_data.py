@@ -1,14 +1,11 @@
 #!/usr/bin/env python3
-import csv
-import io
 import json
 import math
 import pathlib
 import statistics
-import urllib.request
-import time
-from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone, date
+
+from fred_data import fetch_many
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 MANUAL = ROOT / "data" / "manual.json"
@@ -73,59 +70,10 @@ ABS_THRESHOLDS = {
     "energy_gas": (5.0, 8.0, 12.0),
 }
 
-FRED_URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd={start_date}"
 LOOKBACK = 1260
 
-def fetch_series(series_id, start_date="2018-01-01", attempts=3):
-    url = FRED_URL.format(series_id=series_id, start_date=start_date)
-    last_error = None
-    text = None
-    for attempt in range(attempts):
-        try:
-            req = urllib.request.Request(
-                url,
-                headers={"User-Agent": "global-financial-crisis-watch-v6/6.0"},
-            )
-            with urllib.request.urlopen(req, timeout=20) as r:
-                text = r.read().decode("utf-8")
-            break
-        except Exception as e:
-            last_error = e
-            if attempt + 1 < attempts:
-                time.sleep(0.6 * (attempt + 1))
-    if text is None:
-        raise last_error or RuntimeError(f"Failed to fetch {series_id}")
-    rows = list(csv.reader(io.StringIO(text)))
-    result = []
-    for row in rows[1:]:
-        if len(row) >= 2 and row[1] not in ("", "."):
-            try:
-                result.append((row[0], float(row[1])))
-            except ValueError:
-                pass
-    if not result:
-        raise RuntimeError(f"No observations for {series_id}")
-    return result
-
-def safe_series(name, failures, start_date="2018-01-01"):
-    try:
-        return fetch_series(SERIES[name], start_date=start_date)
-    except Exception as e:
-        failures.append(f"{name}: {e}")
-        return []
-
 def fetch_all_series(failures, max_workers=3, start_date="2018-01-01"):
-    out = {k: [] for k in SERIES}
-    with ThreadPoolExecutor(max_workers=max_workers) as ex:
-        futures = {ex.submit(fetch_series, sid, start_date): name for name, sid in SERIES.items()}
-        for fut in as_completed(futures):
-            name = futures[fut]
-            try:
-                out[name] = fut.result()
-            except Exception as e:
-                failures.append(f"{name}: {e}")
-                out[name] = []
-    return out
+    return fetch_many(SERIES, failures, start_date, max_workers)
 
 def latest(series):
     return series[-1] if series else (None, None)
@@ -513,6 +461,12 @@ def main():
     market_total_weight = sum(WEIGHTS[k] for k in market_keys)
     market_coverage_pct = round(100.0 * market_covered_weight / market_total_weight, 1) if market_total_weight else 0.0
     market_score = None if market_raw_score is None else round(clamp(market_raw_score + bonus), 1)
+    if market_score is None or market_coverage_pct < 80:
+        raise RuntimeError(
+            f"Market data incomplete ({market_coverage_pct:.1f}% of market weights). "
+            f"Keeping previous snapshot. Check FRED downloads above. Missing: "
+            + ", ".join(k for k, v in series.items() if not v)
+        )
     lvl = score_level(score)
     stage, stage_label, stage_note = transmission_stage(scores, breadth)
 
@@ -618,6 +572,9 @@ def main():
         flags.append({"type":"LEVERAGED","label":"Leveraged / structured credit stress is elevated"})
     if coverage_pct < 80:
         flags.append({"type":"DATA","label":f"Data coverage {coverage_pct:.0f}%"})
+    if failures:
+        flags.append({"type": "DATA", "label": "取得失敗 " + ", ".join(
+            SERIES[k] for k, v in series.items() if not v)})
     if not flags:
         flags.append({"type":"CLEAR","label":"No cross-market contagion trigger"})
 
@@ -659,6 +616,7 @@ def main():
             "bank_cds_bps": bank_cds_bps, "bdc_discount_pct": bdc_discount_pct
         },
         "data_failures": failures,
+        "observation_dates": {SERIES[k]: v[0] for k, v in latests.items()},
         "indicators": indicators
     }
 

@@ -3,7 +3,6 @@ import bisect
 import json
 import pathlib
 import re
-from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, timedelta
 
 import update_data as core
@@ -55,19 +54,7 @@ def max_signal(values):
     return max(vals) if vals else None
 
 def fetch_proxies(failures, start_date="1990-01-01", max_workers=3):
-    out = {k: [] for k in PROXY_SERIES}
-    with ThreadPoolExecutor(max_workers=max_workers) as ex:
-        futs = {
-            ex.submit(core.fetch_series, sid, start_date): name
-            for name, sid in PROXY_SERIES.items()
-        }
-        for fut in as_completed(futs):
-            name = futs[fut]
-            try:
-                out[name] = fut.result()
-            except Exception as e:
-                failures.append(f"{name}: {e}")
-    return out
+    return core.fetch_many(PROXY_SERIES, failures, start_date, max_workers)
 
 def weighted_market_score(scores):
     raw, den = core.weighted_average({k: scores.get(k) for k in MARKET_KEYS})
@@ -138,6 +125,10 @@ def main():
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
     failures = []
     series = fetch_proxies(failures)
+    missing = [PROXY_SERIES[k] for k, v in series.items() if not v]
+    if missing:
+        raise RuntimeError("Incomplete backtest inputs, keeping previous history. Missing "
+                           + ", ".join(missing))
     indices = {k: build_index(v) for k, v in series.items()}
 
     rv_full = core.realized_yield_vol_series(series["dgs10"], 20)
@@ -241,6 +232,10 @@ def main():
             "funding_source": funding_source,
             "channels": {k: scores[k] for k in MARKET_KEYS},
         })
+
+    usable = sum(r["coverage_pct"] >= 55 for r in rows)
+    if len(rows) <= 500 or usable < 500:
+        raise RuntimeError(f"Insufficient backtest data ({usable} usable rows). Keeping previous history.")
 
     windows = cfg["windows"]
     events = []

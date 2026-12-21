@@ -27,7 +27,22 @@
   document.getElementById("score").textContent = displayScore(data.score);
   document.getElementById("level").textContent = data.level || "NO DATA";
   document.getElementById("summary").textContent = data.summary || "—";
-  document.getElementById("updated").textContent = "Updated " + new Date(data.updated_at).toLocaleString("ja-JP", {timeZone:"Asia/Tokyo"});
+  const updated = document.getElementById("updated");
+  const lastRun = Date.parse(data.updated_at);
+  const hasDate = Number.isFinite(lastRun);
+  const stale = !hasDate || Date.now() - lastRun >= 4 * 86400000;
+  updated.textContent = hasDate
+    ? "最終更新 " + new Date(lastRun).toLocaleString("ja-JP", {timeZone:"Asia/Tokyo"}) + " JST"
+    : "最終更新日時不明";
+  if (stale) {
+    updated.style.color = "var(--s2)";
+    const message = document.getElementById("summary");
+    message.textContent = hasDate
+      ? "更新から4日以上経過しています。表示中のスコアは前回更新時点の値です。"
+      : "更新日時を確認できません。表示中のスコアは参考値です。";
+    message.style.color = "var(--s2)";
+    message.setAttribute("role", "alert");
+  }
 
   const ring = document.getElementById("scoreRing");
   ring.style.setProperty("--p", clamp(data.score));
