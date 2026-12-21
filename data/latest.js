@@ -1,6 +1,6 @@
 window.__RISK_DATA__ = {
   "version": 6,
-  "updated_at": "2026-12-21T07:27:05.335282Z",
+  "updated_at": "2026-12-21T10:35:25.485899Z",
   "score": 28.2,
   "raw_score": 28.2,
   "market_score": 28.8,
