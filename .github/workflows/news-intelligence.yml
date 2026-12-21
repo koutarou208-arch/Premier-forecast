@@ -10,6 +10,8 @@ on:
       - main
     paths:
       - "scripts/news_intelligence.py"
+      - "scripts/market_digest.py"
+      - "scripts/test_market_digest.py"
       - "scripts/test_news_intelligence.py"
       - "intelligence_store.py"
       - "mcp_server.py"
@@ -73,6 +75,12 @@ jobs:
           python3 scripts/test_geopolitical_intelligence.py
           python3 scripts/test_mcp_intelligence.py
 
+      - name: Export the compact SK10 digest from the existing collection
+        run: |
+          python3 scripts/test_market_digest.py
+          python3 scripts/market_digest.py
+          if test -f data/market-digest.json; then git add -N data/market-digest.json; fi
+
       - name: Commit portable intelligence state
         run: |
           if git diff --quiet; then
@@ -82,6 +90,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/news_corpus.jsonl data/news_timeseries.json data/geopolitical_timeseries.json data/geopolitical_status.json data/graph_snapshot.json data/news_intelligence_status.json
+          if test -f data/market-digest.json; then git add data/market-digest.json; fi
           git commit -m "Update news vector, time-series and graph intelligence"
           for attempt in 1 2 3 4; do
             git pull --rebase origin main
