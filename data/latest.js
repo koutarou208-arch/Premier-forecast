@@ -1,56 +1,52 @@
 window.__RISK_DATA__ = {
   "version": 6,
-  "updated_at": "2026-10-30T02:42:52.847999Z",
-  "score": 26.8,
-  "raw_score": 26.8,
-  "market_score": 20.3,
-  "market_raw_score": 20.3,
+  "updated_at": "2026-12-21T07:27:05.335282Z",
+  "score": 28.2,
+  "raw_score": 28.2,
+  "market_score": 28.8,
+  "market_raw_score": 28.8,
   "market_coverage_pct": 100.0,
   "synchronization_bonus": 0.0,
   "level": "WATCH",
-  "summary": "WATCH: AI/private-credit stress remains mainly sectoral; broad credit contagion is not yet confirmed.",
+  "summary": "WATCH: no material sector-to-system transmission signal.",
   "coverage_pct": 100.0,
   "breadth": {
-    "score": 22.2,
-    "stressed": 2,
+    "score": 11.1,
+    "stressed": 1,
     "available": 9,
-    "severe": 1
+    "severe": 0
   },
   "transmission": {
-    "stage": 1,
-    "label": "SECTOR REPRICING",
-    "note": "AI/private-credit or banking channels are stressed, but broad contagion is not confirmed."
+    "stage": 0,
+    "label": "CALM",
+    "note": "No material sector-to-system transmission signal."
   },
   "flags": [
     {
-      "type": "AI_CREDIT",
-      "label": "AI / Private Credit stress is material"
-    },
-    {
-      "type": "LEVERAGED",
-      "label": "Leveraged / structured credit stress is elevated"
+      "type": "CLEAR",
+      "label": "No cross-market contagion trigger"
     }
   ],
   "pillars": [
     {
       "name": "Broad Credit",
-      "score": 23.2
+      "score": 38.3
     },
     {
       "name": "Funding / Liquidity",
-      "score": 20.9
+      "score": 27.7
     },
     {
       "name": "Banking",
-      "score": 30.2
+      "score": 19.4
     },
     {
       "name": "AI / Private Credit",
-      "score": 53.9
+      "score": 25.4
     },
     {
       "name": "Europe / Energy",
-      "score": 17.6
+      "score": 14.5
     }
   ],
   "weights": {
@@ -111,20 +107,20 @@ window.__RISK_DATA__ = {
     "v6_neural": "separate neural ensemble is trained on historical-comparable channel scores; deterministic Stage remains authoritative"
   },
   "diagnostics": {
-    "us10y": 5.05,
-    "us2y": 4.67,
-    "curve_2s10s_bps": 37.999999999999986,
-    "vix": 16.91,
-    "realized_10y_vol_bps": 87.47673374885717,
+    "us10y": 4.99,
+    "us2y": 4.81,
+    "curve_2s10s_bps": 18.00000000000006,
+    "vix": 20.38,
+    "realized_10y_vol_bps": 97.77568312482583,
     "move_manual": null,
-    "italy_bund_bps": 80.02857142857103,
-    "wti": 103.37,
-    "gas": 2.76,
-    "sofr": 3.94,
-    "iorb": 3.9,
-    "sofr_iorb_bps": 4.0000000000000036,
-    "cpff": 0.2,
-    "ccc_oas": 13.07,
+    "italy_bund_bps": 126.38209091000002,
+    "wti": 77.73,
+    "gas": 3.29,
+    "sofr": 4.17,
+    "iorb": 4.15,
+    "sofr_iorb_bps": 1.9999999999999574,
+    "cpff": 0.18,
+    "ccc_oas": 13.54,
     "cdx_hy_bps": null,
     "clo_aaa_bps": null,
     "clo_bbb_bps": null,
@@ -132,77 +128,93 @@ window.__RISK_DATA__ = {
     "bdc_discount_pct": null
   },
   "data_failures": [],
+  "observation_dates": {
+    "BAMLC0A0CM": "2026-12-17",
+    "BAMLH0A0HYM2": "2026-12-17",
+    "STLFSI4": "2026-12-11",
+    "VIXCLS": "2026-12-17",
+    "DCOILWTICO": "2026-12-15",
+    "DHHNGSP": "2026-12-15",
+    "DGS10": "2026-12-17",
+    "DGS2": "2026-12-17",
+    "IRLTLT01ITM156N": "2026-10-01",
+    "IRLTLT01DEM156N": "2026-11-01",
+    "SOFR": "2026-12-17",
+    "IORB": "2026-12-21",
+    "CPFF": "2026-12-17",
+    "BAMLH0A3HYC": "2026-12-17"
+  },
   "indicators": [
     {
       "id": "ig_credit",
       "name": "US IG Corporate OAS",
-      "score": 2.3,
-      "value": "0.86%",
+      "score": 32.0,
+      "value": "0.99%",
       "source": "FRED BAMLC0A0CM",
       "mode": "AUTO-DYNAMIC",
-      "as_of": "2026-10-28",
+      "as_of": "2026-12-17",
       "weight": 10,
       "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
       "note": "45% absolute level + 30% deviation from ~5y history + 25% 5/20-observation deterioration speed.",
       "components": {
         "level": 0.0,
-        "deviation": 0.0,
-        "velocity": 9.2
+        "deviation": 70.5,
+        "velocity": 43.3
       },
       "stats": {
-        "percentile": 54.6,
-        "robust_z": 0.22,
-        "delta_5": -0.02,
-        "delta_20": 0.02,
-        "velocity_pct_5": 33.8,
-        "velocity_pct_20": 72.8
+        "percentile": 89.7,
+        "robust_z": 1.69,
+        "delta_5": 0.02,
+        "delta_20": 0.05,
+        "velocity_pct_5": 80.4,
+        "velocity_pct_20": 83.0
       },
       "quality": {}
     },
     {
       "id": "hy_credit",
       "name": "US High Yield OAS",
-      "score": 0.0,
-      "value": "3.14%",
+      "score": 34.9,
+      "value": "3.71%",
       "source": "FRED BAMLH0A0HYM2",
       "mode": "AUTO-DYNAMIC",
-      "as_of": "2026-10-28",
+      "as_of": "2026-12-17",
       "weight": 14,
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "note": "Core contagion channel. Fast widening can score high even before the absolute OAS reaches crisis thresholds.",
       "components": {
         "level": 0.0,
-        "deviation": 0.0,
-        "velocity": 0.0
+        "deviation": 89.1,
+        "velocity": 32.9
       },
       "stats": {
-        "percentile": 61.9,
-        "robust_z": 0.37,
-        "delta_5": -0.13,
-        "delta_20": 0.02,
-        "velocity_pct_5": 15.1,
-        "velocity_pct_20": 64.2
+        "percentile": 96.2,
+        "robust_z": 2.22,
+        "delta_5": -0.05,
+        "delta_20": 0.19,
+        "velocity_pct_5": 38.8,
+        "velocity_pct_20": 79.9
       },
       "quality": {}
     },
     {
       "id": "leveraged_credit",
       "name": "Leveraged / Structured Credit",
-      "score": 67.2,
-      "value": "CCC OAS 13.07%",
+      "score": 47.9,
+      "value": "CCC OAS 13.54%",
       "source": "FRED CCC OAS + optional CDX/CLO",
       "mode": "AUTO/OVERRIDE",
-      "as_of": "2026-10-28",
+      "as_of": "2026-12-17",
       "weight": 10,
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
       "note": "CCC OAS is the automatic leveraged-credit proxy. Optional CDX HY and CLO AAA/BBB spreads can override when they show more stress.",
       "components": {
-        "level": 37.8,
+        "level": 39.7,
         "deviation": 100.0,
-        "velocity": 80.8
+        "velocity": 0.0
       },
       "stats": {
-        "ccc_oas": 13.07,
+        "ccc_oas": 13.54,
         "cdx_hy_bps": null,
         "clo_aaa_bps": null,
         "clo_bbb_bps": null
@@ -212,96 +224,96 @@ window.__RISK_DATA__ = {
     {
       "id": "financial_stress",
       "name": "St. Louis Financial Stress",
-      "score": 8.9,
-      "value": "-0.58",
+      "score": 36.2,
+      "value": "-0.22",
       "source": "FRED STLFSI4",
       "mode": "AUTO-DYNAMIC",
-      "as_of": "2026-10-23",
+      "as_of": "2026-12-11",
       "weight": 8,
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "note": "Cross-market stress measured against both fixed anchors and its own recent distribution.",
       "components": {
         "level": 0.0,
-        "deviation": 0.0,
-        "velocity": 35.6
+        "deviation": 49.3,
+        "velocity": 85.8
       },
       "stats": {
-        "percentile": 47.9,
-        "robust_z": -0.1,
-        "delta_5": 0.2229,
-        "delta_20": 0.2424,
-        "velocity_pct_5": 80.7,
-        "velocity_pct_20": 77.6
+        "percentile": 82.2,
+        "robust_z": 1.18,
+        "delta_5": 0.6415,
+        "delta_20": 0.6239,
+        "velocity_pct_5": 95.8,
+        "velocity_pct_20": 94.2
       },
       "quality": {}
     },
     {
       "id": "rates_liquidity",
       "name": "Treasury Vol / Liquidity",
-      "score": 3.7,
-      "value": "RV20 87.48 bp / VIX 16.91",
+      "score": 8.9,
+      "value": "RV20 97.78 bp / VIX 20.38",
       "source": "FRED DGS10 + VIXCLS",
       "mode": "AUTO/HYBRID",
-      "as_of": "2026-10-28",
+      "as_of": "2026-12-17",
       "weight": 8,
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "note": "Uses the strongest signal from 10Y realized yield volatility, VIX, and optional MOVE. Missing inputs are not treated as zero.",
       "components": {
-        "level": 8.3,
+        "level": 19.7,
         "deviation": 0.0,
         "velocity": 0.0
       },
       "stats": {
-        "rv": 87.47673374885717,
+        "rv": 97.77568312482583,
         "move": null,
-        "vix": 16.91
+        "vix": 20.38
       },
       "quality": {}
     },
     {
       "id": "funding_market",
       "name": "Repo / Funding Market",
-      "score": 50.2,
-      "value": "4.0 bp",
+      "score": 38.0,
+      "value": "2.0 bp",
       "source": "FRED SOFR - IORB",
       "mode": "AUTO-DYNAMIC",
-      "as_of": "2026-10-28",
+      "as_of": "2026-12-17",
       "weight": 10,
       "source_url": "https://fred.stlouisfed.org/graph/?id=SOFR,IORB",
       "note": "Positive SOFR-IORB pressure is monitored against absolute thresholds, its own distribution and deterioration velocity.",
       "components": {
         "level": 0.0,
         "deviation": 100.0,
-        "velocity": 80.9
+        "velocity": 32.0
       },
       "stats": {
-        "percentile": 96.0,
-        "robust_z": 4.38,
-        "delta_5": 6.0,
-        "delta_20": 6.0,
-        "velocity_pct_5": 94.3,
-        "velocity_pct_20": 93.9
+        "percentile": 91.9,
+        "robust_z": 3.37,
+        "delta_5": 2.0,
+        "delta_20": 2.0,
+        "velocity_pct_5": 79.6,
+        "velocity_pct_20": 77.2
       },
       "quality": {}
     },
     {
       "id": "banking_stress",
       "name": "Bank Short-term Funding",
-      "score": 12.1,
-      "value": "CP-FF 0.20%",
+      "score": 16.1,
+      "value": "CP-FF 0.18%",
       "source": "FRED CPFF + optional bank CDS",
       "mode": "AUTO/OVERRIDE",
-      "as_of": "2026-10-28",
+      "as_of": "2026-12-17",
       "weight": 8,
       "source_url": "https://fred.stlouisfed.org/series/CPFF",
       "note": "Financial commercial-paper spread is the public banking-funding proxy; an entered bank CDS reading overrides if more stressed.",
       "components": {
         "level": 0.0,
-        "deviation": 40.3,
-        "velocity": 0.0
+        "deviation": 27.4,
+        "velocity": 31.7
       },
       "stats": {
-        "cpff": 0.2,
+        "cpff": 0.18,
         "bank_cds_bps": null
       },
       "quality": {}
@@ -309,55 +321,55 @@ window.__RISK_DATA__ = {
     {
       "id": "europe",
       "name": "Italy-Bund 10Y Spread",
-      "score": 0.0,
-      "value": "80 bp",
+      "score": 25.0,
+      "value": "126 bp",
       "source": "OECD via FRED",
       "mode": "AUTO-DYNAMIC",
-      "as_of": "2026-08-01",
+      "as_of": "2026-10-01",
       "weight": 6,
       "source_url": "https://fred.stlouisfed.org/graph/?g=j3d3",
       "note": "Monthly automatic series uses level/deviation/velocity. A daily manual override uses the absolute anchor only.",
       "components": {
         "level": 0.0,
         "deviation": 0.0,
-        "velocity": 0.0
+        "velocity": 100.0
       },
       "stats": {
-        "percentile": 8.5,
-        "robust_z": -0.99,
-        "delta_5": -1.028,
-        "delta_20": 0.7786,
-        "velocity_pct_5": 54.2,
-        "velocity_pct_20": 62.7
+        "percentile": 39.0,
+        "robust_z": -0.22,
+        "delta_5": 37.5712,
+        "delta_20": 45.3516,
+        "velocity_pct_5": 100.0,
+        "velocity_pct_20": 96.6
       },
       "quality": {}
     },
     {
       "id": "energy",
       "name": "Energy Shock",
-      "score": 35.3,
-      "value": "WTI $103.37 / Henry Hub $2.76",
+      "score": 4.0,
+      "value": "WTI $77.73 / Henry Hub $3.29",
       "source": "FRED DCOILWTICO + DHHNGSP",
       "mode": "AUTO-DYNAMIC",
-      "as_of": "2026-10-27",
+      "as_of": "2026-12-15",
       "weight": 7,
       "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
       "note": "Uses the more stressed oil/gas signal; fast shocks matter even before absolute prices reach extreme thresholds.",
       "components": {
-        "level": 3.7,
-        "deviation": 78.0,
-        "velocity": 40.7
+        "level": 0.0,
+        "deviation": 0.0,
+        "velocity": 15.8
       },
       "stats": {
-        "oil_score": 35.3,
-        "gas_score": 0.0
+        "oil_score": 0.0,
+        "gas_score": 4.0
       },
       "quality": {}
     },
     {
       "id": "data_center",
       "name": "AI Data-center Financing",
-      "score": 56.7,
+      "score": 26.7,
       "value": "Event score",
       "source": "Reuters / deal evidence",
       "mode": "EVENT-DECAY",
@@ -366,7 +378,7 @@ window.__RISK_DATA__ = {
       "source_url": "https://www.reuters.com/business/finance/oracles-18-billion-data-center-debt-under-pressure-ft-reports-2026-09-18/",
       "note": "Material repricing: $18bn of Project Jupiter loans were quoted around 89-91 cents and broader syndication reportedly stalled. Treat as sector stress, not yet a system-wide freeze.",
       "components": {
-        "level": 56.7,
+        "level": 26.7,
         "deviation": null,
         "velocity": null
       },
@@ -374,8 +386,8 @@ window.__RISK_DATA__ = {
         "raw_score_0_3": 2,
         "confidence": "high",
         "confidence_multiplier": 1.0,
-        "age_days": 42,
-        "freshness_multiplier": 0.85
+        "age_days": 94,
+        "freshness_multiplier": 0.4
       },
       "quality": {
         "confidence": "high"
@@ -384,7 +396,7 @@ window.__RISK_DATA__ = {
     {
       "id": "private_credit",
       "name": "Private-credit Liquidity",
-      "score": 56.7,
+      "score": 26.7,
       "value": "Event score",
       "source": "Fund disclosures / optional BDC NAV discount",
       "mode": "EVENT/MARKET",
@@ -393,7 +405,7 @@ window.__RISK_DATA__ = {
       "source_url": "https://www.reuters.com/markets/wealth/morgan-stanley-private-credit-fund-redemptions-remain-elevated-third-quarter-2026-09-18/",
       "note": "Morgan Stanley North Haven PIF saw 11.4% redemption requests versus a 5% repurchase limit. Elevated liquidity pressure, though the backlog may be stabilizing.",
       "components": {
-        "level": 56.7,
+        "level": 26.7,
         "deviation": null,
         "velocity": null
       },
@@ -401,8 +413,8 @@ window.__RISK_DATA__ = {
         "raw_score_0_3": 2,
         "confidence": "high",
         "confidence_multiplier": 1.0,
-        "age_days": 42,
-        "freshness_multiplier": 0.85,
+        "age_days": 94,
+        "freshness_multiplier": 0.4,
         "bdc_discount_pct": null,
         "bdc_score": null
       },
@@ -413,7 +425,7 @@ window.__RISK_DATA__ = {
     {
       "id": "bank_ai",
       "name": "Bank AI-credit Inventory",
-      "score": 48.2,
+      "score": 22.7,
       "value": "Event score",
       "source": "Syndication / lender evidence",
       "mode": "EVENT-DECAY",
@@ -422,7 +434,7 @@ window.__RISK_DATA__ = {
       "source_url": "https://www.reuters.com/business/finance/oracles-18-billion-data-center-debt-under-pressure-ft-reports-2026-09-18/",
       "note": "Banks reportedly retained more Oracle-linked project debt than planned after distribution weakened. This overlaps with the data-center event; v3 limits double counting through explicit channel weights and requires broad-market transmission for higher stages.",
       "components": {
-        "level": 48.2,
+        "level": 22.7,
         "deviation": null,
         "velocity": null
       },
@@ -430,8 +442,8 @@ window.__RISK_DATA__ = {
         "raw_score_0_3": 2,
         "confidence": "medium",
         "confidence_multiplier": 0.85,
-        "age_days": 42,
-        "freshness_multiplier": 0.85
+        "age_days": 94,
+        "freshness_multiplier": 0.4
       },
       "quality": {
         "confidence": "medium"
