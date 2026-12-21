@@ -5,7 +5,8 @@ import math
 import os
 from pathlib import Path
 import subprocess
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timezone, timedelta
+from zoneinfo import ZoneInfo
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import requests
@@ -23,9 +24,15 @@ MAX_AGE = {
 def parse_csv(raw, sid, today):
     reader = csv.reader(io.StringIO(raw.decode("utf-8-sig")))
     header = next(reader, [])
+    # ALFRED uses Central time, which can be one day behind UTC.
+    columns = {sid}
+    for day in (today, today - timedelta(days=1)):
+        columns.update((f"{sid}_{day:%Y%m%d}", f"{sid}_{day}"))
     if (len(header) != 2 or header[0].lower() not in ("date", "observation_date")
-            or header[1] not in (sid, f"{sid}_{today:%Y%m%d}", f"{sid}_{today}")):
-        raise ValueError("unexpected CSV header")
+            or header[1] not in columns):
+        if header and header[0].lower() in ("date", "observation_date"):
+            raise ValueError(f"unexpected series column {repr(header[1:])[:80]}")
+        raise ValueError(f"expected CSV, received {len(raw)} bytes")
     observations = []
     for row in reader:
         if not row:
@@ -52,7 +59,8 @@ def download(url, use_curl):
     if use_curl:
         # curl negotiates HTTP/2 on the hosted Ubuntu runner.
         result = subprocess.run(
-            ["curl", "-q", "-fsS", "--compressed", "--connect-timeout", "5",
+            ["curl", "-q", "-fsSL", "--max-redirs", "3", "--proto-redir", "=https",
+             "--compressed", "--connect-timeout", "5",
              "--max-time", "15", url], capture_output=True, timeout=18,
         )
         if result.returncode:
@@ -73,13 +81,15 @@ def run_cache(sid):
 
 
 def fetch_series(sid, start_date="2018-01-01"):
-    today = datetime.now(timezone.utc).date()
+    now = datetime.now(timezone.utc)
+    today = now.date()
+    vintage = now.astimezone(ZoneInfo("America/Chicago")).date()
     # Request the canonical full CSV once. A common series needs different
     # cutoffs for production (2018) and walk-forward validation (1990).
     sources = [
         ("FRED", f"{FRED}?id={sid}", False),
-        ("FRED/curl", f"{FRED}?id={sid}", True),
-        ("ALFRED", f"{ALFRED}?id={sid}&vintage_date={today}", True),
+        ("ALFRED", f"{ALFRED}?id={sid}&vintage_date={vintage}", True),
+        ("ALFRED/latest", f"{ALFRED}?id={sid}", False),
     ]
     cache = run_cache(sid)
     if cache and cache.is_file():
@@ -93,6 +103,8 @@ def fetch_series(sid, start_date="2018-01-01"):
                 raise ValueError(f"no data since {start_date}")
         except (OSError, ValueError, csv.Error, subprocess.TimeoutExpired) as exc:
             errors.append(f"{label} {exc}")
+            if isinstance(exc, requests.HTTPError) and exc.response.status_code == 429:
+                break
             continue
         if cache and url is not None:
             cache.parent.mkdir(exist_ok=True)

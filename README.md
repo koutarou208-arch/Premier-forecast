@@ -602,7 +602,7 @@ Run manually:
 
 Market-data refresh
 
-- The runner downloads each full FRED CSV once per job, then filters it locally to the original 2018 and 1990 cutoffs. A failed request is retried with curl and then the current ALFRED vintage. No API key is needed.
+- The runner downloads each full FRED CSV once per job, then filters it locally to the original 2018 and 1990 cutoffs. If that download fails, the runner checks the current ALFRED vintage (US Central time) and the latest ALFRED export. No API key is needed.
 - Missing values are skipped. Reject invalid CSV, dates out of order, non-finite values and stale inputs. Observation-age limits are 10 days for daily series, 21 for weekly and 130 for the two OECD monthly series. IOER and TEDRATE are historical only.
 - At least 80% of market weight must be available. Missing feeds are flagged. A failed backtest download or insufficient history stops publication before training, keeping the previous committed snapshot. The dashboard warns after four days without an update.
 - Run offline tests with `python3 scripts/test_dashboard_data.py` after installing `requests`.

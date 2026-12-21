@@ -42,6 +42,13 @@ class DashboardDataTests(unittest.TestCase):
             self.assertEqual(fred.fetch_series("DGS10")[-1], (self.today, 4.5))
             self.assertIn("alfredgraph.csv", get.call_args.args[0])
 
+    def test_alfred_time_zone_boundary(self):
+        for vintage in ("20260228", "20260301"):
+            raw = f"observation_date,DGS10_{vintage}\n2026-02-27,4.5".encode()
+            self.assertEqual(fred.parse_csv(raw, "DGS10", date(2026, 3, 1)), [("2026-02-27", 4.5)])
+        with self.assertRaises(ValueError):
+            fred.parse_csv(b"DATE,DGS10_20260201\n2026-02-27,4.5", "DGS10", date(2026, 3, 1))
+
     def test_unusable_csv(self):
         for raw in [b"", b"DATE,DGS2\n2026-03-01,1", b"DATE,DGS10\n2026-03-01,NaN",
                     b"DATE,DGS10\n2020-01-01,5", b"DATE,DGS10\n2026-03-02,4",
