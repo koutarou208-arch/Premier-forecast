@@ -173,38 +173,38 @@ window.__NN_DATA__ = {
     }
   },
   "current": {
-    "production_nn_score": 37.8,
-    "production_uncertainty_std": 15.03,
+    "production_nn_score": 41.7,
+    "production_uncertainty_std": 12.2,
     "historical_comparable_nn_score": 23.9,
     "historical_comparable_uncertainty_std": 10.05,
-    "rule_market_score": 28.8,
-    "hybrid_market_score": 32.4,
+    "rule_market_score": 27.4,
+    "hybrid_market_score": 33.1,
     "alert": false,
     "threshold_score": 73.0,
     "top_local_sensitivities": [
       {
         "feature": "coverage_pct",
-        "delta_score": -37.81
+        "delta_score": -37.68
       },
       {
         "feature": "europe",
-        "delta_score": 14.28
+        "delta_score": 16.49
       },
       {
         "feature": "financial_stress",
-        "delta_score": 9.99
-      },
-      {
-        "feature": "leveraged_credit",
-        "delta_score": 6.18
-      },
-      {
-        "feature": "hy_credit",
-        "delta_score": 6.07
+        "delta_score": 11.43
       },
       {
         "feature": "breadth",
-        "delta_score": 5.32
+        "delta_score": 11.41
+      },
+      {
+        "feature": "leveraged_credit",
+        "delta_score": 6.34
+      },
+      {
+        "feature": "hy_credit",
+        "delta_score": 5.1
       }
     ]
   },
