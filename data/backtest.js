@@ -31,7 +31,7 @@ window.__BACKTEST_DATA__ = {
     "observations": 1965
   },
   "current": {
-    "production_market_score": 27.4,
+    "production_market_score": 25.5,
     "historical_comparable_score": 18.6,
     "percentile_all_history": 55.4,
     "percentile_outside_labeled_windows": 78.8
