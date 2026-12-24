@@ -6,22 +6,22 @@
   "interpretation": "experimental state index only; not a probability of war or attribution confidence",
   "calibration_status": "experimental_unvalidated",
   "components": {
-    "top_quartile_event_severity": 34.8,
+    "top_quartile_event_severity": 35.0,
     "event_density": 100.0,
     "cross_border_breadth": 100.0,
     "response_intensity": 100.0,
     "thirty_day_momentum": 47.1
   },
   "counts": {
-    "events": 265,
+    "events": 264,
     "recent_30d_events": 99,
     "previous_30d_events": 105,
     "physical_events": 34,
     "critical_infrastructure_events": 62,
     "reported_attribution_events": 7,
-    "unattributed_events": 249,
+    "unattributed_events": 248,
     "disputed_attribution_records": 0,
-    "suspected_attribution_records": 10,
+    "suspected_attribution_records": 11,
     "military_response_events": 13,
     "explicit_threat_events": 1
   },
