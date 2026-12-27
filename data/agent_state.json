@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T01:39:31.138140Z",
+  "updated_at": "2026-12-27T02:07:11.525030Z",
   "decision": "reject_all",
   "policy_summary": {
     "optimization_cutoff": "2022-12-31",
@@ -10,28 +10,40 @@
     "max_changes_per_cycle": 1
   },
   "baseline": {
-    "objective": 0.8678277884442158,
-    "roc_auc": 0.8725520195838433,
-    "average_precision": 0.926482512405994,
+    "objective": 0.8671837544154483,
+    "roc_auc": 0.8723813671029094,
+    "average_precision": 0.9264708711595803,
     "event_recall": 0.75,
-    "false_positive_rate": 0.09593023255813954,
-    "specificity": 0.9040697674418605,
+    "false_positive_rate": 0.09883720930232558,
+    "specificity": 0.9011627906976745,
     "threshold": 34.0,
     "event_peaks": {
-      "gfc": 93.79873606351936,
-      "euro": 53.089462512960935,
-      "repo2019": 20.529704274496183,
-      "covid": 80.4349531227967
+      "gfc": 93.72762151394696,
+      "euro": 53.145002797483876,
+      "repo2019": 20.437398082206414,
+      "covid": 80.42878518752852
     }
   },
   "accepted_change": null,
   "candidate_count": 74,
   "top_candidates": [
     {
+      "kind": "hybrid_mix",
+      "description": "NN weight 0.40 -> 0.45",
+      "objective": 0.871751,
+      "improvement": 0.004567,
+      "passes_guardrails": false,
+      "rejection_reasons": [
+        "objective improvement below minimum"
+      ],
+      "fpr": 0.084302,
+      "event_recall": 0.75
+    },
+    {
       "kind": "market_weight_transfer",
-      "description": "funding_market -1, europe +1",
-      "objective": 0.869407,
-      "improvement": 0.001579,
+      "description": "energy -1, europe +1",
+      "objective": 0.86946,
+      "improvement": 0.002277,
       "passes_guardrails": false,
       "rejection_reasons": [
         "objective improvement below minimum"
@@ -41,45 +53,33 @@
     },
     {
       "kind": "market_weight_transfer",
-      "description": "banking_stress -1, europe +1",
-      "objective": 0.869247,
-      "improvement": 0.001419,
+      "description": "rates_liquidity -1, europe +1",
+      "objective": 0.869351,
+      "improvement": 0.002167,
       "passes_guardrails": false,
       "rejection_reasons": [
         "objective improvement below minimum"
       ],
-      "fpr": 0.09157,
+      "fpr": 0.090116,
       "event_recall": 0.75
     },
     {
       "kind": "market_weight_transfer",
-      "description": "energy -1, europe +1",
-      "objective": 0.869232,
-      "improvement": 0.001404,
+      "description": "funding_market -1, europe +1",
+      "objective": 0.869328,
+      "improvement": 0.002144,
       "passes_guardrails": false,
       "rejection_reasons": [
         "objective improvement below minimum"
       ],
-      "fpr": 0.09157,
+      "fpr": 0.090116,
       "event_recall": 0.75
     },
     {
       "kind": "market_weight_transfer",
       "description": "hy_credit -1, europe +1",
-      "objective": 0.869223,
-      "improvement": 0.001395,
-      "passes_guardrails": false,
-      "rejection_reasons": [
-        "objective improvement below minimum"
-      ],
-      "fpr": 0.09157,
-      "event_recall": 0.75
-    },
-    {
-      "kind": "market_weight_transfer",
-      "description": "rates_liquidity -1, europe +1",
-      "objective": 0.869137,
-      "improvement": 0.001309,
+      "objective": 0.86911,
+      "improvement": 0.001926,
       "passes_guardrails": false,
       "rejection_reasons": [
         "objective improvement below minimum"
@@ -90,8 +90,8 @@
     {
       "kind": "market_weight_transfer",
       "description": "leveraged_credit -1, europe +1",
-      "objective": 0.869131,
-      "improvement": 0.001303,
+      "objective": 0.869055,
+      "improvement": 0.001871,
       "passes_guardrails": false,
       "rejection_reasons": [
         "objective improvement below minimum"
@@ -102,20 +102,32 @@
     {
       "kind": "market_weight_transfer",
       "description": "ig_credit -1, europe +1",
-      "objective": 0.868797,
-      "improvement": 0.000969,
+      "objective": 0.869017,
+      "improvement": 0.001833,
       "passes_guardrails": false,
       "rejection_reasons": [
         "objective improvement below minimum"
       ],
-      "fpr": 0.093023,
+      "fpr": 0.09157,
       "event_recall": 0.75
     },
     {
       "kind": "market_weight_transfer",
       "description": "financial_stress -1, europe +1",
-      "objective": 0.868765,
-      "improvement": 0.000937,
+      "objective": 0.868987,
+      "improvement": 0.001804,
+      "passes_guardrails": false,
+      "rejection_reasons": [
+        "objective improvement below minimum"
+      ],
+      "fpr": 0.09157,
+      "event_recall": 0.75
+    },
+    {
+      "kind": "market_weight_transfer",
+      "description": "banking_stress -1, europe +1",
+      "objective": 0.868873,
+      "improvement": 0.001689,
       "passes_guardrails": false,
       "rejection_reasons": [
         "objective improvement below minimum"
@@ -125,21 +137,9 @@
     },
     {
       "kind": "market_weight_transfer",
-      "description": "rates_liquidity -1, financial_stress +1",
-      "objective": 0.868499,
-      "improvement": 0.000671,
-      "passes_guardrails": false,
-      "rejection_reasons": [
-        "objective improvement below minimum"
-      ],
-      "fpr": 0.093023,
-      "event_recall": 0.75
-    },
-    {
-      "kind": "market_weight_transfer",
-      "description": "rates_liquidity -1, ig_credit +1",
-      "objective": 0.868464,
-      "improvement": 0.000636,
+      "description": "energy -1, ig_credit +1",
+      "objective": 0.868541,
+      "improvement": 0.001357,
       "passes_guardrails": false,
       "rejection_reasons": [
         "objective improvement below minimum"
@@ -180,13 +180,13 @@
   },
   "holdout_report": {
     "incumbent": {
-      "objective": 0.69836618940269,
-      "roc_auc": 0.8945008643042351,
-      "average_precision": 0.7906017498320217,
+      "objective": 0.6618346495782166,
+      "roc_auc": 0.8571650124069479,
+      "average_precision": 0.720425860513032,
       "event_recall": 0.0,
-      "false_positive_rate": 0.06179775280898876,
-      "specificity": 0.9382022471910112,
-      "threshold": 20.0,
+      "false_positive_rate": 0.0913978494623656,
+      "specificity": 0.9086021505376344,
+      "threshold": 21.0,
       "event_peaks": {
         "gfc": null,
         "euro": null,
@@ -195,13 +195,13 @@
       }
     },
     "post_decision": {
-      "objective": 0.69836618940269,
-      "roc_auc": 0.8945008643042351,
-      "average_precision": 0.7906017498320217,
+      "objective": 0.6618346495782166,
+      "roc_auc": 0.8571650124069479,
+      "average_precision": 0.720425860513032,
       "event_recall": 0.0,
-      "false_positive_rate": 0.06179775280898876,
-      "specificity": 0.9382022471910112,
-      "threshold": 20.0,
+      "false_positive_rate": 0.0913978494623656,
+      "specificity": 0.9086021505376344,
+      "threshold": 21.0,
       "event_peaks": {
         "gfc": null,
         "euro": null,
