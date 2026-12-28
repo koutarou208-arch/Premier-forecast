@@ -1,6 +1,6 @@
 window.__RISK_DATA__ = {
   "version": 6,
-  "updated_at": "2026-12-25T03:16:04.466803Z",
+  "updated_at": "2026-12-28T03:00:49.391294Z",
   "score": 26.5,
   "raw_score": 26.5,
   "market_score": 26.7,
@@ -140,7 +140,7 @@ window.__RISK_DATA__ = {
     "IRLTLT01ITM156N": "2026-10-01",
     "IRLTLT01DEM156N": "2026-11-01",
     "SOFR": "2026-12-23",
-    "IORB": "2026-12-25",
+    "IORB": "2026-12-28",
     "CPFF": "2026-12-22",
     "BAMLH0A3HYC": "2026-12-23"
   },
@@ -386,7 +386,7 @@ window.__RISK_DATA__ = {
         "raw_score_0_3": 2,
         "confidence": "high",
         "confidence_multiplier": 1.0,
-        "age_days": 98,
+        "age_days": 101,
         "freshness_multiplier": 0.4
       },
       "quality": {
@@ -413,7 +413,7 @@ window.__RISK_DATA__ = {
         "raw_score_0_3": 2,
         "confidence": "high",
         "confidence_multiplier": 1.0,
-        "age_days": 98,
+        "age_days": 101,
         "freshness_multiplier": 0.4,
         "bdc_discount_pct": null,
         "bdc_score": null
@@ -442,7 +442,7 @@ window.__RISK_DATA__ = {
         "raw_score_0_3": 2,
         "confidence": "medium",
         "confidence_multiplier": 0.85,
-        "age_days": 98,
+        "age_days": 101,
         "freshness_multiplier": 0.4
       },
       "quality": {
