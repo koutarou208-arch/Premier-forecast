@@ -173,38 +173,38 @@ window.__NN_DATA__ = {
     }
   },
   "current": {
-    "production_nn_score": 35.9,
-    "production_uncertainty_std": 12.4,
+    "production_nn_score": 47.7,
+    "production_uncertainty_std": 6.64,
     "historical_comparable_nn_score": 27.2,
     "historical_comparable_uncertainty_std": 9.9,
-    "rule_market_score": 26.7,
-    "hybrid_market_score": 30.4,
+    "rule_market_score": 26.3,
+    "hybrid_market_score": 34.9,
     "alert": false,
     "threshold_score": 73.0,
     "top_local_sensitivities": [
       {
         "feature": "coverage_pct",
-        "delta_score": -38.94
+        "delta_score": -34.67
       },
       {
         "feature": "europe",
-        "delta_score": 13.96
-      },
-      {
-        "feature": "financial_stress",
-        "delta_score": 8.74
-      },
-      {
-        "feature": "leveraged_credit",
-        "delta_score": 5.49
+        "delta_score": 20.06
       },
       {
         "feature": "breadth",
-        "delta_score": 5.45
+        "delta_score": 13.72
       },
       {
-        "feature": "banking_stress",
-        "delta_score": -5.39
+        "feature": "financial_stress",
+        "delta_score": 11.83
+      },
+      {
+        "feature": "energy",
+        "delta_score": 6.67
+      },
+      {
+        "feature": "leveraged_credit",
+        "delta_score": 6.13
       }
     ]
   },

@@ -1,18 +1,18 @@
 window.__RISK_DATA__ = {
   "version": 6,
-  "updated_at": "2026-12-28T03:00:49.391294Z",
-  "score": 26.5,
-  "raw_score": 26.5,
-  "market_score": 26.7,
-  "market_raw_score": 26.7,
+  "updated_at": "2026-12-29T04:47:23.189701Z",
+  "score": 26.2,
+  "raw_score": 26.2,
+  "market_score": 26.3,
+  "market_raw_score": 26.3,
   "market_coverage_pct": 100.0,
   "synchronization_bonus": 0.0,
   "level": "WATCH",
   "summary": "WATCH: no material sector-to-system transmission signal.",
   "coverage_pct": 100.0,
   "breadth": {
-    "score": 11.1,
-    "stressed": 1,
+    "score": 22.2,
+    "stressed": 2,
     "available": 9,
     "severe": 0
   },
@@ -30,15 +30,15 @@ window.__RISK_DATA__ = {
   "pillars": [
     {
       "name": "Broad Credit",
-      "score": 29.3
+      "score": 29.1
     },
     {
       "name": "Funding / Liquidity",
-      "score": 23.8
+      "score": 28.2
     },
     {
       "name": "Banking",
-      "score": 23.4
+      "score": 13.8
     },
     {
       "name": "AI / Private Credit",
@@ -107,20 +107,20 @@ window.__RISK_DATA__ = {
     "v6_neural": "separate neural ensemble is trained on historical-comparable channel scores; deterministic Stage remains authoritative"
   },
   "diagnostics": {
-    "us10y": 5.02,
+    "us10y": 5.04,
     "us2y": 4.85,
-    "curve_2s10s_bps": 16.999999999999993,
-    "vix": 15.68,
-    "realized_10y_vol_bps": 87.93418591555617,
+    "curve_2s10s_bps": 19.00000000000004,
+    "vix": 14.82,
+    "realized_10y_vol_bps": 84.23257277199531,
     "move_manual": null,
     "italy_bund_bps": 126.38209091000002,
     "wti": 86.64,
     "gas": 2.7,
-    "sofr": 4.19,
+    "sofr": 4.22,
     "iorb": 4.15,
-    "sofr_iorb_bps": 4.0000000000000036,
-    "cpff": 0.25,
-    "ccc_oas": 13.32,
+    "sofr_iorb_bps": 6.99999999999994,
+    "cpff": 0.15,
+    "ccc_oas": 13.36,
     "cdx_hy_bps": null,
     "clo_aaa_bps": null,
     "clo_bbb_bps": null,
@@ -129,71 +129,71 @@ window.__RISK_DATA__ = {
   },
   "data_failures": [],
   "observation_dates": {
-    "BAMLC0A0CM": "2026-12-23",
-    "BAMLH0A0HYM2": "2026-12-23",
+    "BAMLC0A0CM": "2026-12-24",
+    "BAMLH0A0HYM2": "2026-12-24",
     "STLFSI4": "2026-12-18",
-    "VIXCLS": "2026-12-23",
+    "VIXCLS": "2026-12-24",
     "DCOILWTICO": "2026-12-22",
     "DHHNGSP": "2026-12-22",
-    "DGS10": "2026-12-22",
-    "DGS2": "2026-12-22",
+    "DGS10": "2026-12-24",
+    "DGS2": "2026-12-24",
     "IRLTLT01ITM156N": "2026-10-01",
     "IRLTLT01DEM156N": "2026-11-01",
-    "SOFR": "2026-12-23",
-    "IORB": "2026-12-28",
-    "CPFF": "2026-12-22",
-    "BAMLH0A3HYC": "2026-12-23"
+    "SOFR": "2026-12-24",
+    "IORB": "2026-12-29",
+    "CPFF": "2026-12-23",
+    "BAMLH0A3HYC": "2026-12-24"
   },
   "indicators": [
     {
       "id": "ig_credit",
       "name": "US IG Corporate OAS",
-      "score": 16.8,
+      "score": 17.1,
       "value": "0.96%",
       "source": "FRED BAMLC0A0CM",
       "mode": "AUTO-DYNAMIC",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "weight": 10,
       "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
       "note": "45% absolute level + 30% deviation from ~5y history + 25% 5/20-observation deterioration speed.",
       "components": {
         "level": 0.0,
-        "deviation": 55.9,
+        "deviation": 56.9,
         "velocity": 0.0
       },
       "stats": {
-        "percentile": 84.6,
+        "percentile": 84.9,
         "robust_z": 1.35,
-        "delta_5": -0.07,
+        "delta_5": -0.03,
         "delta_20": -0.03,
-        "velocity_pct_5": 2.6,
-        "velocity_pct_20": 35.3
+        "velocity_pct_5": 19.4,
+        "velocity_pct_20": 35.2
       },
       "quality": {}
     },
     {
       "id": "hy_credit",
       "name": "US High Yield OAS",
-      "score": 23.7,
-      "value": "3.55%",
+      "score": 22.8,
+      "value": "3.53%",
       "source": "FRED BAMLH0A0HYM2",
       "mode": "AUTO-DYNAMIC",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "weight": 14,
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "note": "Core contagion channel. Fast widening can score high even before the absolute OAS reaches crisis thresholds.",
       "components": {
         "level": 0.0,
-        "deviation": 78.9,
+        "deviation": 75.9,
         "velocity": 0.0
       },
       "stats": {
-        "percentile": 92.6,
-        "robust_z": 1.7,
-        "delta_5": -0.34,
-        "delta_20": -0.22,
-        "velocity_pct_5": 1.5,
-        "velocity_pct_20": 16.1
+        "percentile": 91.6,
+        "robust_z": 1.64,
+        "delta_5": -0.18,
+        "delta_20": -0.24,
+        "velocity_pct_5": 8.1,
+        "velocity_pct_20": 14.2
       },
       "quality": {}
     },
@@ -201,20 +201,20 @@ window.__RISK_DATA__ = {
       "id": "leveraged_credit",
       "name": "Leveraged / Structured Credit",
       "score": 47.5,
-      "value": "CCC OAS 13.32%",
+      "value": "CCC OAS 13.36%",
       "source": "FRED CCC OAS + optional CDX/CLO",
       "mode": "AUTO/OVERRIDE",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "weight": 10,
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
       "note": "CCC OAS is the automatic leveraged-credit proxy. Optional CDX HY and CLO AAA/BBB spreads can override when they show more stress.",
       "components": {
-        "level": 38.8,
+        "level": 39.0,
         "deviation": 100.0,
         "velocity": 0.0
       },
       "stats": {
-        "ccc_oas": 13.32,
+        "ccc_oas": 13.36,
         "cdx_hy_bps": null,
         "clo_aaa_bps": null,
         "clo_bbb_bps": null
@@ -250,70 +250,70 @@ window.__RISK_DATA__ = {
     {
       "id": "rates_liquidity",
       "name": "Treasury Vol / Liquidity",
-      "score": 4.0,
-      "value": "RV20 87.93 bp / VIX 15.68",
+      "score": 2.1,
+      "value": "RV20 84.23 bp / VIX 14.82",
       "source": "FRED DGS10 + VIXCLS",
       "mode": "AUTO/HYBRID",
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-24",
       "weight": 8,
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "note": "Uses the strongest signal from 10Y realized yield volatility, VIX, and optional MOVE. Missing inputs are not treated as zero.",
       "components": {
-        "level": 8.8,
+        "level": 4.7,
         "deviation": 0.0,
         "velocity": 0.0
       },
       "stats": {
-        "rv": 87.93418591555617,
+        "rv": 84.23257277199531,
         "move": null,
-        "vix": 15.68
+        "vix": 14.82
       },
       "quality": {}
     },
     {
       "id": "funding_market",
       "name": "Repo / Funding Market",
-      "score": 36.3,
-      "value": "4.0 bp",
+      "score": 51.5,
+      "value": "7.0 bp",
       "source": "FRED SOFR - IORB",
       "mode": "AUTO-DYNAMIC",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "weight": 10,
       "source_url": "https://fred.stlouisfed.org/graph/?id=SOFR,IORB",
       "note": "Positive SOFR-IORB pressure is monitored against absolute thresholds, its own distribution and deterioration velocity.",
       "components": {
-        "level": 0.0,
+        "level": 6.7,
         "deviation": 100.0,
-        "velocity": 25.1
+        "velocity": 74.1
       },
       "stats": {
-        "percentile": 95.3,
-        "robust_z": 4.05,
-        "delta_5": 1.0,
-        "delta_20": 0.0,
-        "velocity_pct_5": 77.5,
-        "velocity_pct_20": 60.8
+        "percentile": 97.1,
+        "robust_z": 5.06,
+        "delta_5": 5.0,
+        "delta_20": 2.0,
+        "velocity_pct_5": 92.2,
+        "velocity_pct_20": 74.9
       },
       "quality": {}
     },
     {
       "id": "banking_stress",
       "name": "Bank Short-term Funding",
-      "score": 24.0,
-      "value": "CP-FF 0.25%",
+      "score": 5.0,
+      "value": "CP-FF 0.15%",
       "source": "FRED CPFF + optional bank CDS",
       "mode": "AUTO/OVERRIDE",
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "weight": 8,
       "source_url": "https://fred.stlouisfed.org/series/CPFF",
       "note": "Financial commercial-paper spread is the public banking-funding proxy; an entered bank CDS reading overrides if more stressed.",
       "components": {
         "level": 0.0,
-        "deviation": 47.8,
-        "velocity": 38.6
+        "deviation": 16.7,
+        "velocity": 0.0
       },
       "stats": {
-        "cpff": 0.25,
+        "cpff": 0.15,
         "bank_cds_bps": null
       },
       "quality": {}
@@ -386,7 +386,7 @@ window.__RISK_DATA__ = {
         "raw_score_0_3": 2,
         "confidence": "high",
         "confidence_multiplier": 1.0,
-        "age_days": 101,
+        "age_days": 102,
         "freshness_multiplier": 0.4
       },
       "quality": {
@@ -413,7 +413,7 @@ window.__RISK_DATA__ = {
         "raw_score_0_3": 2,
         "confidence": "high",
         "confidence_multiplier": 1.0,
-        "age_days": 101,
+        "age_days": 102,
         "freshness_multiplier": 0.4,
         "bdc_discount_pct": null,
         "bdc_score": null
@@ -442,7 +442,7 @@ window.__RISK_DATA__ = {
         "raw_score_0_3": 2,
         "confidence": "medium",
         "confidence_multiplier": 0.85,
-        "age_days": 101,
+        "age_days": 102,
         "freshness_multiplier": 0.4
       },
       "quality": {
