@@ -1090,5 +1090,33 @@ window.__RISK_HISTORY__ = [
     "cpff": 0.15,
     "italy_bund_bps": 126.38209091000002,
     "wti": 86.64
+  },
+  {
+    "date": "2026-12-31",
+    "score": 21.2,
+    "raw_score": 21.2,
+    "market_score": 20.2,
+    "level": "NORMAL",
+    "stage": 0,
+    "coverage_pct": 100.0,
+    "market_coverage_pct": 100.0,
+    "breadth": 22.2,
+    "synchronization_bonus": 0.0,
+    "pillars": {
+      "Broad Credit": 28.9,
+      "Funding / Liquidity": 16.3,
+      "Banking": 13.8,
+      "AI / Private Credit": 25.4,
+      "Europe / Energy": 12.5
+    },
+    "hy_oas": 3.51,
+    "ig_oas": 0.96,
+    "ccc_oas": 13.35,
+    "stlfsi": -0.7245,
+    "rates_vol": 78.97048082736522,
+    "sofr_iorb_bps": 5.999999999999961,
+    "cpff": 0.15,
+    "italy_bund_bps": 126.38209091000002,
+    "wti": 80.9
   }
 ];
