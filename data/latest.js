@@ -1,10 +1,10 @@
 window.__RISK_DATA__ = {
   "version": 6,
-  "updated_at": "2026-12-31T03:46:46.631935Z",
-  "score": 21.2,
-  "raw_score": 21.2,
-  "market_score": 20.2,
-  "market_raw_score": 20.2,
+  "updated_at": "2027-01-01T03:53:38.460390Z",
+  "score": 21.1,
+  "raw_score": 21.1,
+  "market_score": 20.1,
+  "market_raw_score": 20.1,
   "market_coverage_pct": 100.0,
   "synchronization_bonus": 0.0,
   "level": "NORMAL",
@@ -30,11 +30,11 @@ window.__RISK_DATA__ = {
   "pillars": [
     {
       "name": "Broad Credit",
-      "score": 28.9
+      "score": 29.6
     },
     {
       "name": "Funding / Liquidity",
-      "score": 16.3
+      "score": 15.1
     },
     {
       "name": "Banking",
@@ -107,20 +107,20 @@ window.__RISK_DATA__ = {
     "v6_neural": "separate neural ensemble is trained on historical-comparable channel scores; deterministic Stage remains authoritative"
   },
   "diagnostics": {
-    "us10y": 5.07,
-    "us2y": 4.85,
-    "curve_2s10s_bps": 22.000000000000064,
-    "vix": 15.55,
-    "realized_10y_vol_bps": 78.97048082736522,
+    "us10y": 5.06,
+    "us2y": 4.83,
+    "curve_2s10s_bps": 22.999999999999954,
+    "vix": 16.82,
+    "realized_10y_vol_bps": 64.32810632342519,
     "move_manual": null,
     "italy_bund_bps": 126.38209091000002,
     "wti": 80.9,
     "gas": 2.62,
-    "sofr": 4.21,
+    "sofr": 4.2,
     "iorb": 4.15,
-    "sofr_iorb_bps": 5.999999999999961,
+    "sofr_iorb_bps": 4.999999999999982,
     "cpff": 0.15,
-    "ccc_oas": 13.35,
+    "ccc_oas": 13.44,
     "cdx_hy_bps": null,
     "clo_aaa_bps": null,
     "clo_bbb_bps": null,
@@ -129,92 +129,92 @@ window.__RISK_DATA__ = {
   },
   "data_failures": [],
   "observation_dates": {
-    "BAMLC0A0CM": "2026-12-29",
-    "BAMLH0A0HYM2": "2026-12-29",
+    "BAMLC0A0CM": "2026-12-30",
+    "BAMLH0A0HYM2": "2026-12-30",
     "STLFSI4": "2026-12-25",
-    "VIXCLS": "2026-12-29",
+    "VIXCLS": "2026-12-30",
     "DCOILWTICO": "2026-12-29",
     "DHHNGSP": "2026-12-29",
-    "DGS10": "2026-12-29",
-    "DGS2": "2026-12-29",
+    "DGS10": "2026-12-30",
+    "DGS2": "2026-12-30",
     "IRLTLT01ITM156N": "2026-10-01",
     "IRLTLT01DEM156N": "2026-11-01",
-    "SOFR": "2026-12-29",
-    "IORB": "2026-12-31",
+    "SOFR": "2026-12-30",
+    "IORB": "2027-01-01",
     "CPFF": "2026-12-23",
-    "BAMLH0A3HYC": "2026-12-29"
+    "BAMLH0A3HYC": "2026-12-30"
   },
   "indicators": [
     {
       "id": "ig_credit",
       "name": "US IG Corporate OAS",
-      "score": 17.2,
+      "score": 17.3,
       "value": "0.96%",
       "source": "FRED BAMLC0A0CM",
       "mode": "AUTO-DYNAMIC",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "weight": 10,
       "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
       "note": "45% absolute level + 30% deviation from ~5y history + 25% 5/20-observation deterioration speed.",
       "components": {
         "level": 0.0,
-        "deviation": 57.3,
+        "deviation": 57.7,
         "velocity": 0.0
       },
       "stats": {
-        "percentile": 85.1,
+        "percentile": 85.2,
         "robust_z": 1.35,
-        "delta_5": 0.0,
-        "delta_20": 0.0,
-        "velocity_pct_5": 60.9,
-        "velocity_pct_20": 58.2
+        "delta_5": -0.01,
+        "delta_20": 0.01,
+        "velocity_pct_5": 47.7,
+        "velocity_pct_20": 63.0
       },
       "quality": {}
     },
     {
       "id": "hy_credit",
       "name": "US High Yield OAS",
-      "score": 22.1,
-      "value": "3.51%",
+      "score": 23.9,
+      "value": "3.56%",
       "source": "FRED BAMLH0A0HYM2",
       "mode": "AUTO-DYNAMIC",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "weight": 14,
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "note": "Core contagion channel. Fast widening can score high even before the absolute OAS reaches crisis thresholds.",
       "components": {
         "level": 0.0,
-        "deviation": 73.8,
+        "deviation": 79.6,
         "velocity": 0.0
       },
       "stats": {
-        "percentile": 90.8,
-        "robust_z": 1.57,
-        "delta_5": -0.06,
-        "delta_20": -0.09,
-        "velocity_pct_5": 35.3,
-        "velocity_pct_20": 38.4
+        "percentile": 92.9,
+        "robust_z": 1.73,
+        "delta_5": -0.02,
+        "delta_20": 0.05,
+        "velocity_pct_5": 49.4,
+        "velocity_pct_20": 65.7
       },
       "quality": {}
     },
     {
       "id": "leveraged_credit",
       "name": "Leveraged / Structured Credit",
-      "score": 47.5,
-      "value": "CCC OAS 13.35%",
+      "score": 47.7,
+      "value": "CCC OAS 13.44%",
       "source": "FRED CCC OAS + optional CDX/CLO",
       "mode": "AUTO/OVERRIDE",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "weight": 10,
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
       "note": "CCC OAS is the automatic leveraged-credit proxy. Optional CDX HY and CLO AAA/BBB spreads can override when they show more stress.",
       "components": {
-        "level": 38.9,
+        "level": 39.3,
         "deviation": 100.0,
         "velocity": 0.0
       },
       "stats": {
-        "ccc_oas": 13.35,
+        "ccc_oas": 13.44,
         "cdx_hy_bps": null,
         "clo_aaa_bps": null,
         "clo_bbb_bps": null
@@ -251,10 +251,10 @@ window.__RISK_DATA__ = {
       "id": "rates_liquidity",
       "name": "Treasury Vol / Liquidity",
       "score": 0.0,
-      "value": "RV20 78.97 bp / VIX 15.55",
+      "value": "RV20 64.33 bp / VIX 16.82",
       "source": "FRED DGS10 + VIXCLS",
       "mode": "AUTO/HYBRID",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "weight": 8,
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
       "note": "Uses the strongest signal from 10Y realized yield volatility, VIX, and optional MOVE. Missing inputs are not treated as zero.",
@@ -264,35 +264,35 @@ window.__RISK_DATA__ = {
         "velocity": 0.0
       },
       "stats": {
-        "rv": 78.97048082736522,
+        "rv": 64.32810632342519,
         "move": null,
-        "vix": 15.55
+        "vix": 16.82
       },
       "quality": {}
     },
     {
       "id": "funding_market",
       "name": "Repo / Funding Market",
-      "score": 48.8,
-      "value": "6.0 bp",
+      "score": 45.2,
+      "value": "5.0 bp",
       "source": "FRED SOFR - IORB",
       "mode": "AUTO-DYNAMIC",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "weight": 10,
       "source_url": "https://fred.stlouisfed.org/graph/?id=SOFR,IORB",
       "note": "Positive SOFR-IORB pressure is monitored against absolute thresholds, its own distribution and deterioration velocity.",
       "components": {
-        "level": 3.3,
+        "level": 0.0,
         "deviation": 100.0,
-        "velocity": 69.0
+        "velocity": 60.8
       },
       "stats": {
-        "percentile": 96.6,
-        "robust_z": 4.72,
-        "delta_5": 4.0,
+        "percentile": 95.4,
+        "robust_z": 4.38,
+        "delta_5": 3.0,
         "delta_20": -7.0,
-        "velocity_pct_5": 90.7,
-        "velocity_pct_20": 3.9
+        "velocity_pct_5": 88.2,
+        "velocity_pct_20": 4.8
       },
       "quality": {}
     },
@@ -386,7 +386,7 @@ window.__RISK_DATA__ = {
         "raw_score_0_3": 2,
         "confidence": "high",
         "confidence_multiplier": 1.0,
-        "age_days": 104,
+        "age_days": 105,
         "freshness_multiplier": 0.4
       },
       "quality": {
@@ -413,7 +413,7 @@ window.__RISK_DATA__ = {
         "raw_score_0_3": 2,
         "confidence": "high",
         "confidence_multiplier": 1.0,
-        "age_days": 104,
+        "age_days": 105,
         "freshness_multiplier": 0.4,
         "bdc_discount_pct": null,
         "bdc_score": null
@@ -442,7 +442,7 @@ window.__RISK_DATA__ = {
         "raw_score_0_3": 2,
         "confidence": "medium",
         "confidence_multiplier": 0.85,
-        "age_days": 104,
+        "age_days": 105,
         "freshness_multiplier": 0.4
       },
       "quality": {
